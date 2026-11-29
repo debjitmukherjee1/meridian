@@ -217,24 +217,27 @@ def fetch_all(market):
         # same failure for the rest of the run.
         global _session_crumb
         _session_crumb = None
-        for ticker, name, sector in watchlist:
-            print(f"[market] {ticker} failed ({e}); using mock fallback")
-            out.append(_mock_company(ticker, name, sector))
-        return out
+        # Live mode: never publish fabricated prices. Raise so run_all keeps
+        # this market's previous (real) data untouched and marks the run red.
+        raise RuntimeError(f"market quote batch failed: {e}")
 
+    failed = []
     for yahoo_symbol, (ticker, name, sector) in symbol_map.items():
         quote = quotes.get(yahoo_symbol)
         if quote is None:
-            print(f"[market] {ticker} failed (missing from Yahoo quote response); "
-                  f"using mock fallback")
-            out.append(_mock_company(ticker, name, sector))
+            print(f"[market] {ticker} failed (missing from Yahoo quote response)")
+            failed.append(ticker)
             continue
         try:
             out.append(_quote_to_company(ticker, name, sector, yahoo_symbol,
                                           quote, session, crumb))
         except Exception as e:
-            print(f"[market] {ticker} failed ({e}); using mock fallback")
-            out.append(_mock_company(ticker, name, sector))
+            print(f"[market] {ticker} failed ({e})")
+            failed.append(ticker)
+    if failed:
+        # Live mode: never publish a partial market or fabricated values.
+        # Raise so run_all keeps this market's previous data and marks it red.
+        raise RuntimeError(f"{len(failed)} ticker(s) failed: {', '.join(failed)}")
     return out
 
 

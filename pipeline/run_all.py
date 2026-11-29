@@ -82,11 +82,11 @@ def main():
     manifest = {"updated_at": updated, "default": config.DEFAULT_MARKET, "markets": []}
     failed = []
     for code, meta in config.MARKETS.items():
-        # Per-source failures (a flaky API, a bad Groq response) already have
-        # mock fallbacks inside fetch_market/fetch_news/score_sentiment. This
-        # catches the OTHER kind of failure -- an actual bug (KeyError, bad
-        # data shape) -- so one broken market can't take down the other
-        # three's refresh and silently skip the whole day's commit/deploy.
+        # A market raises on bad/unavailable data: fetch_market now raises in
+        # live mode rather than fabricating prices, a published NaN is refused
+        # by allow_nan=False below, and other bugs (KeyError, bad shape) raise
+        # too. Any raise here leaves this market's previous files untouched so
+        # one broken market can't take down the other three or publish junk.
         try:
             nc, ns, nsig = run_market(code, updated)
         except Exception as e:
@@ -99,7 +99,7 @@ def main():
 
     os.makedirs(config.DATA_DIR, exist_ok=True)
     with open(os.path.join(config.DATA_DIR, "manifest.json"), "w") as f:
-        json.dump(manifest, f, indent=2)
+        json.dump(manifest, f, indent=2, allow_nan=False)
     print(f"Wrote manifest with {len(manifest['markets'])} markets -> "
           f"{os.path.normpath(config.DATA_DIR)}")
 
@@ -122,7 +122,7 @@ def main():
 
 def _write(folder, name, obj):
     with open(os.path.join(folder, name), "w") as f:
-        json.dump(obj, f, indent=2)
+        json.dump(obj, f, indent=2, allow_nan=False)
 
 
 if __name__ == "__main__":
