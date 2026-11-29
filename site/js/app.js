@@ -193,7 +193,7 @@ function renderSignals() {
       const f = d.forecast;
       const fColor = f.direction === "-" ? "var(--bear)" : "var(--bull)";
       driversHtml += `
-        <div class="driver ${d.role}">
+        <div class="driver ${escapeHtml(d.role)}">
           <div class="driver-role">${roleLabel}</div>
           <div class="driver-text">${escapeHtml(d.text)}</div>
           <div class="forecast">Historical analogue move:
