@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28 14:57 UTC",
+  "updated_at": "2026-11-29 14:57 UTC",
   "market": "IN",
   "currency": "\u20b9",
   "companies": [
@@ -13,13 +13,13 @@
       "fcf_per_share": null,
       "ebitda_per_share": null,
       "net_debt_per_share": null,
-      "sentiment_index": 54.8,
+      "sentiment_index": 62.2,
       "sentiment_breakdown": {
-        "news": 60,
-        "macro": 47
+        "news": 57,
+        "macro": 70
       },
       "base_fair_value": 1382.6,
-      "sentiment_adjusted_fair_value": 1402.51
+      "sentiment_adjusted_fair_value": 1433.2
     },
     {
       "ticker": "TCS",
@@ -31,13 +31,13 @@
       "fcf_per_share": null,
       "ebitda_per_share": null,
       "net_debt_per_share": null,
-      "sentiment_index": 40.4,
+      "sentiment_index": 65.2,
       "sentiment_breakdown": {
-        "news": 36,
-        "macro": 47
+        "news": 62,
+        "macro": 70
       },
       "base_fair_value": 2379.76,
-      "sentiment_adjusted_fair_value": 2311.22
+      "sentiment_adjusted_fair_value": 2488.28
     },
     {
       "ticker": "INFY",
@@ -49,13 +49,13 @@
       "fcf_per_share": 0.8148933429500952,
       "ebitda_per_share": 1.209270248885385,
       "net_debt_per_share": -0.7621513430933564,
-      "sentiment_index": 40.4,
+      "sentiment_index": 65.2,
       "sentiment_breakdown": {
-        "news": 36,
-        "macro": 47
+        "news": 62,
+        "macro": 70
       },
       "base_fair_value": 632.81,
-      "sentiment_adjusted_fair_value": 614.59
+      "sentiment_adjusted_fair_value": 661.67
     },
     {
       "ticker": "HDFCBANK",
@@ -67,13 +67,13 @@
       "fcf_per_share": null,
       "ebitda_per_share": null,
       "net_debt_per_share": 214.0402403804592,
-      "sentiment_index": 50.6,
+      "sentiment_index": 58.6,
       "sentiment_breakdown": {
-        "news": 53,
-        "macro": 47
+        "news": 51,
+        "macro": 70
       },
       "base_fair_value": 876.24,
-      "sentiment_adjusted_fair_value": 877.82
+      "sentiment_adjusted_fair_value": 898.85
     },
     {
       "ticker": "ICICIBANK",
@@ -85,13 +85,13 @@
       "fcf_per_share": null,
       "ebitda_per_share": null,
       "net_debt_per_share": 28.25032139711554,
-      "sentiment_index": 50.6,
+      "sentiment_index": 58.6,
       "sentiment_breakdown": {
-        "news": 53,
-        "macro": 47
+        "news": 51,
+        "macro": 70
       },
       "base_fair_value": 1559.61,
-      "sentiment_adjusted_fair_value": 1562.42
+      "sentiment_adjusted_fair_value": 1599.85
     },
     {
       "ticker": "HINDUNILVR",
@@ -103,13 +103,13 @@
       "fcf_per_share": 39.41430055931149,
       "ebitda_per_share": 64.20691454546277,
       "net_debt_per_share": -34.61878778471555,
-      "sentiment_index": 49.4,
+      "sentiment_index": 62.2,
       "sentiment_breakdown": {
-        "news": 51,
-        "macro": 47
+        "news": 57,
+        "macro": 70
       },
       "base_fair_value": 621.53,
-      "sentiment_adjusted_fair_value": 620.41
+      "sentiment_adjusted_fair_value": 644.28
     },
     {
       "ticker": "TMPV",
@@ -121,13 +121,13 @@
       "fcf_per_share": -39.652991446239795,
       "ebitda_per_share": 47.05346013957417,
       "net_debt_per_share": 138.13841671723236,
-      "sentiment_index": 52.4,
+      "sentiment_index": 64.0,
       "sentiment_breakdown": {
-        "news": 56,
-        "macro": 47
+        "news": 60,
+        "macro": 70
       },
       "base_fair_value": 258.0,
-      "sentiment_adjusted_fair_value": 259.86
+      "sentiment_adjusted_fair_value": 268.84
     },
     {
       "ticker": "SUNPHARMA",
@@ -139,13 +139,13 @@
       "fcf_per_share": 31.43764350669219,
       "ebitda_per_share": 71.29225740080803,
       "net_debt_per_share": -126.40515711568193,
-      "sentiment_index": 52.4,
+      "sentiment_index": 60.4,
       "sentiment_breakdown": {
-        "news": 56,
-        "macro": 47
+        "news": 54,
+        "macro": 70
       },
       "base_fair_value": 495.75,
-      "sentiment_adjusted_fair_value": 499.32
+      "sentiment_adjusted_fair_value": 511.22
     }
   ]
 }

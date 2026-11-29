@@ -1,42 +1,42 @@
 {
-  "updated_at": "2026-11-28 14:57 UTC",
+  "updated_at": "2026-11-29 14:57 UTC",
   "market": "UK",
-  "macro_theme": "Consumer demand signals dominate headlines",
+  "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Staples",
-      "read": "Neutral",
-      "score": 54,
-      "event_type": "demand_shock",
+      "read": "Bullish",
+      "score": 64,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Demand shock driven by a surge in Tesco retail sales is lifting the Consumer Staples sector.",
+          "text": "The Consumer Staples sector is benefiting from a 3.4% rise in the FTSE 100, which has helped lift the broader market.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.7,
+            "low": 1.3,
+            "high": 2.6,
             "direction": "+",
-            "text": "+1.1% to +2.7%"
+            "text": "+1.3% to +2.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Tesco shares are experiencing heightened buying activity, reflecting increased consumer spending on staples.",
+          "text": "Investors are favoring FTSE 100 stocks over AI, increasing demand for staples within the index.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.7,
+            "low": 1.3,
+            "high": 2.6,
             "direction": "+",
-            "text": "+1.1% to +2.7%"
+            "text": "+1.3% to +2.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "The sector\u2019s overall sentiment is buoyed by the positive momentum in the largest grocery retailer, offsetting broader market volatility.",
+          "text": "European stocks have clawed back AI losses, contributing to the overall market rally that supports consumer staples.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.7,
+            "low": 1.3,
+            "high": 2.6,
             "direction": "+",
-            "text": "+1.1% to +2.7%"
+            "text": "+1.3% to +2.6%"
           }
         }
       ]
@@ -44,83 +44,143 @@
     {
       "sector": "Energy",
       "read": "Bullish",
-      "score": 64,
-      "event_type": "demand_shock",
+      "score": 71,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "No direct evidence of an energy sector impact is present in the provided headlines.",
+          "text": "The Energy sector is benefiting from the recent FTSE 100 rally, which has lifted commodity\u2011heavy stocks and boosted investor confidence in the sector.",
           "forecast": {
-            "low": 3.2,
-            "high": 7.7,
+            "low": 1.4,
+            "high": 3.5,
             "direction": "+",
-            "text": "+3.2% to +7.7%"
+            "text": "+1.4% to +3.5%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The FTSE 100\u2019s 3.4% weekly gain has lifted energy names that are sensitive to market breadth and investor sentiment.",
+          "forecast": {
+            "low": 1.4,
+            "high": 3.5,
+            "direction": "+",
+            "text": "+1.4% to +3.5%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The sector\u2019s positive outlook is reinforced by the broader market\u2019s recovery from AI\u2011related sell\u2011offs, indicating a shift back to traditional growth drivers.",
+          "forecast": {
+            "low": 1.4,
+            "high": 3.5,
+            "direction": "+",
+            "text": "+1.4% to +3.5%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Energy stocks are also likely to receive a lift from the anticipated rates event, which is expected to support commodity prices and earnings forecasts.",
+          "forecast": {
+            "low": 1.4,
+            "high": 3.5,
+            "direction": "+",
+            "text": "+1.4% to +3.5%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Neutral",
-      "score": 57,
-      "event_type": "demand_shock",
+      "read": "Bullish",
+      "score": 68,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Investor demand for FTSE 100 financials shares has surged, driving the sector higher.",
+          "text": "Higher interest rates are lifting the Financials sector by boosting bank and insurance yields.",
           "forecast": {
-            "low": 1.7,
-            "high": 4.0,
+            "low": 2.7,
+            "high": 6.8,
             "direction": "+",
-            "text": "+1.7% to +4.0%"
+            "text": "+2.7% to +6.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "High-yield passive income shares are attracting significant retail and institutional purchases.",
+          "text": "M&G (MNG) offers double the FTSE 100\u2019s average yield and a track record of dividend growth, reflecting a rate\u2011sensitive earnings boost.",
           "forecast": {
-            "low": 1.7,
-            "high": 4.0,
+            "low": 2.7,
+            "high": 6.8,
             "direction": "+",
-            "text": "+1.7% to +4.0%"
+            "text": "+2.7% to +6.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "A FTSE 100 growth stock is forecast to climb 40% in a year, adding momentum to the sector.",
+          "text": "Investors are shifting into FTSE 100 stocks, driving the index up 3.4% this week and supporting financials exposure.",
           "forecast": {
-            "low": 1.7,
-            "high": 4.0,
+            "low": 2.7,
+            "high": 6.8,
             "direction": "+",
-            "text": "+1.7% to +4.0%"
+            "text": "+2.7% to +6.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "Mining shares led the weekly gain, lifting the overall index and supporting financials exposure.",
+          "text": "The broader market\u2019s recovery after a steep crash has increased demand for rate\u2011sensitive financial shares.",
           "forecast": {
-            "low": 1.7,
-            "high": 4.0,
+            "low": 2.7,
+            "high": 6.8,
             "direction": "+",
-            "text": "+1.7% to +4.0%"
+            "text": "+2.7% to +6.8%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Neutral",
-      "score": 57,
-      "event_type": "demand_shock",
+      "read": "Bullish",
+      "score": 64,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "AstraZeneca share price fell over 1% in midday London trading, dampening the Healthcare sector's bullish sentiment.",
+          "text": "The Healthcare sector is benefiting from a combination of attractive dividend yields and strategic corporate actions that enhance its valuation.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.9,
+            "low": 1.3,
+            "high": 3.2,
             "direction": "+",
-            "text": "+1.1% to +2.9%"
+            "text": "+1.3% to +3.2%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "M&G\u2019s offer of double the FTSE 100\u2019s average yield and its track record of dividend growth boosts investor confidence in the sector",
+          "forecast": {
+            "low": 1.3,
+            "high": 3.2,
+            "direction": "+",
+            "text": "+1.3% to +3.2%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "AstraZeneca\u2019s significant share purchase by Anna Olive Manz signals strong insider confidence and supports the stock\u2019s valuation",
+          "forecast": {
+            "low": 1.3,
+            "high": 3.2,
+            "direction": "+",
+            "text": "+1.3% to +3.2%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "GSK\u2019s recent China approval provides a new revenue stream and positions the company for growth in a key market",
+          "forecast": {
+            "low": 1.3,
+            "high": 3.2,
+            "direction": "+",
+            "text": "+1.3% to +3.2%"
           }
         }
       ]
@@ -128,55 +188,95 @@
     {
       "sector": "Materials",
       "read": "Neutral",
-      "score": 59,
-      "event_type": "demand_shock",
+      "score": 56,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Materials sector is buoyed by a surge in mining shares, driven by a gold rebound and accelerated buybacks.",
+          "text": "The Materials sector is gaining momentum as mining stocks rebound and gold-led gains lift the broader FTSE 100.",
           "forecast": {
-            "low": 2.9,
-            "high": 6.5,
+            "low": 1.7,
+            "high": 3.9,
             "direction": "+",
-            "text": "+2.9% to +6.5%"
+            "text": "+1.7% to +3.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Mining shares led the weekly gain in the FTSE 100.",
+          "text": "FTSE 100\u2019s 3.4% weekly gain lifts commodity\u2011heavy materials names",
           "forecast": {
-            "low": 2.9,
-            "high": 6.5,
+            "low": 1.7,
+            "high": 3.9,
             "direction": "+",
-            "text": "+2.9% to +6.5%"
+            "text": "+1.7% to +3.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Zijin Mining\u2019s buyback pace quickened as the gold rebound lifted mining stocks.",
+          "text": "Gold\u2019s price rise underpins ASX mining stocks\u2019 7.56% rebound",
           "forecast": {
-            "low": 2.9,
-            "high": 6.5,
+            "low": 1.7,
+            "high": 3.9,
             "direction": "+",
-            "text": "+2.9% to +6.5%"
+            "text": "+1.7% to +3.9%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "A weaker euro near a 19\u2011month low boosts demand for commodities, supporting materials exposure",
+          "forecast": {
+            "low": 1.7,
+            "high": 3.9,
+            "direction": "+",
+            "text": "+1.7% to +3.9%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Neutral",
-      "score": 59,
-      "event_type": "demand_shock",
+      "read": "Bullish",
+      "score": 65,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Technology sector remains bullish driven by a demand shock event, with no direct impact from the current FTSE 100 movements.",
+          "text": "Lower interest rates are lifting the Technology sector by reducing borrowing costs and boosting investor appetite for growth stocks.",
           "forecast": {
-            "low": 2.4,
-            "high": 5.3,
+            "low": 3.2,
+            "high": 7.8,
             "direction": "+",
-            "text": "+2.4% to +5.3%"
+            "text": "+3.2% to +7.8%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "European stocks are recovering from AI losses as the FTSE 100 gains 3.4% this week, indicating renewed confidence in tech exposure.",
+          "forecast": {
+            "low": 3.2,
+            "high": 7.8,
+            "direction": "+",
+            "text": "+3.2% to +7.8%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "M&G\u2019s double\u2011yield offer and Vodafone\u2019s attractive valuation relative to sales suggest dividend\u2011friendly tech names are drawing interest.",
+          "forecast": {
+            "low": 3.2,
+            "high": 7.8,
+            "direction": "+",
+            "text": "+3.2% to +7.8%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The sector\u2019s bullish sentiment (65/100) reflects a broader market shift toward high\u2011growth, high\u2011valuation tech stocks amid a supportive rates environment.",
+          "forecast": {
+            "low": 3.2,
+            "high": 7.8,
+            "direction": "+",
+            "text": "+3.2% to +7.8%"
           }
         }
       ]

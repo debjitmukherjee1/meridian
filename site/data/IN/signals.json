@@ -1,118 +1,128 @@
 {
-  "updated_at": "2026-11-28 14:57 UTC",
+  "updated_at": "2026-11-29 14:57 UTC",
   "market": "IN",
   "macro_theme": "Consumer demand signals dominate headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
-      "read": "Neutral",
-      "score": 52,
+      "read": "Bullish",
+      "score": 64,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Weak domestic demand amid economic slowdown is dampening the Consumer Discretionary sector.",
+          "text": "Foreign investors\u2019 record inflow of Rs\u202f1.54\u202flakh crore into Indian equities in November has driven the Consumer Discretionary sector higher.",
           "forecast": {
-            "low": 2.6,
-            "high": 5.7,
+            "low": 3.2,
+            "high": 7.0,
             "direction": "+",
-            "text": "+2.6% to +5.7%"
+            "text": "+3.2% to +7.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Rupee recovery has attracted foreign investors, but the rally has not translated into sustained consumer spending.",
+          "text": "The inflow reversed months of heavy withdrawals, signaling renewed confidence in growth stocks.",
           "forecast": {
-            "low": 2.6,
-            "high": 5.7,
+            "low": 3.2,
+            "high": 7.0,
             "direction": "+",
-            "text": "+2.6% to +5.7%"
+            "text": "+3.2% to +7.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Weekly consolidation and profit booking signal cautious sentiment among investors.",
+          "text": "The surge in equity buying helped lift the Nifty and Sensex, boosting discretionary\u2011sector exposure.",
           "forecast": {
-            "low": 2.6,
-            "high": 5.7,
+            "low": 3.2,
+            "high": 7.0,
             "direction": "+",
-            "text": "+2.6% to +5.7%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The sector remains sensitive to broader market volatility, reflected in the recent Sensex crash and Nifty decline.",
-          "forecast": {
-            "low": 2.6,
-            "high": 5.7,
-            "direction": "+",
-            "text": "+2.6% to +5.7%"
+            "text": "+3.2% to +7.0%"
           }
         }
       ]
     },
     {
       "sector": "Consumer Staples",
-      "read": "Neutral",
-      "score": 49,
+      "read": "Bullish",
+      "score": 62,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "The rupee\u2019s rebound from a record low has triggered a demand shock that is lifting consumer staples sentiment.",
+          "text": "Foreign investor inflows are driving a bullish sentiment in the Consumer Staples sector.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.5,
-            "direction": "-",
-            "text": "-1.0% to -2.5%"
+            "low": 1.2,
+            "high": 3.1,
+            "direction": "+",
+            "text": "+1.2% to +3.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Foreign institutional investors\u2019 return has bolstered equity markets, supporting consumer\u2011sector stocks.",
+          "text": "Record FII inflow of Rs\u202f1.54\u202flakh crore into Indian equities in November boosts demand for staples.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.5,
-            "direction": "-",
-            "text": "-1.0% to -2.5%"
+            "low": 1.2,
+            "high": 3.1,
+            "direction": "+",
+            "text": "+1.2% to +3.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Banking and consumer stocks have recently lifted the Sensex, providing a tailwind for staples.",
+          "text": "Rupee strength and large\u2011cap rally are supporting broader market momentum, benefiting staples stocks.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.5,
-            "direction": "-",
-            "text": "-1.0% to -2.5%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Profit booking and market consolidation are tempering gains, creating a mixed outlook for the sector.",
-          "forecast": {
-            "low": 1.0,
-            "high": 2.5,
-            "direction": "-",
-            "text": "-1.0% to -2.5%"
+            "low": 1.2,
+            "high": 3.1,
+            "direction": "+",
+            "text": "+1.2% to +3.1%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Neutral",
-      "score": 55,
+      "read": "Bullish",
+      "score": 62,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Demand shock is boosting oil marketing stocks in the Energy sector.",
+          "text": "Foreign investors\u2019 record inflows of Rs\u202f1.54\u202flakh\u202fcrore into Indian equities are propelling the energy sector higher.",
           "forecast": {
-            "low": 2.8,
-            "high": 6.6,
+            "low": 3.1,
+            "high": 7.4,
             "direction": "+",
-            "text": "+2.8% to +6.6%"
+            "text": "+3.1% to +7.4%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The inflow of Rs\u202f1.54\u202flakh\u202fcrore in November marks a reversal of months of heavy withdrawals, indicating renewed confidence in the market.",
+          "forecast": {
+            "low": 3.1,
+            "high": 7.4,
+            "direction": "+",
+            "text": "+3.1% to +7.4%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The overall market surge, with the Sensex jumping 2,009 points and Nifty closing above 24,500, lifts sector sentiment.",
+          "forecast": {
+            "low": 3.1,
+            "high": 7.4,
+            "direction": "+",
+            "text": "+3.1% to +7.4%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "RBI policy and oil price dynamics are cited as key drivers for the week\u2019s trading activity, further supporting the bullish outlook for energy stocks.",
+          "forecast": {
+            "low": 3.1,
+            "high": 7.4,
+            "direction": "+",
+            "text": "+3.1% to +7.4%"
           }
         }
       ]
@@ -120,93 +130,133 @@
     {
       "sector": "Financials",
       "read": "Neutral",
-      "score": 51,
+      "score": 59,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Profit booking and cautious sentiment amid a rupee rebound are weighing on the Financials sector, leading to a mixed outlook.",
+          "text": "Foreign investors\u2019 record inflows into Indian equities and bonds are propelling the Financials sector higher.",
           "forecast": {
-            "low": 1.5,
-            "high": 3.6,
+            "low": 1.8,
+            "high": 4.1,
             "direction": "+",
-            "text": "+1.5% to +3.6%"
+            "text": "+1.8% to +4.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Profit booking by firms following a period of consolidation",
+          "text": "Foreign investors pumped a record Rs\u202f1.54\u202flakh\u202fcrore into equities in November, reversing prior withdrawals.",
           "forecast": {
-            "low": 1.5,
-            "high": 3.6,
+            "low": 1.8,
+            "high": 4.1,
             "direction": "+",
-            "text": "+1.5% to +3.6%"
+            "text": "+1.8% to +4.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Rupee recovery attracting foreign investors, but the effect on financials remains uncertain",
+          "text": "Foreign investors also returned to FAR bonds, investing \u20b99,535\u202fcrore in November.",
           "forecast": {
-            "low": 1.5,
-            "high": 3.6,
+            "low": 1.8,
+            "high": 4.1,
             "direction": "+",
-            "text": "+1.5% to +3.6%"
+            "text": "+1.8% to +4.1%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The overall market rally, with Sensex jumping 2,009 points and Nifty closing above 24,500, reflects broader confidence in financials.",
+          "forecast": {
+            "low": 1.8,
+            "high": 4.1,
+            "direction": "+",
+            "text": "+1.8% to +4.1%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Neutral",
-      "score": 52,
+      "read": "Bullish",
+      "score": 60,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "No direct impact on the Healthcare sector is evident from the provided headlines.",
+          "text": "Foreign investors\u2019 record inflows into Indian equities are propelling the Healthcare sector higher.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.6,
+            "low": 1.2,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.0% to +2.6%"
+            "text": "+1.2% to +3.0%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Pharmaceutical stocks are leading the gains in the sector, reflecting renewed investor confidence.",
+          "forecast": {
+            "low": 1.2,
+            "high": 3.0,
+            "direction": "+",
+            "text": "+1.2% to +3.0%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Banking sector strength is supporting broader market momentum, indirectly benefiting healthcare companies.",
+          "forecast": {
+            "low": 1.2,
+            "high": 3.0,
+            "direction": "+",
+            "text": "+1.2% to +3.0%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Neutral",
-      "score": 40,
+      "read": "Bullish",
+      "score": 65,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "The Technology sector is facing a demand shock as IT growth is expected to slow for 12\u201318 months.",
+          "text": "Foreign investors pumped a record Rs\u202f1.54\u202flakh crore into Indian equities in November, boosting the Technology sector.",
           "forecast": {
-            "low": 2.4,
-            "high": 5.4,
-            "direction": "-",
-            "text": "-2.4% to -5.4%"
+            "low": 2.6,
+            "high": 5.9,
+            "direction": "+",
+            "text": "+2.6% to +5.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Weekly consolidation and profit booking are dampening investor sentiment",
+          "text": "IT stocks led gains, driving the sector higher despite weak global cues",
           "forecast": {
-            "low": 2.4,
-            "high": 5.4,
-            "direction": "-",
-            "text": "-2.4% to -5.4%"
+            "low": 2.6,
+            "high": 5.9,
+            "direction": "+",
+            "text": "+2.6% to +5.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Foreign investors are returning, but the rupee\u2019s rebound may not fully offset the slowdown",
+          "text": "The surge in the broader indices, with the Sensex jumping 2,009 points, reflected strong domestic demand",
           "forecast": {
-            "low": 2.4,
-            "high": 5.4,
-            "direction": "-",
-            "text": "-2.4% to -5.4%"
+            "low": 2.6,
+            "high": 5.9,
+            "direction": "+",
+            "text": "+2.6% to +5.9%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Foreign investors\u2019 return to bonds and equities indicates a broader confidence rebound in the market",
+          "forecast": {
+            "low": 2.6,
+            "high": 5.9,
+            "direction": "+",
+            "text": "+2.6% to +5.9%"
           }
         }
       ]

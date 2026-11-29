@@ -1,42 +1,42 @@
 {
-  "updated_at": "2026-11-28 14:57 UTC",
+  "updated_at": "2026-11-29 14:57 UTC",
   "market": "US",
   "macro_theme": "Consumer demand signals dominate headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
-      "read": "Neutral",
-      "score": 50,
+      "read": "Bullish",
+      "score": 64,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Discretionary sector is benefiting from a demand shock as consumer spending rises, driven by post\u2011COVID reopenings.",
+          "text": "U.S. Black Friday retail sales rose 5.8%, signaling a demand shock that lifts the Consumer Discretionary sector.",
           "forecast": {
-            "low": 2.5,
-            "high": 5.5,
+            "low": 3.2,
+            "high": 7.0,
             "direction": "+",
-            "text": "+2.5% to +5.5%"
+            "text": "+3.2% to +7.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Consumer spending rose 2.1% from June as real spending increased 0.88%",
+          "text": "AI stock turmoil and Fed rate fears are drawing investor attention, adding volatility to the sector\u2019s valuation landscape.",
           "forecast": {
-            "low": 2.5,
-            "high": 5.5,
+            "low": 3.2,
+            "high": 7.0,
             "direction": "+",
-            "text": "+2.5% to +5.5%"
+            "text": "+3.2% to +7.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Covid\u201119 business reopenings are boosting consumer spending",
+          "text": "Congressional focus on Jensen Huang\u2019s return to Nvidia highlights tech sector momentum that can spill over into discretionary consumer spending.",
           "forecast": {
-            "low": 2.5,
-            "high": 5.5,
+            "low": 3.2,
+            "high": 7.0,
             "direction": "+",
-            "text": "+2.5% to +5.5%"
+            "text": "+3.2% to +7.0%"
           }
         }
       ]
@@ -44,47 +44,37 @@
     {
       "sector": "Consumer Staples",
       "read": "Neutral",
-      "score": 48,
+      "score": 55,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Consumer Staples is experiencing heightened volatility as valuation concerns and mixed growth signals from key peers weigh on sentiment.",
+          "text": "Consumer staples demand surged due to a holiday retail demand shock, boosting the sector\u2019s bullish outlook.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.6,
-            "direction": "-",
-            "text": "-1.0% to -2.6%"
+            "low": 1.1,
+            "high": 2.8,
+            "direction": "+",
+            "text": "+1.1% to +2.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "Valuation stretch of high\u2011growth peers like Marriott and Super Micro Computer raises risk of overvaluation in the sector",
+          "text": "PepsiCo\u2019s dividend potential attracts income-focused investors, adding upside to the sector",
           "forecast": {
-            "low": 1.0,
-            "high": 2.6,
-            "direction": "-",
-            "text": "-1.0% to -2.6%"
+            "low": 1.1,
+            "high": 2.8,
+            "direction": "+",
+            "text": "+1.1% to +2.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "Revenue surges in niche segments (e.g., bioAffinity\u2019s lung cancer test volume) create uneven growth expectations",
+          "text": "Coca\u2011Cola\u2019s status as a defensive hold reinforces the sector\u2019s resilience during market volatility",
           "forecast": {
-            "low": 1.0,
-            "high": 2.6,
-            "direction": "-",
-            "text": "-1.0% to -2.6%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Recent deal activity, such as Coca\u2011Cola\u2019s Africa bottling agreement, introduces uncertainty about future earnings streams",
-          "forecast": {
-            "low": 1.0,
-            "high": 2.6,
-            "direction": "-",
-            "text": "-1.0% to -2.6%"
+            "low": 1.1,
+            "high": 2.8,
+            "direction": "+",
+            "text": "+1.1% to +2.8%"
           }
         }
       ]
@@ -92,47 +82,47 @@
     {
       "sector": "Energy",
       "read": "Neutral",
-      "score": 50,
+      "score": 49,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "OPEC production quota disputes and escalating U.S. pressure on Iraq and Venezuela are tightening supply, pushing energy prices higher.",
+          "text": "OPEC+ has decided to keep oil output unchanged amid the Iran war and capacity rifts, tightening supply and supporting the Energy sector\u2019s mixed outlook.",
           "forecast": {
             "low": 2.5,
-            "high": 6.0,
-            "direction": "+",
-            "text": "+2.5% to +6.0%"
+            "high": 6.1,
+            "direction": "-",
+            "text": "-2.5% to -6.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "OPEC tensions over production quotas are creating uncertainty and potential output cuts.",
+          "text": "Iran war continues to constrain production capacity",
           "forecast": {
             "low": 2.5,
-            "high": 6.0,
-            "direction": "+",
-            "text": "+2.5% to +6.0%"
+            "high": 6.1,
+            "direction": "-",
+            "text": "-2.5% to -6.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "U.S. pressure on Iraq and Venezuela could further constrain supply from key producers.",
+          "text": "Capacity rifts within OPEC+ members persist",
           "forecast": {
             "low": 2.5,
-            "high": 6.0,
-            "direction": "+",
-            "text": "+2.5% to +6.0%"
+            "high": 6.1,
+            "direction": "-",
+            "text": "-2.5% to -6.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Inflation expectations linked to energy prices suggest a sustained upward pressure on costs.",
+          "text": "OPEC+\u2019s decision to maintain current output levels limits supply growth",
           "forecast": {
             "low": 2.5,
-            "high": 6.0,
-            "direction": "+",
-            "text": "+2.5% to +6.0%"
+            "high": 6.1,
+            "direction": "-",
+            "text": "-2.5% to -6.1%"
           }
         }
       ]
@@ -140,47 +130,47 @@
     {
       "sector": "Financials",
       "read": "Neutral",
-      "score": 48,
+      "score": 59,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Uncertainty over potential bubble bursts in technology and consumer sectors is weighing on the Financials sector.",
+          "text": "The Financials sector is experiencing a bullish demand shock driven by heightened AI-related volatility and expectations of tighter monetary policy.",
           "forecast": {
-            "low": 1.6,
-            "high": 3.6,
-            "direction": "-",
-            "text": "-1.6% to -3.6%"
+            "low": 1.8,
+            "high": 4.1,
+            "direction": "+",
+            "text": "+1.8% to +4.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Tech valuation concerns, highlighted by Micron and Super Micro, raise fears of a broader market correction that could impact bank earnings.",
+          "text": "AI stock turmoil is increasing risk appetite for banks and boosting demand for financial services amid earnings uncertainty.",
           "forecast": {
-            "low": 1.6,
-            "high": 3.6,
-            "direction": "-",
-            "text": "-1.6% to -3.6%"
+            "low": 1.8,
+            "high": 4.1,
+            "direction": "+",
+            "text": "+1.8% to +4.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Consumer spending slowdown, implied by the high-growth momentum in Indian stocks and the valuation stretch of Marriott, may reduce loan demand and credit quality.",
+          "text": "Fed rate fears are prompting investors to seek higher-yielding financial assets, supporting loan and credit growth.",
           "forecast": {
-            "low": 1.6,
-            "high": 3.6,
-            "direction": "-",
-            "text": "-1.6% to -3.6%"
+            "low": 1.8,
+            "high": 4.1,
+            "direction": "+",
+            "text": "+1.8% to +4.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Bank exposure to high-risk loans and the potential for a tightening credit environment could further dampen financial performance.",
+          "text": "Safe\u2011haven bank stocks are attracting capital as global turbulence pushes investors toward stable financial institutions.",
           "forecast": {
-            "low": 1.6,
-            "high": 3.6,
-            "direction": "-",
-            "text": "-1.6% to -3.6%"
+            "low": 1.8,
+            "high": 4.1,
+            "direction": "+",
+            "text": "+1.8% to +4.1%"
           }
         }
       ]
@@ -188,47 +178,37 @@
     {
       "sector": "Healthcare",
       "read": "Neutral",
-      "score": 54,
+      "score": 59,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Record lung\u2011cancer test volumes are driving a demand shock that is lifting the healthcare sector.",
+          "text": "Healthcare sector bullish due to highlighted growth prospects in recent coverage",
           "forecast": {
-            "low": 1.1,
-            "high": 2.7,
+            "low": 1.2,
+            "high": 2.9,
             "direction": "+",
-            "text": "+1.1% to +2.7%"
+            "text": "+1.2% to +2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "bioAffinity Technologies reports record lung\u2011cancer test volume, indicating a surge in diagnostic demand",
+          "text": "Hikma Pharmaceuticals PLC (HIK.L) shows positive momentum",
           "forecast": {
-            "low": 1.1,
-            "high": 2.7,
+            "low": 1.2,
+            "high": 2.9,
             "direction": "+",
-            "text": "+1.1% to +2.7%"
+            "text": "+1.2% to +2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Pharma stocks are leading a rally in the Sensex and Nifty, reflecting broader sector strength",
+          "text": "Healthcare Stocks: Finding Growth Beyond the Headlines indicates broader sector resilience",
           "forecast": {
-            "low": 1.1,
-            "high": 2.7,
+            "low": 1.2,
+            "high": 2.9,
             "direction": "+",
-            "text": "+1.1% to +2.7%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "ARK Invest\u2019s addition of biotech stocks signals renewed investor confidence in the healthcare space",
-          "forecast": {
-            "low": 1.1,
-            "high": 2.7,
-            "direction": "+",
-            "text": "+1.1% to +2.7%"
+            "text": "+1.2% to +2.9%"
           }
         }
       ]
@@ -236,47 +216,37 @@
     {
       "sector": "Technology",
       "read": "Neutral",
-      "score": 49,
+      "score": 47,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Valuation uncertainty and potential bubble burst are driving the Technology sector\u2019s mixed sentiment.",
+          "text": "AI\u2011related stock volatility and rising Fed rate fears are driving the Technology sector\u2019s mixed sentiment.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.6,
+            "low": 2.1,
+            "high": 4.8,
             "direction": "-",
-            "text": "-2.0% to -4.6%"
+            "text": "-2.1% to -4.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "Micron\u2019s claim that the market has peaked too early signals a broader reassessment of chip valuations.",
+          "text": "Nvidia shares fell below $150 even after Jensen Huang\u2019s return, underscoring continued investor caution.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.6,
+            "low": 2.1,
+            "high": 4.8,
             "direction": "-",
-            "text": "-2.0% to -4.6%"
+            "text": "-2.1% to -4.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "Super Micro Computer\u2019s 298% revenue surge yet trading at a fraction of rival valuations highlights a disconnect between earnings growth and market pricing.",
+          "text": "Apple\u2019s near\u201140x earnings multiple is offset by only 5% growth expectations, dampening enthusiasm for the sector.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.6,
+            "low": 2.1,
+            "high": 4.8,
             "direction": "-",
-            "text": "-2.0% to -4.6%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Nvidia\u2019s upcoming Senate testimony and analyst warnings of a sharp swing add to the sector\u2019s volatility risk.",
-          "forecast": {
-            "low": 2.0,
-            "high": 4.6,
-            "direction": "-",
-            "text": "-2.0% to -4.6%"
+            "text": "-2.1% to -4.8%"
           }
         }
       ]

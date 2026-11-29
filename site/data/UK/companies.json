@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28 14:57 UTC",
+  "updated_at": "2026-11-29 14:57 UTC",
   "market": "UK",
   "currency": "\u00a3",
   "companies": [
@@ -13,13 +13,13 @@
       "fcf_per_share": 5.1570545295787245,
       "ebitda_per_share": 11.99473530342483,
       "net_debt_per_share": 7.039226601536475,
-      "sentiment_index": 64.0,
+      "sentiment_index": 71.2,
       "sentiment_breakdown": {
-        "news": 68,
-        "macro": 58
+        "news": 70,
+        "macro": 73
       },
       "base_fair_value": 58.64,
-      "sentiment_adjusted_fair_value": 61.1
+      "sentiment_adjusted_fair_value": 62.37
     },
     {
       "ticker": "BP",
@@ -31,13 +31,13 @@
       "fcf_per_share": 1.1015980479034988,
       "ebitda_per_share": 3.0476423963308408,
       "net_debt_per_share": 1.7188528873968996,
-      "sentiment_index": 64.0,
+      "sentiment_index": 71.2,
       "sentiment_breakdown": {
-        "news": 68,
-        "macro": 58
+        "news": 70,
+        "macro": 73
       },
       "base_fair_value": 9.54,
-      "sentiment_adjusted_fair_value": 9.94
+      "sentiment_adjusted_fair_value": 10.15
     },
     {
       "ticker": "HSBA",
@@ -49,13 +49,13 @@
       "fcf_per_share": null,
       "ebitda_per_share": null,
       "net_debt_per_share": -19.68743322801218,
-      "sentiment_index": 57.4,
+      "sentiment_index": 67.6,
       "sentiment_breakdown": {
-        "news": 57,
-        "macro": 58
+        "news": 64,
+        "macro": 73
       },
       "base_fair_value": 11.88,
-      "sentiment_adjusted_fair_value": 12.14
+      "sentiment_adjusted_fair_value": 12.51
     },
     {
       "ticker": "LLOY",
@@ -66,14 +66,14 @@
       "pe": 9.709999,
       "fcf_per_share": null,
       "ebitda_per_share": null,
-      "net_debt_per_share": -2.9272868624140345,
-      "sentiment_index": 57.4,
+      "net_debt_per_share": -2.9319608977300358,
+      "sentiment_index": 67.6,
       "sentiment_breakdown": {
-        "news": 57,
-        "macro": 58
+        "news": 64,
+        "macro": 73
       },
       "base_fair_value": 1.04,
-      "sentiment_adjusted_fair_value": 1.06
+      "sentiment_adjusted_fair_value": 1.09
     },
     {
       "ticker": "AZN",
@@ -85,13 +85,13 @@
       "fcf_per_share": 3.6288181484022006,
       "ebitda_per_share": 13.72090381759905,
       "net_debt_per_share": 16.866782135465762,
-      "sentiment_index": 57.4,
+      "sentiment_index": 64.0,
       "sentiment_breakdown": {
-        "news": 57,
-        "macro": 58
+        "news": 58,
+        "macro": 73
       },
       "base_fair_value": 57.22,
-      "sentiment_adjusted_fair_value": 58.49
+      "sentiment_adjusted_fair_value": 59.62
     },
     {
       "ticker": "ULVR",
@@ -103,13 +103,13 @@
       "fcf_per_share": 3.1265571656799995,
       "ebitda_per_share": 5.050695242881731,
       "net_debt_per_share": 12.151667858854706,
-      "sentiment_index": 54.4,
+      "sentiment_index": 64.0,
       "sentiment_breakdown": {
-        "news": 52,
-        "macro": 58
+        "news": 58,
+        "macro": 73
       },
       "base_fair_value": 49.3,
-      "sentiment_adjusted_fair_value": 49.95
+      "sentiment_adjusted_fair_value": 51.37
     },
     {
       "ticker": "RIO",
@@ -121,13 +121,13 @@
       "fcf_per_share": 2.865517726870745,
       "ebitda_per_share": 18.259457017541713,
       "net_debt_per_share": 10.635608976279348,
-      "sentiment_index": 58.6,
+      "sentiment_index": 55.6,
       "sentiment_breakdown": {
-        "news": 59,
-        "macro": 58
+        "news": 44,
+        "macro": 73
       },
       "base_fair_value": 45.19,
-      "sentiment_adjusted_fair_value": 46.36
+      "sentiment_adjusted_fair_value": 45.95
     },
     {
       "ticker": "VOD",
@@ -139,13 +139,13 @@
       "fcf_per_share": 0.27603584563616934,
       "ebitda_per_share": 0.4065840852605433,
       "net_debt_per_share": 2.0666297715099335,
-      "sentiment_index": 59.2,
+      "sentiment_index": 65.2,
       "sentiment_breakdown": {
         "news": 60,
-        "macro": 58
+        "macro": 73
       },
       "base_fair_value": 4.35,
-      "sentiment_adjusted_fair_value": 4.47
+      "sentiment_adjusted_fair_value": 4.55
     }
   ]
 }
