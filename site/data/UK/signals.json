@@ -1,186 +1,176 @@
 {
-  "updated_at": "2026-11-29 14:57 UTC",
+  "updated_at": "2026-11-30 18:13 UTC",
   "market": "UK",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Staples",
-      "read": "Bullish",
-      "score": 64,
+      "read": "Neutral",
+      "score": 42,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Staples sector is benefiting from a 3.4% rise in the FTSE 100, which has helped lift the broader market.",
+          "text": "Consumer Staples sector is bearish mainly due to rate\u2011worry\u2011driven weakness in housing and mid\u2011cap stocks.",
           "forecast": {
-            "low": 1.3,
-            "high": 2.6,
-            "direction": "+",
-            "text": "+1.3% to +2.6%"
+            "low": 1.2,
+            "high": 2.3,
+            "direction": "-",
+            "text": "-1.2% to -2.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Investors are favoring FTSE 100 stocks over AI, increasing demand for staples within the index.",
+          "text": "Vistry shares collapsed 75% and triggered a broader sell\u2011off in housing stocks",
           "forecast": {
-            "low": 1.3,
-            "high": 2.6,
-            "direction": "+",
-            "text": "+1.3% to +2.6%"
+            "low": 1.2,
+            "high": 2.3,
+            "direction": "-",
+            "text": "-1.2% to -2.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "European stocks have clawed back AI losses, contributing to the overall market rally that supports consumer staples.",
+          "text": "Rate concerns have pushed the FTSE 250 lower for a third month, weighing on mid\u2011cap exposure",
           "forecast": {
-            "low": 1.3,
-            "high": 2.6,
-            "direction": "+",
-            "text": "+1.3% to +2.6%"
+            "low": 1.2,
+            "high": 2.3,
+            "direction": "-",
+            "text": "-1.2% to -2.3%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Bullish",
-      "score": 71,
+      "read": "Neutral",
+      "score": 42,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Energy sector is benefiting from the recent FTSE 100 rally, which has lifted commodity\u2011heavy stocks and boosted investor confidence in the sector.",
+          "text": "Higher interest rates are weighing on the energy sector by dampening investment and demand for energy infrastructure.",
           "forecast": {
-            "low": 1.4,
-            "high": 3.5,
-            "direction": "+",
-            "text": "+1.4% to +3.5%"
+            "low": 1.2,
+            "high": 2.9,
+            "direction": "-",
+            "text": "-1.2% to -2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "The FTSE 100\u2019s 3.4% weekly gain has lifted energy names that are sensitive to market breadth and investor sentiment.",
+          "text": "Stocks struggle as Vistry warning knocks builders",
           "forecast": {
-            "low": 1.4,
-            "high": 3.5,
-            "direction": "+",
-            "text": "+1.4% to +3.5%"
+            "low": 1.2,
+            "high": 2.9,
+            "direction": "-",
+            "text": "-1.2% to -2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "The sector\u2019s positive outlook is reinforced by the broader market\u2019s recovery from AI\u2011related sell\u2011offs, indicating a shift back to traditional growth drivers.",
+          "text": "FTSE 250 falls for third month as rate worries hit UK mid\u2011caps",
           "forecast": {
-            "low": 1.4,
-            "high": 3.5,
-            "direction": "+",
-            "text": "+1.4% to +3.5%"
+            "low": 1.2,
+            "high": 2.9,
+            "direction": "-",
+            "text": "-1.2% to -2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Energy stocks are also likely to receive a lift from the anticipated rates event, which is expected to support commodity prices and earnings forecasts.",
+          "text": "FTSE 100 Edges Lower as Vistry Shares Collapse 75% and Housing Stocks Tumble",
           "forecast": {
-            "low": 1.4,
-            "high": 3.5,
-            "direction": "+",
-            "text": "+1.4% to +3.5%"
+            "low": 1.2,
+            "high": 2.9,
+            "direction": "-",
+            "text": "-1.2% to -2.9%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Bullish",
-      "score": 68,
+      "read": "Neutral",
+      "score": 53,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Higher interest rates are lifting the Financials sector by boosting bank and insurance yields.",
+          "text": "Rate\u2011related concerns are weighing on the Financials sector, dampening investor sentiment.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.8,
+            "low": 2.1,
+            "high": 5.3,
             "direction": "+",
-            "text": "+2.7% to +6.8%"
+            "text": "+2.1% to +5.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "M&G (MNG) offers double the FTSE 100\u2019s average yield and a track record of dividend growth, reflecting a rate\u2011sensitive earnings boost.",
+          "text": "The collapse of Vistry shares and the broader decline in housebuilder stocks have contributed to a negative tone for financials.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.8,
+            "low": 2.1,
+            "high": 5.3,
             "direction": "+",
-            "text": "+2.7% to +6.8%"
+            "text": "+2.1% to +5.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Investors are shifting into FTSE 100 stocks, driving the index up 3.4% this week and supporting financials exposure.",
+          "text": "Persistent rate\u2011worry sentiment has led to a broader sell\u2011off in UK mid\u2011caps and FTSE 100, indirectly affecting financial institutions.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.8,
+            "low": 2.1,
+            "high": 5.3,
             "direction": "+",
-            "text": "+2.7% to +6.8%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The broader market\u2019s recovery after a steep crash has increased demand for rate\u2011sensitive financial shares.",
-          "forecast": {
-            "low": 2.7,
-            "high": 6.8,
-            "direction": "+",
-            "text": "+2.7% to +6.8%"
+            "text": "+2.1% to +5.3%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Bullish",
-      "score": 64,
+      "read": "Neutral",
+      "score": 51,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Healthcare sector is benefiting from a combination of attractive dividend yields and strategic corporate actions that enhance its valuation.",
+          "text": "The Healthcare sector remains mixed as rate worries dominate market sentiment.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.2,
+            "low": 1.0,
+            "high": 2.5,
             "direction": "+",
-            "text": "+1.3% to +3.2%"
+            "text": "+1.0% to +2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "M&G\u2019s offer of double the FTSE 100\u2019s average yield and its track record of dividend growth boosts investor confidence in the sector",
+          "text": "Vistry\u2019s warning has weighed on housing stocks, contributing to broader market volatility.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.2,
+            "low": 1.0,
+            "high": 2.5,
             "direction": "+",
-            "text": "+1.3% to +3.2%"
+            "text": "+1.0% to +2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "AstraZeneca\u2019s significant share purchase by Anna Olive Manz signals strong insider confidence and supports the stock\u2019s valuation",
+          "text": "The FTSE 250\u2019s third\u2011month decline reflects persistent rate\u2011related concerns across mid\u2011caps.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.2,
+            "low": 1.0,
+            "high": 2.5,
             "direction": "+",
-            "text": "+1.3% to +3.2%"
+            "text": "+1.0% to +2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "GSK\u2019s recent China approval provides a new revenue stream and positions the company for growth in a key market",
+          "text": "An FDA review of GSK\u2019s Jideytro introduces additional uncertainty for pharmaceutical stocks.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.2,
+            "low": 1.0,
+            "high": 2.5,
             "direction": "+",
-            "text": "+1.3% to +3.2%"
+            "text": "+1.0% to +2.5%"
           }
         }
       ]
@@ -188,95 +178,75 @@
     {
       "sector": "Materials",
       "read": "Neutral",
-      "score": 56,
+      "score": 59,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Materials sector is gaining momentum as mining stocks rebound and gold-led gains lift the broader FTSE 100.",
+          "text": "The Materials sector\u2019s bullish sentiment is primarily driven by a commodities\u2011led lift in energy and mining stocks.",
           "forecast": {
-            "low": 1.7,
-            "high": 3.9,
+            "low": 1.8,
+            "high": 4.1,
             "direction": "+",
-            "text": "+1.7% to +3.9%"
+            "text": "+1.8% to +4.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "FTSE 100\u2019s 3.4% weekly gain lifts commodity\u2011heavy materials names",
+          "text": "Silvercorp Metals\u2019 performance is being closely watched as a potential catalyst for TSX metal & mining stocks.",
           "forecast": {
-            "low": 1.7,
-            "high": 3.9,
+            "low": 1.8,
+            "high": 4.1,
             "direction": "+",
-            "text": "+1.7% to +3.9%"
+            "text": "+1.8% to +4.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Gold\u2019s price rise underpins ASX mining stocks\u2019 7.56% rebound",
+          "text": "The recent rise in the FTSE 100, supported by gains in the energy and mining segments, reinforces the positive outlook for the sector.",
           "forecast": {
-            "low": 1.7,
-            "high": 3.9,
+            "low": 1.8,
+            "high": 4.1,
             "direction": "+",
-            "text": "+1.7% to +3.9%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "A weaker euro near a 19\u2011month low boosts demand for commodities, supporting materials exposure",
-          "forecast": {
-            "low": 1.7,
-            "high": 3.9,
-            "direction": "+",
-            "text": "+1.7% to +3.9%"
+            "text": "+1.8% to +4.1%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Bullish",
-      "score": 65,
+      "read": "Neutral",
+      "score": 47,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Lower interest rates are lifting the Technology sector by reducing borrowing costs and boosting investor appetite for growth stocks.",
+          "text": "The Technology sector is being dragged down by a sharp decline in housing and builder stocks following Vistry\u2019s warning, which has pressured the broader market.",
           "forecast": {
-            "low": 3.2,
-            "high": 7.8,
-            "direction": "+",
-            "text": "+3.2% to +7.8%"
+            "low": 2.7,
+            "high": 6.4,
+            "direction": "-",
+            "text": "-2.7% to -6.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "European stocks are recovering from AI losses as the FTSE 100 gains 3.4% this week, indicating renewed confidence in tech exposure.",
+          "text": "Rate concerns are weighing on UK mid\u2011caps, contributing to a broader sell\u2011off in the FTSE 250.",
           "forecast": {
-            "low": 3.2,
-            "high": 7.8,
-            "direction": "+",
-            "text": "+3.2% to +7.8%"
+            "low": 2.7,
+            "high": 6.4,
+            "direction": "-",
+            "text": "-2.7% to -6.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "M&G\u2019s double\u2011yield offer and Vodafone\u2019s attractive valuation relative to sales suggest dividend\u2011friendly tech names are drawing interest.",
+          "text": "The FTSE 100 edged lower as the collapse in Vistry shares and the slump in housing stocks pulled the index down.",
           "forecast": {
-            "low": 3.2,
-            "high": 7.8,
-            "direction": "+",
-            "text": "+3.2% to +7.8%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The sector\u2019s bullish sentiment (65/100) reflects a broader market shift toward high\u2011growth, high\u2011valuation tech stocks amid a supportive rates environment.",
-          "forecast": {
-            "low": 3.2,
-            "high": 7.8,
-            "direction": "+",
-            "text": "+3.2% to +7.8%"
+            "low": 2.7,
+            "high": 6.4,
+            "direction": "-",
+            "text": "-2.7% to -6.4%"
           }
         }
       ]

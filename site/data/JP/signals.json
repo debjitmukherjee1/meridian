@@ -1,118 +1,138 @@
 {
-  "updated_at": "2026-11-29 14:57 UTC",
+  "updated_at": "2026-11-30 18:13 UTC",
   "market": "JP",
   "macro_theme": "Consumer demand signals dominate headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
-      "read": "Neutral",
-      "score": 42,
+      "read": "Bullish",
+      "score": 65,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Discretionary sector is bearish due to a demand shock that has reduced consumer spending on discretionary goods.",
+          "text": "The Consumer Discretionary sector is benefiting from a surge in demand for automotive and technology-enabled discretionary products driven by Japan\u2019s renewed focus on AI and chip integration.",
           "forecast": {
-            "low": 2.9,
-            "high": 6.4,
-            "direction": "-",
-            "text": "-2.9% to -6.4%"
+            "low": 3.2,
+            "high": 7.2,
+            "direction": "+",
+            "text": "+3.2% to +7.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japan\u2019s EV subsidy program has run dry, leaving dealers and drivers unable to afford new vehicles, which dampens automotive sales.",
+          "text": "Japan\u2019s AI and chip initiatives are boosting demand for high-tech vehicles, as seen with Toyota\u2019s US-built Camry sales and Nvidia tie\u2011ups with chip makers.",
           "forecast": {
-            "low": 2.9,
-            "high": 6.4,
-            "direction": "-",
-            "text": "-2.9% to -6.4%"
+            "low": 3.2,
+            "high": 7.2,
+            "direction": "+",
+            "text": "+3.2% to +7.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Toyota, Honda, Nissan and other Japanese automakers are cutting costs and admitting that their American\u2011made vehicles do not meet Japanese standards, eroding brand confidence and sales.",
+          "text": "The rebound of the Nikkei 225 on chip and AI stocks signals stronger consumer appetite for tech\u2011enhanced discretionary goods.",
           "forecast": {
-            "low": 2.9,
-            "high": 6.4,
-            "direction": "-",
-            "text": "-2.9% to -6.4%"
+            "low": 3.2,
+            "high": 7.2,
+            "direction": "+",
+            "text": "+3.2% to +7.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "China\u2019s response to the Taiwan election with a call for \u2018reunification\u2019 has heightened geopolitical uncertainty, dampening consumer confidence and cross\u2011border retail activity.",
+          "text": "Toyota\u2019s shift to U.S.-built models to meet Japanese standards is expected to lift sales volumes and support the sector\u2019s growth.",
           "forecast": {
-            "low": 2.9,
-            "high": 6.4,
-            "direction": "-",
-            "text": "-2.9% to -6.4%"
+            "low": 3.2,
+            "high": 7.2,
+            "direction": "+",
+            "text": "+3.2% to +7.2%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Neutral",
-      "score": 53,
+      "read": "Bullish",
+      "score": 62,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "No clear impact on the Energy sector from these headlines.",
+          "text": "The surge in AI chip manufacturing in Japan is driving a significant increase in electricity demand, boosting the energy sector.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.4,
+            "low": 3.1,
+            "high": 7.4,
             "direction": "+",
-            "text": "+2.7% to +6.4%"
+            "text": "+3.1% to +7.4%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The Nvidia tie\u2011up is accelerating chip production, which requires substantial power consumption.",
+          "forecast": {
+            "low": 3.1,
+            "high": 7.4,
+            "direction": "+",
+            "text": "+3.1% to +7.4%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "SoftBank\u2019s rebound signals heightened investment in technology infrastructure, further raising energy usage.",
+          "forecast": {
+            "low": 3.1,
+            "high": 7.4,
+            "direction": "+",
+            "text": "+3.1% to +7.4%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Japan\u2019s benchmark Nikkei\u2019s recovery on chip and AI stocks indicates a broader market rally that supports higher energy demand.",
+          "forecast": {
+            "low": 3.1,
+            "high": 7.4,
+            "direction": "+",
+            "text": "+3.1% to +7.4%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Bearish",
-      "score": 35,
+      "read": "Bullish",
+      "score": 62,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Demand shock in China and Japan has sharply reduced consumer spending, cutting financial sector earnings.",
+          "text": "Higher interest rates are poised to lift Japanese banks, driving the Financials sector higher.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.5,
-            "direction": "-",
-            "text": "-2.0% to -4.5%"
+            "low": 1.9,
+            "high": 4.3,
+            "direction": "+",
+            "text": "+1.9% to +4.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "China\u2019s reduced consumer spending following political tensions and a new call for \u2018reunification\u2019 dampens retail and banking activity.",
+          "text": "The rebound of Nikkei 225 on chip and AI stocks, including a 12.6% jump in Kioxia tied to Nvidia, signals strong tech momentum.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.5,
-            "direction": "-",
-            "text": "-2.0% to -4.5%"
+            "low": 1.9,
+            "high": 4.3,
+            "direction": "+",
+            "text": "+1.9% to +4.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japan\u2019s EV subsidy program runs dry, leaving dealers and drivers in lurch and curbing automotive financing demand.",
+          "text": "Japan Post Bank and other Japanese banks are positioned to benefit from the anticipated rise in rates, adding upside to the sector.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.5,
-            "direction": "-",
-            "text": "-2.0% to -4.5%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Geopolitical tensions in the region have prompted countries to hedge against great\u2011power deals, tightening credit conditions and further dampening financial activity.",
-          "forecast": {
-            "low": 2.0,
-            "high": 4.5,
-            "direction": "-",
-            "text": "-2.0% to -4.5%"
+            "low": 1.9,
+            "high": 4.3,
+            "direction": "+",
+            "text": "+1.9% to +4.3%"
           }
         }
       ]
@@ -120,17 +140,17 @@
     {
       "sector": "Healthcare",
       "read": "Neutral",
-      "score": 44,
+      "score": 58,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Demand shock event is the primary driver of the bearish sentiment in the Healthcare sector.",
+          "text": "No discernible impact on the Healthcare sector from the provided headlines.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
-            "direction": "-",
-            "text": "-1.1% to -2.8%"
+            "low": 1.2,
+            "high": 2.9,
+            "direction": "+",
+            "text": "+1.2% to +2.9%"
           }
         }
       ]
@@ -138,95 +158,95 @@
     {
       "sector": "Industrials",
       "read": "Neutral",
-      "score": 48,
+      "score": 59,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Geopolitical tensions in China and Taiwan dampen industrial demand, leading to mixed sentiment.",
+          "text": "AI\u2011driven demand for industrial equipment is boosting the Industrials sector.",
           "forecast": {
-            "low": 2.1,
-            "high": 4.7,
-            "direction": "-",
-            "text": "-2.1% to -4.7%"
+            "low": 2.4,
+            "high": 5.3,
+            "direction": "+",
+            "text": "+2.4% to +5.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japan\u2019s EV subsidy program runs dry, hurting automotive manufacturing and supply chains.",
+          "text": "Nikkei\u2019s rebound above 60,000 on chip and AI stock buying signals strong demand for industrial components.",
           "forecast": {
-            "low": 2.1,
-            "high": 4.7,
-            "direction": "-",
-            "text": "-2.1% to -4.7%"
+            "low": 2.4,
+            "high": 5.3,
+            "direction": "+",
+            "text": "+2.4% to +5.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Hitachi shares stagnate as investors seek fresher growth stories, reflecting broader industrial uncertainty.",
+          "text": "Nvidia\u2019s tie\u2011up with Kioxia is lifting chip production, increasing orders for industrial machinery.",
           "forecast": {
-            "low": 2.1,
-            "high": 4.7,
-            "direction": "-",
-            "text": "-2.1% to -4.7%"
+            "low": 2.4,
+            "high": 5.3,
+            "direction": "+",
+            "text": "+2.4% to +5.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "The spread of \u2018Plan\u202fB\u2019 as countries hedge against great\u2011power deals signals shifting supply\u2011chain dynamics that further complicate demand forecasts.",
+          "text": "Japan\u2019s benchmark recovery reflects heightened investor interest in AI and semiconductor manufacturing assets.",
           "forecast": {
-            "low": 2.1,
-            "high": 4.7,
-            "direction": "-",
-            "text": "-2.1% to -4.7%"
+            "low": 2.4,
+            "high": 5.3,
+            "direction": "+",
+            "text": "+2.4% to +5.3%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Bearish",
-      "score": 38,
+      "read": "Neutral",
+      "score": 58,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Demand shock in China\u2019s technology market is dragging the sector into a bearish stance.",
+          "text": "The Technology sector\u2019s bullish sentiment is primarily driven by strong performance and optimism in Japan\u2019s AI and semiconductor stocks, particularly Nvidia-related activities and SoftBank\u2019s rebound.",
           "forecast": {
-            "low": 2.5,
-            "high": 5.6,
-            "direction": "-",
-            "text": "-2.5% to -5.6%"
+            "low": 2.3,
+            "high": 5.2,
+            "direction": "+",
+            "text": "+2.3% to +5.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "China\u2019s reaction to the Taiwan election has heightened geopolitical uncertainty, dampening tech investment and sales.",
+          "text": "Nikkei 225 rebounds above 60,000 on gains in chip and AI shares, reflecting investor confidence in the sector.",
           "forecast": {
-            "low": 2.5,
-            "high": 5.6,
-            "direction": "-",
-            "text": "-2.5% to -5.6%"
+            "low": 2.3,
+            "high": 5.2,
+            "direction": "+",
+            "text": "+2.3% to +5.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Sony\u2019s share price gap down reflects broader weakness in consumer electronics demand.",
+          "text": "Kioxia\u2019s 12.6% surge on a Nvidia tie\u2011up highlights the impact of strategic partnerships on tech valuations.",
           "forecast": {
-            "low": 2.5,
-            "high": 5.6,
-            "direction": "-",
-            "text": "-2.5% to -5.6%"
+            "low": 2.3,
+            "high": 5.2,
+            "direction": "+",
+            "text": "+2.3% to +5.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japan\u2019s EV subsidy program ending has reduced demand for automotive electronics, further weighing on tech earnings.",
+          "text": "SoftBank Group\u2019s stock recovery contributes to broader tech rally momentum in Japan.",
           "forecast": {
-            "low": 2.5,
-            "high": 5.6,
-            "direction": "-",
-            "text": "-2.5% to -5.6%"
+            "low": 2.3,
+            "high": 5.2,
+            "direction": "+",
+            "text": "+2.3% to +5.2%"
           }
         }
       ]
