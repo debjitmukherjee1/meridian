@@ -1,90 +1,90 @@
 {
-  "updated_at": "2026-11-30 18:13 UTC",
+  "updated_at": "2026-12-02 01:02 UTC",
   "market": "UK",
-  "macro_theme": "Rate-policy commentary dominates headlines",
+  "macro_theme": "Consumer demand signals dominate headlines",
   "signals": [
     {
       "sector": "Consumer Staples",
-      "read": "Neutral",
-      "score": 42,
-      "event_type": "rates",
+      "read": "Bullish",
+      "score": 62,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Consumer Staples sector is bearish mainly due to rate\u2011worry\u2011driven weakness in housing and mid\u2011cap stocks.",
+          "text": "Consumer staples are bullish due to a demand shock event driven by strong retail sales, particularly at Tesco.",
           "forecast": {
             "low": 1.2,
-            "high": 2.3,
-            "direction": "-",
-            "text": "-1.2% to -2.3%"
+            "high": 3.1,
+            "direction": "+",
+            "text": "+1.2% to +3.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Vistry shares collapsed 75% and triggered a broader sell\u2011off in housing stocks",
+          "text": "Tesco shares are attracting investors amid a surge in retail demand, indicating robust consumer spending.",
           "forecast": {
             "low": 1.2,
-            "high": 2.3,
-            "direction": "-",
-            "text": "-1.2% to -2.3%"
+            "high": 3.1,
+            "direction": "+",
+            "text": "+1.2% to +3.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Rate concerns have pushed the FTSE 250 lower for a third month, weighing on mid\u2011cap exposure",
+          "text": "UK PMI reached a six\u2011month high, signalling broader economic momentum that benefits staples.",
           "forecast": {
             "low": 1.2,
-            "high": 2.3,
-            "direction": "-",
-            "text": "-1.2% to -2.3%"
+            "high": 3.1,
+            "direction": "+",
+            "text": "+1.2% to +3.1%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Diageo\u2019s share price approaching resistance suggests confidence in the beverage sector, a key component of consumer staples.",
+          "forecast": {
+            "low": 1.2,
+            "high": 3.1,
+            "direction": "+",
+            "text": "+1.2% to +3.1%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Neutral",
-      "score": 42,
-      "event_type": "rates",
+      "read": "Bullish",
+      "score": 66,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Higher interest rates are weighing on the energy sector by dampening investment and demand for energy infrastructure.",
+          "text": "Energy stocks led the FTSE 100 rally to a two\u2011week high.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.9,
-            "direction": "-",
-            "text": "-1.2% to -2.9%"
+            "low": 3.3,
+            "high": 7.9,
+            "direction": "+",
+            "text": "+3.3% to +7.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Stocks struggle as Vistry warning knocks builders",
+          "text": "Banks and commodities also posted gains, boosting the index.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.9,
-            "direction": "-",
-            "text": "-1.2% to -2.9%"
+            "low": 3.3,
+            "high": 7.9,
+            "direction": "+",
+            "text": "+3.3% to +7.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "FTSE 250 falls for third month as rate worries hit UK mid\u2011caps",
+          "text": "The UK PMI hit a six\u2011month high, signalling stronger economic activity.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.9,
-            "direction": "-",
-            "text": "-1.2% to -2.9%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "FTSE 100 Edges Lower as Vistry Shares Collapse 75% and Housing Stocks Tumble",
-          "forecast": {
-            "low": 1.2,
-            "high": 2.9,
-            "direction": "-",
-            "text": "-1.2% to -2.9%"
+            "low": 3.3,
+            "high": 7.9,
+            "direction": "+",
+            "text": "+3.3% to +7.9%"
           }
         }
       ]
@@ -92,37 +92,47 @@
     {
       "sector": "Financials",
       "read": "Neutral",
-      "score": 53,
-      "event_type": "rates",
+      "score": 51,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Rate\u2011related concerns are weighing on the Financials sector, dampening investor sentiment.",
+          "text": "The Financials sector is experiencing a mixed outlook as gains in banks and energy stocks are offset by volatility in mining and broader market uncertainty.",
           "forecast": {
-            "low": 2.1,
-            "high": 5.3,
+            "low": 1.5,
+            "high": 3.6,
             "direction": "+",
-            "text": "+2.1% to +5.3%"
+            "text": "+1.5% to +3.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "The collapse of Vistry shares and the broader decline in housebuilder stocks have contributed to a negative tone for financials.",
+          "text": "Banks are leading the rally, contributing to a two\u2011week high in the FTSE 100.",
           "forecast": {
-            "low": 2.1,
-            "high": 5.3,
+            "low": 1.5,
+            "high": 3.6,
             "direction": "+",
-            "text": "+2.1% to +5.3%"
+            "text": "+1.5% to +3.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Persistent rate\u2011worry sentiment has led to a broader sell\u2011off in UK mid\u2011caps and FTSE 100, indirectly affecting financial institutions.",
+          "text": "Energy stocks are also driving gains, reflecting commodity\u2011related momentum.",
           "forecast": {
-            "low": 2.1,
-            "high": 5.3,
+            "low": 1.5,
+            "high": 3.6,
             "direction": "+",
-            "text": "+2.1% to +5.3%"
+            "text": "+1.5% to +3.6%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Mining stocks are rallying, adding to the sector\u2019s mixed performance amid broader market volatility.",
+          "forecast": {
+            "low": 1.5,
+            "high": 3.6,
+            "direction": "+",
+            "text": "+1.5% to +3.6%"
           }
         }
       ]
@@ -130,12 +140,12 @@
     {
       "sector": "Healthcare",
       "read": "Neutral",
-      "score": 51,
-      "event_type": "rates",
+      "score": 50,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "The Healthcare sector remains mixed as rate worries dominate market sentiment.",
+          "text": "GSK shares fell after a Bank of America downgrade, weighing on the healthcare sector.",
           "forecast": {
             "low": 1.0,
             "high": 2.5,
@@ -145,7 +155,7 @@
         },
         {
           "role": "supporting",
-          "text": "Vistry\u2019s warning has weighed on housing stocks, contributing to broader market volatility.",
+          "text": "FTSE 100 rose on gains in banks, mining and energy, reflecting broader market strength.",
           "forecast": {
             "low": 1.0,
             "high": 2.5,
@@ -155,17 +165,7 @@
         },
         {
           "role": "supporting",
-          "text": "The FTSE 250\u2019s third\u2011month decline reflects persistent rate\u2011related concerns across mid\u2011caps.",
-          "forecast": {
-            "low": 1.0,
-            "high": 2.5,
-            "direction": "+",
-            "text": "+1.0% to +2.5%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "An FDA review of GSK\u2019s Jideytro introduces additional uncertainty for pharmaceutical stocks.",
+          "text": "UK PMI hit a six\u2011month high, indicating a demand shock that supports the sector\u2019s mixed outlook.",
           "forecast": {
             "low": 1.0,
             "high": 2.5,
@@ -177,38 +177,48 @@
     },
     {
       "sector": "Materials",
-      "read": "Neutral",
-      "score": 59,
-      "event_type": "rates",
+      "read": "Bullish",
+      "score": 60,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "The Materials sector\u2019s bullish sentiment is primarily driven by a commodities\u2011led lift in energy and mining stocks.",
+          "text": "Minerals stocks are driving a bullish rally in the Materials sector.",
           "forecast": {
-            "low": 1.8,
-            "high": 4.1,
+            "low": 3.0,
+            "high": 6.6,
             "direction": "+",
-            "text": "+1.8% to +4.1%"
+            "text": "+3.0% to +6.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Silvercorp Metals\u2019 performance is being closely watched as a potential catalyst for TSX metal & mining stocks.",
+          "text": "UK PMI reached a six\u2011month high, boosting confidence in industrial demand.",
           "forecast": {
-            "low": 1.8,
-            "high": 4.1,
+            "low": 3.0,
+            "high": 6.6,
             "direction": "+",
-            "text": "+1.8% to +4.1%"
+            "text": "+3.0% to +6.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "The recent rise in the FTSE 100, supported by gains in the energy and mining segments, reinforces the positive outlook for the sector.",
+          "text": "Commodity shares, including metals, posted gains that lifted the FTSE 100 to a two\u2011week high.",
           "forecast": {
-            "low": 1.8,
-            "high": 4.1,
+            "low": 3.0,
+            "high": 6.6,
             "direction": "+",
-            "text": "+1.8% to +4.1%"
+            "text": "+3.0% to +6.6%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Banking sector strength helped lift the broader market, indirectly supporting materials exposure.",
+          "forecast": {
+            "low": 3.0,
+            "high": 6.6,
+            "direction": "+",
+            "text": "+3.0% to +6.6%"
           }
         }
       ]
@@ -216,37 +226,37 @@
     {
       "sector": "Technology",
       "read": "Neutral",
-      "score": 47,
-      "event_type": "rates",
+      "score": 59,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "The Technology sector is being dragged down by a sharp decline in housing and builder stocks following Vistry\u2019s warning, which has pressured the broader market.",
+          "text": "The Technology sector benefits from the overall UK market rally, reflected in the FTSE 100\u2019s two\u2011week high and a strong UK PMI, signalling heightened investor confidence and economic expansion.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.4,
-            "direction": "-",
-            "text": "-2.7% to -6.4%"
+            "low": 2.4,
+            "high": 5.3,
+            "direction": "+",
+            "text": "+2.4% to +5.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Rate concerns are weighing on UK mid\u2011caps, contributing to a broader sell\u2011off in the FTSE 250.",
+          "text": "FTSE 100\u2019s gains, led by banks, mining and energy, lift the broader market and support tech stocks.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.4,
-            "direction": "-",
-            "text": "-2.7% to -6.4%"
+            "low": 2.4,
+            "high": 5.3,
+            "direction": "+",
+            "text": "+2.4% to +5.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "The FTSE 100 edged lower as the collapse in Vistry shares and the slump in housing stocks pulled the index down.",
+          "text": "UK PMI hitting a six\u2011month high indicates expanding economic activity, boosting demand for technology products and services.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.4,
-            "direction": "-",
-            "text": "-2.7% to -6.4%"
+            "low": 2.4,
+            "high": 5.3,
+            "direction": "+",
+            "text": "+2.4% to +5.3%"
           }
         }
       ]
