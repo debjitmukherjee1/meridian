@@ -1,42 +1,22 @@
 {
-  "updated_at": "2026-12-02 01:02 UTC",
+  "updated_at": "2026-12-03 06:07 UTC",
   "market": "US",
-  "macro_theme": "Consumer demand signals dominate headlines",
+  "macro_theme": "Geopolitical conflict raises energy-sector risk",
   "signals": [
     {
       "sector": "Consumer Discretionary",
-      "read": "Neutral",
-      "score": 56,
-      "event_type": "demand_shock",
+      "read": "Bullish",
+      "score": 61,
+      "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "Strong consumer spending is driving the Consumer Discretionary sector\u2019s bullish sentiment.",
+          "text": "No clear supply event impact is evident from the provided headlines.",
           "forecast": {
-            "low": 2.8,
-            "high": 6.2,
+            "low": 1.8,
+            "high": 4.3,
             "direction": "+",
-            "text": "+2.8% to +6.2%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Record weekend retail spending indicates robust demand for discretionary goods.",
-          "forecast": {
-            "low": 2.8,
-            "high": 6.2,
-            "direction": "+",
-            "text": "+2.8% to +6.2%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Positive tax collections in West Virginia reflect sustained consumer purchasing power.",
-          "forecast": {
-            "low": 2.8,
-            "high": 6.2,
-            "direction": "+",
-            "text": "+2.8% to +6.2%"
+            "text": "+1.8% to +4.3%"
           }
         }
       ]
@@ -44,123 +24,133 @@
     {
       "sector": "Consumer Staples",
       "read": "Neutral",
-      "score": 49,
-      "event_type": "demand_shock",
+      "score": 48,
+      "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "Record consumer spending this weekend has spurred a demand shock, yet consumer staples stocks remain muted.",
+          "text": "Consumer Staples sentiment remains mixed as unrelated geopolitical and regulatory developments in the tech sector create uncertainty for the broader market.",
           "forecast": {
             "low": 1.0,
-            "high": 2.5,
+            "high": 2.6,
             "direction": "-",
-            "text": "-1.0% to -2.5%"
+            "text": "-1.0% to -2.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Retail stocks are not rising despite the record weekend spending.",
+          "text": "Tech companies\u2019 push for advanced encryption and NSA\u2019s cryptographic upgrade signal heightened regulatory scrutiny, potentially affecting consumer spending patterns.",
           "forecast": {
             "low": 1.0,
-            "high": 2.5,
+            "high": 2.6,
             "direction": "-",
-            "text": "-1.0% to -2.5%"
+            "text": "-1.0% to -2.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "The holiday rewards launch could change the bull case for Casey's (CASY).",
+          "text": "European leaders\u2019 concerns over U.S.-owned social\u2011media companies add geopolitical risk, which can spill over into the consumer staples sector.",
           "forecast": {
             "low": 1.0,
-            "high": 2.5,
+            "high": 2.6,
             "direction": "-",
-            "text": "-1.0% to -2.5%"
+            "text": "-1.0% to -2.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Several consumer staples stocks fell the most in November 2026.",
+          "text": "The mixed performance of major tech stocks, such as Salesforce and Nvidia, contributes to overall market volatility that dampens confidence in staples stocks.",
           "forecast": {
             "low": 1.0,
-            "high": 2.5,
+            "high": 2.6,
             "direction": "-",
-            "text": "-1.0% to -2.5%"
+            "text": "-1.0% to -2.6%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Neutral",
-      "score": 60,
-      "event_type": "demand_shock",
+      "read": "Bullish",
+      "score": 66,
+      "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "Iraq\u2019s potential exit from OPEC and its push for higher oil output amid quota disputes are driving the Energy sector\u2019s bullish sentiment.",
+          "text": "Oil prices have risen, reflecting heightened Middle East supply risks.",
           "forecast": {
-            "low": 3.0,
-            "high": 7.2,
+            "low": 5.3,
+            "high": 11.9,
             "direction": "+",
-            "text": "+3.0% to +7.2%"
+            "text": "+5.3% to +11.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Iraq is reportedly weighing an exit from OPEC, which could reduce supply constraints.",
+          "text": "Oil prices up on 02-12-26 amid geopolitical concerns.",
           "forecast": {
-            "low": 3.0,
-            "high": 7.2,
+            "low": 5.3,
+            "high": 11.9,
             "direction": "+",
-            "text": "+3.0% to +7.2%"
+            "text": "+5.3% to +11.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Iraq seeks higher oil output amid an OPEC quota dispute, indicating increased production pressure.",
+          "text": "Oil prices edged lower earlier, but the net trend remains upward due to supply fears.",
           "forecast": {
-            "low": 3.0,
-            "high": 7.2,
+            "low": 5.3,
+            "high": 11.9,
             "direction": "+",
-            "text": "+3.0% to +7.2%"
+            "text": "+5.3% to +11.9%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Bullish",
-      "score": 60,
-      "event_type": "demand_shock",
+      "read": "Neutral",
+      "score": 51,
+      "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "Consumer demand shock from record weekend spending is driving a bullish sentiment in the Financials sector.",
+          "text": "Geopolitical tensions over U.S.-owned social\u2011media companies create uncertainty for the financial sector.",
           "forecast": {
-            "low": 1.8,
-            "high": 4.2,
+            "low": 1.0,
+            "high": 3.1,
             "direction": "+",
-            "text": "+1.8% to +4.2%"
+            "text": "+1.0% to +3.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Zip's planned US\u2011Australia breakup and Nasdaq listing signals increased payment\u2011processing activity.",
+          "text": "U.S. tech firms urging rapid migration to advanced encryption amid AI and quantum threats may increase compliance costs for banks.",
           "forecast": {
-            "low": 1.8,
-            "high": 4.2,
+            "low": 1.0,
+            "high": 3.1,
             "direction": "+",
-            "text": "+1.8% to +4.2%"
+            "text": "+1.0% to +3.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Sector update notes a Tuesday afternoon advance in financial stocks, reflecting broader market optimism.",
+          "text": "NSA\u2019s call for immediate cryptographic upgrades signals heightened regulatory scrutiny on financial data security.",
           "forecast": {
-            "low": 1.8,
-            "high": 4.2,
+            "low": 1.0,
+            "high": 3.1,
             "direction": "+",
-            "text": "+1.8% to +4.2%"
+            "text": "+1.0% to +3.1%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The mixed sentiment reflects the balance between potential regulatory burdens and opportunities for fintech innovation.",
+          "forecast": {
+            "low": 1.0,
+            "high": 3.1,
+            "direction": "+",
+            "text": "+1.0% to +3.1%"
           }
         }
       ]
@@ -168,37 +158,27 @@
     {
       "sector": "Healthcare",
       "read": "Neutral",
-      "score": 54,
-      "event_type": "demand_shock",
+      "score": 60,
+      "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "Healthcare stocks slipped amid corporate restructuring and leadership changes.",
+          "text": "Biotech stocks are gaining as the broader AI sell\u2011off deepens, supporting a bullish outlook for the healthcare sector.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.7,
+            "low": 0.6,
+            "high": 2.4,
             "direction": "+",
-            "text": "+1.1% to +2.7%"
+            "text": "+0.6% to +2.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Novo Nordisk trimmed roles, signaling cost\u2011cutting pressures.",
+          "text": "The AI sell\u2011off is driving investors toward biotech as a defensive play.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.7,
+            "low": 0.6,
+            "high": 2.4,
             "direction": "+",
-            "text": "+1.1% to +2.7%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Several healthcare names, including Vaxcyte and Alignment Healthcare, fell, adding to sector weakness.",
-          "forecast": {
-            "low": 1.1,
-            "high": 2.7,
-            "direction": "+",
-            "text": "+1.1% to +2.7%"
+            "text": "+0.6% to +2.4%"
           }
         }
       ]
@@ -206,47 +186,47 @@
     {
       "sector": "Technology",
       "read": "Neutral",
-      "score": 54,
-      "event_type": "demand_shock",
+      "score": 47,
+      "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "Retail demand shock\u2014record consumer spending this weekend has not translated into gains for the Technology sector, contributing to its mixed outlook.",
+          "text": "Geopolitical concerns over U.S.-owned social media and heightened encryption demands are weighing on the Technology sector.",
           "forecast": {
-            "low": 2.2,
-            "high": 4.9,
-            "direction": "+",
-            "text": "+2.2% to +4.9%"
+            "low": 1.1,
+            "high": 3.2,
+            "direction": "-",
+            "text": "-1.1% to -3.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "AI stocks are recovering from a November sell\u2011off, providing some upside within the sector.",
+          "text": "European leaders highlight risks linked to U.S.-owned social\u2011media firms, adding regulatory uncertainty.",
           "forecast": {
-            "low": 2.2,
-            "high": 4.9,
-            "direction": "+",
-            "text": "+2.2% to +4.9%"
+            "low": 1.1,
+            "high": 3.2,
+            "direction": "-",
+            "text": "-1.1% to -3.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Zip\u2019s planned U.S. payments business Nasdaq listing signals continued fintech activity, but its impact is limited by broader market volatility.",
+          "text": "U.S. tech firms urging rapid migration to advanced encryption amid AI and quantum threats signals increased compliance costs.",
           "forecast": {
-            "low": 2.2,
-            "high": 4.9,
-            "direction": "+",
-            "text": "+2.2% to +4.9%"
+            "low": 1.1,
+            "high": 3.2,
+            "direction": "-",
+            "text": "-1.1% to -3.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Clean Energy Technologies\u2019 Nasdaq deficiency notice highlights regulatory challenges that add uncertainty to technology valuations.",
+          "text": "Nvidia\u2019s leadership scrutiny and earnings pressure further dampen investor sentiment in the sector.",
           "forecast": {
-            "low": 2.2,
-            "high": 4.9,
-            "direction": "+",
-            "text": "+2.2% to +4.9%"
+            "low": 1.1,
+            "high": 3.2,
+            "direction": "-",
+            "text": "-1.1% to -3.2%"
           }
         }
       ]

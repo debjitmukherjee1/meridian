@@ -1,42 +1,52 @@
 {
-  "updated_at": "2026-12-02 01:02 UTC",
+  "updated_at": "2026-12-03 06:07 UTC",
   "market": "JP",
-  "macro_theme": "Consumer demand signals dominate headlines",
+  "macro_theme": "Regulatory scrutiny dominates today's headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
-      "read": "Neutral",
-      "score": 55,
-      "event_type": "demand_shock",
+      "read": "Bullish",
+      "score": 60,
+      "event_type": "regulatory",
       "drivers": [
         {
           "role": "main",
-          "text": "AI\u2011driven optimism has spurred a demand shock that lifts consumer discretionary stocks.",
+          "text": "Pending approval of Pakistan\u2019s new auto policy is likely to restrain price increases for Toyota, dampening consumer discretionary demand in that market.",
           "forecast": {
-            "low": 2.8,
-            "high": 6.1,
+            "low": 1.2,
+            "high": 3.6,
             "direction": "+",
-            "text": "+2.8% to +6.1%"
+            "text": "+1.2% to +3.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Heavy buying in chip stocks has boosted the broader tech\u2011related consumer discretionary segment.",
+          "text": "AI-related jitters are weighing on chip stocks, which are a key component of the consumer discretionary sector.",
           "forecast": {
-            "low": 2.8,
-            "high": 6.1,
+            "low": 1.2,
+            "high": 3.6,
             "direction": "+",
-            "text": "+2.8% to +6.1%"
+            "text": "+1.2% to +3.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Recent gains in the Nikkei driven by Wall Street tech momentum have reinforced the sector\u2019s bullish sentiment.",
+          "text": "The widening Nvidia inquiry in the US is adding uncertainty to the broader technology and automotive supply chains.",
           "forecast": {
-            "low": 2.8,
-            "high": 6.1,
+            "low": 1.2,
+            "high": 3.6,
             "direction": "+",
-            "text": "+2.8% to +6.1%"
+            "text": "+1.2% to +3.6%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Japanese automakers\u2019 collective push to challenge China\u2019s growing car industry could shift competitive dynamics within the sector.",
+          "forecast": {
+            "low": 1.2,
+            "high": 3.6,
+            "direction": "+",
+            "text": "+1.2% to +3.6%"
           }
         }
       ]
@@ -44,17 +54,47 @@
     {
       "sector": "Energy",
       "read": "Neutral",
-      "score": 54,
-      "event_type": "demand_shock",
+      "score": 53,
+      "event_type": "regulatory",
       "drivers": [
         {
           "role": "main",
-          "text": "No clear impact on the Energy sector can be inferred from the provided headlines.",
+          "text": "Regulatory scrutiny of AI and semiconductor developments is driving mixed sentiment in the Energy sector.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.5,
+            "low": 1.6,
+            "high": 4.2,
             "direction": "+",
-            "text": "+2.7% to +6.5%"
+            "text": "+1.6% to +4.2%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The widening Nvidia inquiry is raising concerns about AI-related technology exposure.",
+          "forecast": {
+            "low": 1.6,
+            "high": 4.2,
+            "direction": "+",
+            "text": "+1.6% to +4.2%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Foreign investors are selling Japanese stocks amid AI jitters, indicating broader market nervousness.",
+          "forecast": {
+            "low": 1.6,
+            "high": 4.2,
+            "direction": "+",
+            "text": "+1.6% to +4.2%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Chip stocks are influencing market movements, adding complexity to the sector\u2019s outlook.",
+          "forecast": {
+            "low": 1.6,
+            "high": 4.2,
+            "direction": "+",
+            "text": "+1.6% to +4.2%"
           }
         }
       ]
@@ -62,37 +102,47 @@
     {
       "sector": "Financials",
       "read": "Neutral",
-      "score": 60,
-      "event_type": "demand_shock",
+      "score": 57,
+      "event_type": "regulatory",
       "drivers": [
         {
           "role": "main",
-          "text": "Higher interest rates are poised to lift Japanese banks, boosting the Financials sector.",
+          "text": "Regulatory scrutiny of AI-related financial services, triggered by the widening Nvidia inquiry, is weighing on the Financials sector.",
           "forecast": {
-            "low": 1.8,
-            "high": 4.2,
+            "low": 1.7,
+            "high": 5.1,
             "direction": "+",
-            "text": "+1.8% to +4.2%"
+            "text": "+1.7% to +5.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Tech-driven gains on the Nikkei, including strong chip stocks, are supporting broader market momentum.",
+          "text": "Asian stocks are mixed as the Nvidia inquiry widens in the US",
           "forecast": {
-            "low": 1.8,
-            "high": 4.2,
+            "low": 1.7,
+            "high": 5.1,
             "direction": "+",
-            "text": "+1.8% to +4.2%"
+            "text": "+1.7% to +5.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japanese banks are positioned to benefit from the anticipated rise in rates, which can improve net interest margins.",
+          "text": "Foreigners selloff Japanese stocks for fourth straight week on AI jitters",
           "forecast": {
-            "low": 1.8,
-            "high": 4.2,
+            "low": 1.7,
+            "high": 5.1,
             "direction": "+",
-            "text": "+1.8% to +4.2%"
+            "text": "+1.7% to +5.1%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Nikkei climbs on chip stocks, but AI nerves linger",
+          "forecast": {
+            "low": 1.7,
+            "high": 5.1,
+            "direction": "+",
+            "text": "+1.7% to +5.1%"
           }
         }
       ]
@@ -100,47 +150,37 @@
     {
       "sector": "Healthcare",
       "read": "Neutral",
-      "score": 60,
-      "event_type": "demand_shock",
+      "score": 59,
+      "event_type": "regulatory",
       "drivers": [
         {
           "role": "main",
-          "text": "The Healthcare sector is being driven by a demand shock from increased prescriptions of Mounjaro in Japan.",
+          "text": "Regulatory changes in Japan are boosting the healthcare sector, particularly drugmakers.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.0,
+            "low": 2.4,
+            "high": 5.9,
             "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "text": "+2.4% to +5.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "AI optimism is boosting investment in pharmaceutical R&D, supporting higher valuations for biotech firms.",
+          "text": "The Japanese government\u2019s positive stance on drugmakers is driving optimism in the sector.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.0,
+            "low": 2.4,
+            "high": 5.9,
             "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "text": "+2.4% to +5.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Chip stocks and tech-driven gains are enhancing the adoption of digital health solutions, further stimulating demand for healthcare services.",
+          "text": "Chip stocks are climbing, supporting broader market gains that benefit healthcare companies.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.0,
+            "low": 2.4,
+            "high": 5.9,
             "direction": "+",
-            "text": "+1.2% to +3.0%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Leadership appointments at Takeda signal strategic focus on growth, reinforcing investor confidence in the sector.",
-          "forecast": {
-            "low": 1.2,
-            "high": 3.0,
-            "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "text": "+2.4% to +5.9%"
           }
         }
       ]
@@ -148,85 +188,85 @@
     {
       "sector": "Industrials",
       "read": "Bullish",
-      "score": 63,
-      "event_type": "demand_shock",
+      "score": 67,
+      "event_type": "regulatory",
       "drivers": [
         {
           "role": "main",
-          "text": "Robust demand for semiconductor and AI\u2011related technology is driving the Industrials sector higher.",
+          "text": "The Industrials sector is buoyed by a regulatory event that has prompted a strategic divestiture by TEPCO, signaling a shift toward non-nuclear holdings.",
           "forecast": {
-            "low": 2.5,
-            "high": 5.7,
+            "low": 1.3,
+            "high": 4.0,
             "direction": "+",
-            "text": "+2.5% to +5.7%"
+            "text": "+1.3% to +4.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Heavy buying of chip stocks is lifting the Nikkei and boosting industrial exposure.",
+          "text": "TEPCO\u2019s plan to sell a majority stake in its non-nuclear holding company indicates a broader industry move toward diversification and regulatory compliance.",
           "forecast": {
-            "low": 2.5,
-            "high": 5.7,
+            "low": 1.3,
+            "high": 4.0,
             "direction": "+",
-            "text": "+2.5% to +5.7%"
+            "text": "+1.3% to +4.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "AI optimism in Japan is lifting broader market sentiment and supporting industrial stocks.",
+          "text": "The positive reaction in the Nikkei, driven by gains in chip stocks, reflects confidence in industrial technology sectors.",
           "forecast": {
-            "low": 2.5,
-            "high": 5.7,
+            "low": 1.3,
+            "high": 4.0,
             "direction": "+",
-            "text": "+2.5% to +5.7%"
+            "text": "+1.3% to +4.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Tech\u2011driven gains on Wall Street are spilling over into Japanese industrial shares.",
+          "text": "Hitachi\u2019s continued undervaluation despite a strong run suggests potential upside for industrial peers.\u201d",
           "forecast": {
-            "low": 2.5,
-            "high": 5.7,
+            "low": 1.3,
+            "high": 4.0,
             "direction": "+",
-            "text": "+2.5% to +5.7%"
+            "text": "+1.3% to +4.0%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Neutral",
-      "score": 58,
-      "event_type": "demand_shock",
+      "read": "Bullish",
+      "score": 61,
+      "event_type": "regulatory",
       "drivers": [
         {
           "role": "main",
-          "text": "AI optimism and strong chip\u2011stock buying are driving a bullish sentiment in the Technology sector.",
+          "text": "The widening Nvidia inquiry in the US is driving uncertainty in the technology sector, dampening investor confidence in chip-related stocks.",
           "forecast": {
-            "low": 2.3,
-            "high": 5.2,
+            "low": 2.4,
+            "high": 6.1,
             "direction": "+",
-            "text": "+2.3% to +5.2%"
+            "text": "+2.4% to +6.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japanese tech stocks are rallying as AI expectations lift investor sentiment.",
+          "text": "Asian markets remain mixed as the inquiry expands, reflecting broader concerns about regulatory scrutiny on major chipmakers.",
           "forecast": {
-            "low": 2.3,
-            "high": 5.2,
+            "low": 2.4,
+            "high": 6.1,
             "direction": "+",
-            "text": "+2.3% to +5.2%"
+            "text": "+2.4% to +6.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Chip makers such as SK\u202fHynix and Kioxia are seeing heavy buying, boosting the broader tech index.",
+          "text": "Japanese investors are selling AI-related stocks for a fourth straight week, indicating heightened risk aversion in the sector.",
           "forecast": {
-            "low": 2.3,
-            "high": 5.2,
+            "low": 2.4,
+            "high": 6.1,
             "direction": "+",
-            "text": "+2.3% to +5.2%"
+            "text": "+2.4% to +6.1%"
           }
         }
       ]

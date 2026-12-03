@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-02 01:02 UTC",
+  "updated_at": "2026-12-03 06:07 UTC",
   "market": "JP",
   "index": "Nikkei 225",
-  "macro_theme": "Consumer demand signals dominate headlines",
-  "macro_score": 59,
-  "macro_explanation": "Broad-market headlines scored 59/100 by the model (balanced); this is the macro overlay.",
+  "macro_theme": "Regulatory scrutiny dominates today's headlines",
+  "macro_score": 57,
+  "macro_explanation": "Broad-market headlines scored 57/100 by the model (balanced); this is the macro overlay.",
   "sectors": [
     {
       "name": "Consumer Discretionary",
-      "score": 55,
-      "label": "Neutral"
+      "score": 60,
+      "label": "Bullish"
     },
     {
       "name": "Energy",
-      "score": 54,
+      "score": 53,
       "label": "Neutral"
     },
     {
       "name": "Financials",
-      "score": 60,
+      "score": 57,
       "label": "Neutral"
     },
     {
       "name": "Healthcare",
-      "score": 60,
+      "score": 59,
       "label": "Neutral"
     },
     {
       "name": "Industrials",
-      "score": 63,
+      "score": 67,
       "label": "Bullish"
     },
     {
       "name": "Technology",
-      "score": 58,
-      "label": "Neutral"
+      "score": 61,
+      "label": "Bullish"
     }
   ]
 }

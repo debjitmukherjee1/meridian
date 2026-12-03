@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 01:02 UTC",
+  "updated_at": "2026-12-03 06:07 UTC",
   "market": "IN",
   "currency": "\u20b9",
   "companies": [
@@ -7,145 +7,145 @@
       "ticker": "RELIANCE",
       "name": "Reliance Industries",
       "sector": "Energy",
-      "price": 1369.1,
+      "price": 1335.9,
       "eps": 60.68,
-      "pe": 22.562624,
+      "pe": 22.015491,
       "fcf_per_share": 8.768630410813953,
       "ebitda_per_share": 138.10410199777243,
       "net_debt_per_share": 178.6332929299608,
-      "sentiment_index": 48.6,
+      "sentiment_index": 45.2,
       "sentiment_breakdown": {
-        "news": 53,
-        "macro": 42
+        "news": 44,
+        "macro": 47
       },
       "base_fair_value": 138.27,
-      "sentiment_adjusted_fair_value": 137.69
+      "sentiment_adjusted_fair_value": 136.28
     },
     {
       "ticker": "TCS",
       "name": "Tata Consultancy",
       "sector": "Technology",
-      "price": 2625.1,
-      "eps": 142.66,
-      "pe": 18.401094,
+      "price": 2498.5,
+      "eps": 138.39,
+      "pe": 18.05405,
       "fcf_per_share": 109.06245272312398,
       "ebitda_per_share": 201.3522251343175,
       "net_debt_per_share": -108.38875513569045,
-      "sentiment_index": 34.8,
+      "sentiment_index": 58.4,
       "sentiment_breakdown": {
-        "news": 30,
-        "macro": 42
+        "news": 66,
+        "macro": 47
       },
-      "base_fair_value": 34472.61,
-      "sentiment_adjusted_fair_value": 32900.66
+      "base_fair_value": 33703.2,
+      "sentiment_adjusted_fair_value": 34552.52
     },
     {
       "ticker": "INFY",
       "name": "Infosys",
       "sector": "Technology",
-      "price": 1176.7,
+      "price": 1151.1,
       "eps": 75.1,
-      "pe": 15.668442,
-      "fcf_per_share": 0.8148933429500952,
-      "ebitda_per_share": 1.209270248885385,
-      "net_debt_per_share": -0.7621513430933564,
-      "sentiment_index": 34.8,
+      "pe": 15.327563,
+      "fcf_per_share": 0.8148363149414488,
+      "ebitda_per_share": 1.2091856215230365,
+      "net_debt_per_share": -0.7620980060845812,
+      "sentiment_index": 58.4,
       "sentiment_breakdown": {
-        "news": 30,
-        "macro": 42
+        "news": 66,
+        "macro": 47
       },
-      "base_fair_value": 629.48,
-      "sentiment_adjusted_fair_value": 600.78
+      "base_fair_value": 616.48,
+      "sentiment_adjusted_fair_value": 632.02
     },
     {
       "ticker": "HDFCBANK",
       "name": "HDFC Bank",
       "sector": "Financials",
-      "price": 868.05,
-      "eps": 45.75,
-      "pe": 18.97377,
+      "price": 859.8,
+      "eps": 44.91,
+      "pe": 19.144957,
       "fcf_per_share": null,
       "ebitda_per_share": null,
       "net_debt_per_share": 214.02367562505628,
-      "sentiment_index": 36.0,
+      "sentiment_index": 46.4,
       "sentiment_breakdown": {
-        "news": 32,
-        "macro": 42
+        "news": 46,
+        "macro": 47
       },
-      "base_fair_value": 896.41,
-      "sentiment_adjusted_fair_value": 858.76
+      "base_fair_value": 885.09,
+      "sentiment_adjusted_fair_value": 875.53
     },
     {
       "ticker": "ICICIBANK",
       "name": "ICICI Bank",
       "sector": "Financials",
-      "price": 1646.0,
+      "price": 1650.7,
       "eps": 81.43,
-      "pe": 20.21368,
+      "pe": 20.271399,
       "fcf_per_share": null,
       "ebitda_per_share": null,
-      "net_debt_per_share": 28.25032139711554,
-      "sentiment_index": 36.0,
+      "net_debt_per_share": 28.248062670523286,
+      "sentiment_index": 46.4,
       "sentiment_breakdown": {
-        "news": 32,
-        "macro": 42
+        "news": 46,
+        "macro": 47
       },
-      "base_fair_value": 1595.52,
-      "sentiment_adjusted_fair_value": 1528.51
+      "base_fair_value": 1604.84,
+      "sentiment_adjusted_fair_value": 1587.51
     },
     {
       "ticker": "HINDUNILVR",
       "name": "Hindustan Unilever",
       "sector": "Consumer Staples",
-      "price": 2176.0,
+      "price": 2153.6,
       "eps": 45.04,
-      "pe": 48.31261,
+      "pe": 47.815277,
       "fcf_per_share": 39.41430055931149,
       "ebitda_per_share": 64.20691454546277,
       "net_debt_per_share": -34.61878778471555,
-      "sentiment_index": 57.6,
+      "sentiment_index": 47.0,
       "sentiment_breakdown": {
-        "news": 68,
-        "macro": 42
+        "news": 47,
+        "macro": 47
       },
       "base_fair_value": 621.53,
-      "sentiment_adjusted_fair_value": 635.7
+      "sentiment_adjusted_fair_value": 615.94
     },
     {
       "ticker": "TMPV",
       "name": "Tata Motors Passenger Vehicles",
       "sector": "Consumer Discretionary",
-      "price": 269.85,
-      "eps": -6.68,
+      "price": 259.4,
+      "eps": -6.73,
       "pe": null,
       "fcf_per_share": -39.652991446239795,
       "ebitda_per_share": 47.05346013957417,
       "net_debt_per_share": 138.13841671723236,
-      "sentiment_index": 51.6,
+      "sentiment_index": 59.0,
       "sentiment_breakdown": {
-        "news": 58,
-        "macro": 42
+        "news": 67,
+        "macro": 47
       },
-      "base_fair_value": 269.85,
-      "sentiment_adjusted_fair_value": 271.15
+      "base_fair_value": 259.4,
+      "sentiment_adjusted_fair_value": 266.4
     },
     {
       "ticker": "SUNPHARMA",
       "name": "Sun Pharma",
       "sector": "Healthcare",
-      "price": 1913.4,
-      "eps": 45.7,
-      "pe": 41.86871,
+      "price": 1891.2,
+      "eps": 44.39,
+      "pe": 42.60419,
       "fcf_per_share": 31.43764350669219,
       "ebitda_per_share": 71.29225740080803,
       "net_debt_per_share": -126.40515711568193,
-      "sentiment_index": 57.6,
+      "sentiment_index": 60.8,
       "sentiment_breakdown": {
-        "news": 68,
-        "macro": 42
+        "news": 70,
+        "macro": 47
       },
       "base_fair_value": 495.75,
-      "sentiment_adjusted_fair_value": 507.05
+      "sentiment_adjusted_fair_value": 511.81
     }
   ]
 }

@@ -1,42 +1,42 @@
 {
-  "updated_at": "2026-12-02 01:02 UTC",
+  "updated_at": "2026-12-03 06:07 UTC",
   "market": "IN",
-  "macro_theme": "Consumer demand signals dominate headlines",
+  "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
       "read": "Neutral",
-      "score": 52,
-      "event_type": "demand_shock",
+      "score": 59,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "A moderation in auto sales, driven by high base effects and supply constraints, is dampening the Consumer Discretionary sector.",
+          "text": "The Consumer Discretionary sector is buoyed by expectations of a favorable RBI monetary policy decision, which is likely to lower borrowing costs and support consumer spending.",
           "forecast": {
-            "low": 2.6,
-            "high": 5.7,
+            "low": 2.4,
+            "high": 5.3,
             "direction": "+",
-            "text": "+2.6% to +5.7%"
+            "text": "+2.4% to +5.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Auto sales growth slowed to 5.5% in November amid high base and supply woes.",
+          "text": "Soft demand for passenger vehicles and two-wheelers is a concern for auto manufacturers, adding complexity to the sector\u2019s outlook.",
           "forecast": {
-            "low": 2.6,
-            "high": 5.7,
+            "low": 2.4,
+            "high": 5.3,
             "direction": "+",
-            "text": "+2.6% to +5.7%"
+            "text": "+2.4% to +5.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Oil price concerns are weighing on Indian markets, adding pressure to discretionary spending.",
+          "text": "Vodafone Idea\u2019s 4% share price jump amid broader market volatility highlights the sector\u2019s sensitivity to individual company performance and investor sentiment.",
           "forecast": {
-            "low": 2.6,
-            "high": 5.7,
+            "low": 2.4,
+            "high": 5.3,
             "direction": "+",
-            "text": "+2.6% to +5.7%"
+            "text": "+2.4% to +5.3%"
           }
         }
       ]
@@ -44,47 +44,37 @@
     {
       "sector": "Consumer Staples",
       "read": "Neutral",
-      "score": 58,
-      "event_type": "demand_shock",
+      "score": 47,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Rising oil prices are boosting demand for consumer staples, driving the sector higher.",
+          "text": "The Consumer Staples sector is being weighed down by the anticipation of an RBI monetary policy decision, which has dampened market sentiment.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.9,
-            "direction": "+",
-            "text": "+1.2% to +2.9%"
+            "low": 1.1,
+            "high": 2.1,
+            "direction": "-",
+            "text": "-1.1% to -2.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Oil price increases are putting upward pressure on inflation, but staples remain essential and see steady demand.",
+          "text": "The focus on RBI policy has led to mixed market reactions, with indices fluctuating as investors assess potential rate changes.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.9,
-            "direction": "+",
-            "text": "+1.2% to +2.9%"
+            "low": 1.1,
+            "high": 2.1,
+            "direction": "-",
+            "text": "-1.1% to -2.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Profit\u2011booking activity is weighing on broader markets, yet staples stocks are holding their ground.",
+          "text": "US yields and oil prices have risen, adding pressure on the sector by increasing input costs and affecting consumer spending patterns.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.9,
-            "direction": "+",
-            "text": "+1.2% to +2.9%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "India\u2019s slowing growth outlook is shifting consumer spending toward lower\u2011cost staple goods, supporting the sector\u2019s performance.",
-          "forecast": {
-            "low": 1.2,
-            "high": 2.9,
-            "direction": "+",
-            "text": "+1.2% to +2.9%"
+            "low": 1.1,
+            "high": 2.1,
+            "direction": "-",
+            "text": "-1.1% to -2.1%"
           }
         }
       ]
@@ -92,171 +82,161 @@
     {
       "sector": "Energy",
       "read": "Neutral",
-      "score": 49,
-      "event_type": "demand_shock",
+      "score": 45,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Rising oil prices are weighing on Indian markets, leading to a decline in the Sensex and Nifty indices.",
+          "text": "OMC stocks decline up to 4% as crude prices remain elevated amid geopolitical tensions",
           "forecast": {
-            "low": 2.5,
-            "high": 6.1,
+            "low": 1.1,
+            "high": 2.8,
             "direction": "-",
-            "text": "-2.5% to -6.1%"
+            "text": "-1.1% to -2.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "Sensex shed 538 points as crude oil concerns weighed on sentiment.",
+          "text": "RBI policy focus has heightened market volatility, affecting energy shares",
           "forecast": {
-            "low": 2.5,
-            "high": 6.1,
+            "low": 1.1,
+            "high": 2.8,
             "direction": "-",
-            "text": "-2.5% to -6.1%"
+            "text": "-1.1% to -2.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "Nifty slipped below 25,900 amid profit booking and oil price worries.",
+          "text": "Foreign fund inflows ahead of the RBI decision have pressured the broader market, impacting energy stocks",
           "forecast": {
-            "low": 2.5,
-            "high": 6.1,
+            "low": 1.1,
+            "high": 2.8,
             "direction": "-",
-            "text": "-2.5% to -6.1%"
+            "text": "-1.1% to -2.8%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Sensex and Nifty movements reflect broader sell\u2011off sentiment that has weighed on the energy sector",
+          "forecast": {
+            "low": 1.1,
+            "high": 2.8,
+            "direction": "-",
+            "text": "-1.1% to -2.8%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Bearish",
-      "score": 36,
-      "event_type": "demand_shock",
+      "read": "Neutral",
+      "score": 46,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Rising oil prices are weighing on Indian equity markets, contributing to a bearish sentiment in the Financials sector.",
+          "text": "RBI monetary policy decision is the primary driver of the Financials sector\u2019s mixed sentiment.",
           "forecast": {
-            "low": 1.9,
-            "high": 4.5,
+            "low": 2.2,
+            "high": 5.4,
             "direction": "-",
-            "text": "-1.9% to -4.5%"
+            "text": "-2.2% to -5.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Profit booking by investors following recent market gains",
+          "text": "Foreign fund inflows ahead of the RBI decision are adding uncertainty to market direction.",
           "forecast": {
-            "low": 1.9,
-            "high": 4.5,
+            "low": 2.2,
+            "high": 5.4,
             "direction": "-",
-            "text": "-1.9% to -4.5%"
+            "text": "-2.2% to -5.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Increased crude oil prices impacting corporate earnings and investor sentiment",
+          "text": "IT and bank stocks are weighing on the index, contributing to volatility in the sector.",
           "forecast": {
-            "low": 1.9,
-            "high": 4.5,
+            "low": 2.2,
+            "high": 5.4,
             "direction": "-",
-            "text": "-1.9% to -4.5%"
+            "text": "-2.2% to -5.4%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Neutral",
-      "score": 58,
-      "event_type": "demand_shock",
+      "read": "Bullish",
+      "score": 61,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Demand shock from increased healthcare spending drives bullish sentiment in the Healthcare sector.",
+          "text": "The Healthcare sector is experiencing a bullish sentiment driven by expectations of a favorable rates event.",
           "forecast": {
             "low": 1.2,
-            "high": 2.9,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.2% to +2.9%"
+            "text": "+1.2% to +3.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Higher insurance penetration and aging demographics are boosting demand for medical services.",
+          "text": "Pharma stocks such as Sudeep Pharma, Biocon, and Orchid Pharma are posting gains, indicating sector momentum.",
           "forecast": {
             "low": 1.2,
-            "high": 2.9,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.2% to +2.9%"
+            "text": "+1.2% to +3.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Government initiatives to expand public health infrastructure are increasing capital expenditures.",
+          "text": "Analysts like Dipan Mehta are highlighting upside potential for Indian equities, with a particular preference for pharma stocks.",
           "forecast": {
             "low": 1.2,
-            "high": 2.9,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.2% to +2.9%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Private sector investment in healthcare technology is accelerating due to rising patient expectations.",
-          "forecast": {
-            "low": 1.2,
-            "high": 2.9,
-            "direction": "+",
-            "text": "+1.2% to +2.9%"
+            "text": "+1.2% to +3.0%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Bearish",
-      "score": 35,
-      "event_type": "demand_shock",
+      "read": "Neutral",
+      "score": 58,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Rising oil prices and RBI caution are driving a sell\u2011off in the Technology sector.",
+          "text": "RBI\u2019s upcoming monetary policy decision is the primary driver behind the Technology sector\u2019s bullish sentiment.",
           "forecast": {
-            "low": 2.6,
-            "high": 5.9,
-            "direction": "-",
-            "text": "-2.6% to -5.9%"
+            "low": 2.9,
+            "high": 7.0,
+            "direction": "+",
+            "text": "+2.9% to +7.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Crude oil prices surging is weighing on Indian markets",
+          "text": "Foreign fund inflows ahead of the RBI policy decision are boosting market optimism.",
           "forecast": {
-            "low": 2.6,
-            "high": 5.9,
-            "direction": "-",
-            "text": "-2.6% to -5.9%"
+            "low": 2.9,
+            "high": 7.0,
+            "direction": "+",
+            "text": "+2.9% to +7.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "RBI caution is contributing to market uncertainty",
+          "text": "Strong performance and positive outlook for Indian IT stocks, highlighted by Salesforce\u2019s earnings and Nomura\u2019s upside potential for key IT names.",
           "forecast": {
-            "low": 2.6,
-            "high": 5.9,
-            "direction": "-",
-            "text": "-2.6% to -5.9%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Banking and IT stocks are falling, amplifying the sector\u2019s weakness",
-          "forecast": {
-            "low": 2.6,
-            "high": 5.9,
-            "direction": "-",
-            "text": "-2.6% to -5.9%"
+            "low": 2.9,
+            "high": 7.0,
+            "direction": "+",
+            "text": "+2.9% to +7.0%"
           }
         }
       ]

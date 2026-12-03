@@ -1,39 +1,39 @@
 {
-  "updated_at": "2026-12-02 01:02 UTC",
+  "updated_at": "2026-12-03 06:07 UTC",
   "market": "US",
   "index": "S&P 500",
-  "macro_theme": "Consumer demand signals dominate headlines",
-  "macro_score": 55,
-  "macro_explanation": "Broad-market headlines scored 55/100 by the model (balanced); this is the macro overlay.",
+  "macro_theme": "Geopolitical conflict raises energy-sector risk",
+  "macro_score": 53,
+  "macro_explanation": "Broad-market headlines scored 53/100 by the model (balanced); this is the macro overlay.",
   "sectors": [
     {
       "name": "Consumer Discretionary",
-      "score": 56,
-      "label": "Neutral"
+      "score": 61,
+      "label": "Bullish"
     },
     {
       "name": "Consumer Staples",
-      "score": 49,
+      "score": 48,
       "label": "Neutral"
     },
     {
       "name": "Energy",
-      "score": 60,
-      "label": "Neutral"
-    },
-    {
-      "name": "Financials",
-      "score": 60,
+      "score": 66,
       "label": "Bullish"
     },
     {
+      "name": "Financials",
+      "score": 51,
+      "label": "Neutral"
+    },
+    {
       "name": "Healthcare",
-      "score": 54,
+      "score": 60,
       "label": "Neutral"
     },
     {
       "name": "Technology",
-      "score": 54,
+      "score": 47,
       "label": "Neutral"
     }
   ]
