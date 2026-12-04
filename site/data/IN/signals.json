@@ -1,42 +1,42 @@
 {
-  "updated_at": "2026-12-03 06:07 UTC",
+  "updated_at": "2026-12-04 14:15 UTC",
   "market": "IN",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
-      "read": "Neutral",
-      "score": 59,
+      "read": "Bullish",
+      "score": 70,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Discretionary sector is buoyed by expectations of a favorable RBI monetary policy decision, which is likely to lower borrowing costs and support consumer spending.",
+          "text": "RBI\u2019s recent rate hike has lifted the Consumer Discretionary sector, boosting tech and defence stocks.",
           "forecast": {
-            "low": 2.4,
-            "high": 5.3,
+            "low": 2.8,
+            "high": 6.3,
             "direction": "+",
-            "text": "+2.4% to +5.3%"
+            "text": "+2.8% to +6.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Soft demand for passenger vehicles and two-wheelers is a concern for auto manufacturers, adding complexity to the sector\u2019s outlook.",
+          "text": "Tech names such as HCL Tech and TCS led gains, reflecting investor confidence in the sector\u2019s growth prospects.",
           "forecast": {
-            "low": 2.4,
-            "high": 5.3,
+            "low": 2.8,
+            "high": 6.3,
             "direction": "+",
-            "text": "+2.4% to +5.3%"
+            "text": "+2.8% to +6.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Vodafone Idea\u2019s 4% share price jump amid broader market volatility highlights the sector\u2019s sensitivity to individual company performance and investor sentiment.",
+          "text": "Defence and space companies like Paras Defence and Space Technologies also posted strong gains, indicating a broader rally in discretionary spending.",
           "forecast": {
-            "low": 2.4,
-            "high": 5.3,
+            "low": 2.8,
+            "high": 6.3,
             "direction": "+",
-            "text": "+2.4% to +5.3%"
+            "text": "+2.8% to +6.3%"
           }
         }
       ]
@@ -44,123 +44,113 @@
     {
       "sector": "Consumer Staples",
       "read": "Neutral",
-      "score": 47,
+      "score": 59,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Staples sector is being weighed down by the anticipation of an RBI monetary policy decision, which has dampened market sentiment.",
+          "text": "The Consumer Staples sector is benefiting from the RBI\u2019s recent rate hike, which has spurred a broader market rebound.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.1,
-            "direction": "-",
-            "text": "-1.1% to -2.1%"
+            "low": 1.2,
+            "high": 2.4,
+            "direction": "+",
+            "text": "+1.2% to +2.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "The focus on RBI policy has led to mixed market reactions, with indices fluctuating as investors assess potential rate changes.",
+          "text": "The Sensex rose 430 points following the RBI rate hike, indicating a positive market reaction.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.1,
-            "direction": "-",
-            "text": "-1.1% to -2.1%"
+            "low": 1.2,
+            "high": 2.4,
+            "direction": "+",
+            "text": "+1.2% to +2.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "US yields and oil prices have risen, adding pressure on the sector by increasing input costs and affecting consumer spending patterns.",
+          "text": "Indian stocks climbed while bonds fell as the RBI intensified its inflation fight, supporting equity gains across sectors.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.1,
-            "direction": "-",
-            "text": "-1.1% to -2.1%"
+            "low": 1.2,
+            "high": 2.4,
+            "direction": "+",
+            "text": "+1.2% to +2.4%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Neutral",
-      "score": 45,
+      "read": "Bullish",
+      "score": 71,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "OMC stocks decline up to 4% as crude prices remain elevated amid geopolitical tensions",
+          "text": "RBI\u2019s recent rate hike has spurred a rally in the energy sector.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
-            "direction": "-",
-            "text": "-1.1% to -2.8%"
+            "low": 1.4,
+            "high": 3.5,
+            "direction": "+",
+            "text": "+1.4% to +3.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "RBI policy focus has heightened market volatility, affecting energy shares",
+          "text": "The market rebounded 430 points after the RBI hike, lifting energy stocks along with broader indices.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
-            "direction": "-",
-            "text": "-1.1% to -2.8%"
+            "low": 1.4,
+            "high": 3.5,
+            "direction": "+",
+            "text": "+1.4% to +3.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Foreign fund inflows ahead of the RBI decision have pressured the broader market, impacting energy stocks",
+          "text": "Bonds fell as the RBI intensified its inflation fight, boosting demand for energy assets.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
-            "direction": "-",
-            "text": "-1.1% to -2.8%"
+            "low": 1.4,
+            "high": 3.5,
+            "direction": "+",
+            "text": "+1.4% to +3.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Sensex and Nifty movements reflect broader sell\u2011off sentiment that has weighed on the energy sector",
+          "text": "The overall bullish sentiment (71/100) reflects the positive reaction to the rates event across the sector.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
-            "direction": "-",
-            "text": "-1.1% to -2.8%"
+            "low": 1.4,
+            "high": 3.5,
+            "direction": "+",
+            "text": "+1.4% to +3.5%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Neutral",
-      "score": 46,
+      "read": "Bullish",
+      "score": 72,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "RBI monetary policy decision is the primary driver of the Financials sector\u2019s mixed sentiment.",
+          "text": "RBI\u2019s recent rate hike has lifted bank stocks, boosting the overall Financials sector.",
           "forecast": {
-            "low": 2.2,
-            "high": 5.4,
-            "direction": "-",
-            "text": "-2.2% to -5.4%"
+            "low": 2.9,
+            "high": 7.2,
+            "direction": "+",
+            "text": "+2.9% to +7.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Foreign fund inflows ahead of the RBI decision are adding uncertainty to market direction.",
+          "text": "Bank shares rallied after the RBI increased the repo rate by 50 basis points, driving sector gains.",
           "forecast": {
-            "low": 2.2,
-            "high": 5.4,
-            "direction": "-",
-            "text": "-2.2% to -5.4%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "IT and bank stocks are weighing on the index, contributing to volatility in the sector.",
-          "forecast": {
-            "low": 2.2,
-            "high": 5.4,
-            "direction": "-",
-            "text": "-2.2% to -5.4%"
+            "low": 2.9,
+            "high": 7.2,
+            "direction": "+",
+            "text": "+2.9% to +7.2%"
           }
         }
       ]
@@ -168,12 +158,12 @@
     {
       "sector": "Healthcare",
       "read": "Bullish",
-      "score": 61,
+      "score": 60,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Healthcare sector is experiencing a bullish sentiment driven by expectations of a favorable rates event.",
+          "text": "RBI\u2019s recent rate hike has spurred a rebound in the healthcare sector, lifting the Nifty Pharma Index and boosting investor sentiment.",
           "forecast": {
             "low": 1.2,
             "high": 3.0,
@@ -183,7 +173,7 @@
         },
         {
           "role": "supporting",
-          "text": "Pharma stocks such as Sudeep Pharma, Biocon, and Orchid Pharma are posting gains, indicating sector momentum.",
+          "text": "The RBI\u2019s rate hike triggered a market rebound, lifting the Sensex and Nifty by 430 points.",
           "forecast": {
             "low": 1.2,
             "high": 3.0,
@@ -193,7 +183,7 @@
         },
         {
           "role": "supporting",
-          "text": "Analysts like Dipan Mehta are highlighting upside potential for Indian equities, with a particular preference for pharma stocks.",
+          "text": "Axis Mutual Fund\u2019s filing of an offer document for a Nifty Pharma Index Fund signals renewed institutional interest in the sector.",
           "forecast": {
             "low": 1.2,
             "high": 3.0,
@@ -205,38 +195,48 @@
     },
     {
       "sector": "Technology",
-      "read": "Neutral",
-      "score": 58,
+      "read": "Bullish",
+      "score": 70,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "RBI\u2019s upcoming monetary policy decision is the primary driver behind the Technology sector\u2019s bullish sentiment.",
+          "text": "RBI\u2019s recent rate hike has spurred a rally in the Technology sector.",
           "forecast": {
-            "low": 2.9,
-            "high": 7.0,
+            "low": 3.5,
+            "high": 8.4,
             "direction": "+",
-            "text": "+2.9% to +7.0%"
+            "text": "+3.5% to +8.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Foreign fund inflows ahead of the RBI policy decision are boosting market optimism.",
+          "text": "HCL Tech and TCS led gains in the Nifty IT index, lifting the broader tech group",
           "forecast": {
-            "low": 2.9,
-            "high": 7.0,
+            "low": 3.5,
+            "high": 8.4,
             "direction": "+",
-            "text": "+2.9% to +7.0%"
+            "text": "+3.5% to +8.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Strong performance and positive outlook for Indian IT stocks, highlighted by Salesforce\u2019s earnings and Nomura\u2019s upside potential for key IT names.",
+          "text": "The Nifty IT index rose 626 points as multiple tech names rallied",
           "forecast": {
-            "low": 2.9,
-            "high": 7.0,
+            "low": 3.5,
+            "high": 8.4,
             "direction": "+",
-            "text": "+2.9% to +7.0%"
+            "text": "+3.5% to +8.4%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The market rebound after the RBI rate hike lifted the Sensex and Nifty, benefiting technology stocks",
+          "forecast": {
+            "low": 3.5,
+            "high": 8.4,
+            "direction": "+",
+            "text": "+3.5% to +8.4%"
           }
         }
       ]

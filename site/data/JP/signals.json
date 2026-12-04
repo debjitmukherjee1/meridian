@@ -1,52 +1,42 @@
 {
-  "updated_at": "2026-12-03 06:07 UTC",
+  "updated_at": "2026-12-04 14:15 UTC",
   "market": "JP",
-  "macro_theme": "Regulatory scrutiny dominates today's headlines",
+  "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
       "read": "Bullish",
-      "score": 60,
-      "event_type": "regulatory",
+      "score": 61,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Pending approval of Pakistan\u2019s new auto policy is likely to restrain price increases for Toyota, dampening consumer discretionary demand in that market.",
+          "text": "Anticipated U.S. rate hike expectations are driving a bullish sentiment in the Consumer Discretionary sector.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.6,
+            "low": 2.4,
+            "high": 5.5,
             "direction": "+",
-            "text": "+1.2% to +3.6%"
+            "text": "+2.4% to +5.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "AI-related jitters are weighing on chip stocks, which are a key component of the consumer discretionary sector.",
+          "text": "Nikkei futures are expected to continue rising after a recent correction, reflecting broader market optimism.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.6,
+            "low": 2.4,
+            "high": 5.5,
             "direction": "+",
-            "text": "+1.2% to +3.6%"
+            "text": "+2.4% to +5.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "The widening Nvidia inquiry in the US is adding uncertainty to the broader technology and automotive supply chains.",
+          "text": "Tokyo stocks are projected to decline next week amid U.S. rate hike expectations, indicating a potential shift in investor focus toward consumer discretionary assets.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.6,
+            "low": 2.4,
+            "high": 5.5,
             "direction": "+",
-            "text": "+1.2% to +3.6%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Japanese automakers\u2019 collective push to challenge China\u2019s growing car industry could shift competitive dynamics within the sector.",
-          "forecast": {
-            "low": 1.2,
-            "high": 3.6,
-            "direction": "+",
-            "text": "+1.2% to +3.6%"
+            "text": "+2.4% to +5.5%"
           }
         }
       ]
@@ -55,94 +45,74 @@
       "sector": "Energy",
       "read": "Neutral",
       "score": 53,
-      "event_type": "regulatory",
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Regulatory scrutiny of AI and semiconductor developments is driving mixed sentiment in the Energy sector.",
+          "text": "The Energy sector\u2019s mixed sentiment is primarily driven by expectations of a U.S. rate hike.",
           "forecast": {
-            "low": 1.6,
-            "high": 4.2,
+            "low": 1.1,
+            "high": 2.7,
             "direction": "+",
-            "text": "+1.6% to +4.2%"
+            "text": "+1.1% to +2.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "The widening Nvidia inquiry is raising concerns about AI-related technology exposure.",
+          "text": "Nikkei futures anticipate continued upside after a correction, reflecting broader market optimism.",
           "forecast": {
-            "low": 1.6,
-            "high": 4.2,
+            "low": 1.1,
+            "high": 2.7,
             "direction": "+",
-            "text": "+1.6% to +4.2%"
+            "text": "+1.1% to +2.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "Foreign investors are selling Japanese stocks amid AI jitters, indicating broader market nervousness.",
+          "text": "Tokyo stocks are projected to decline next week amid U.S. rate hike expectations, adding pressure to the sector.",
           "forecast": {
-            "low": 1.6,
-            "high": 4.2,
+            "low": 1.1,
+            "high": 2.7,
             "direction": "+",
-            "text": "+1.6% to +4.2%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Chip stocks are influencing market movements, adding complexity to the sector\u2019s outlook.",
-          "forecast": {
-            "low": 1.6,
-            "high": 4.2,
-            "direction": "+",
-            "text": "+1.6% to +4.2%"
+            "text": "+1.1% to +2.7%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Neutral",
-      "score": 57,
-      "event_type": "regulatory",
+      "read": "Bullish",
+      "score": 61,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Regulatory scrutiny of AI-related financial services, triggered by the widening Nvidia inquiry, is weighing on the Financials sector.",
+          "text": "Vietnamese banks\u2019 $6\u202fbn foreign borrowing is boosting domestic lending capacity, supporting the Financials sector.",
           "forecast": {
-            "low": 1.7,
-            "high": 5.1,
+            "low": 2.4,
+            "high": 6.1,
             "direction": "+",
-            "text": "+1.7% to +5.1%"
+            "text": "+2.4% to +6.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Asian stocks are mixed as the Nvidia inquiry widens in the US",
+          "text": "Morgan Stanley\u2019s expanded alliance with MUFG could enhance market share in Japan equities, adding upside for financials.",
           "forecast": {
-            "low": 1.7,
-            "high": 5.1,
+            "low": 2.4,
+            "high": 6.1,
             "direction": "+",
-            "text": "+1.7% to +5.1%"
+            "text": "+2.4% to +6.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Foreigners selloff Japanese stocks for fourth straight week on AI jitters",
+          "text": "Nikkei\u2019s rise ahead of the U.S. jobs report signals a broader market rally that benefits financial stocks.",
           "forecast": {
-            "low": 1.7,
-            "high": 5.1,
+            "low": 2.4,
+            "high": 6.1,
             "direction": "+",
-            "text": "+1.7% to +5.1%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Nikkei climbs on chip stocks, but AI nerves linger",
-          "forecast": {
-            "low": 1.7,
-            "high": 5.1,
-            "direction": "+",
-            "text": "+1.7% to +5.1%"
+            "text": "+2.4% to +6.1%"
           }
         }
       ]
@@ -150,37 +120,37 @@
     {
       "sector": "Healthcare",
       "read": "Neutral",
-      "score": 59,
-      "event_type": "regulatory",
+      "score": 57,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Regulatory changes in Japan are boosting the healthcare sector, particularly drugmakers.",
+          "text": "The Healthcare sector\u2019s bullish stance is primarily driven by expectations of a U.S. rate hike event.",
           "forecast": {
-            "low": 2.4,
-            "high": 5.9,
+            "low": 1.1,
+            "high": 2.9,
             "direction": "+",
-            "text": "+2.4% to +5.9%"
+            "text": "+1.1% to +2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "The Japanese government\u2019s positive stance on drugmakers is driving optimism in the sector.",
+          "text": "Japan is 'positively changing' for drugmakers, indicating potential upside for domestic healthcare stocks.",
           "forecast": {
-            "low": 2.4,
-            "high": 5.9,
+            "low": 1.1,
+            "high": 2.9,
             "direction": "+",
-            "text": "+2.4% to +5.9%"
+            "text": "+1.1% to +2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Chip stocks are climbing, supporting broader market gains that benefit healthcare companies.",
+          "text": "Tokyo stocks are seen lower next week on U.S. rate hike expectations, which could lift the sector as a defensive play.",
           "forecast": {
-            "low": 2.4,
-            "high": 5.9,
+            "low": 1.1,
+            "high": 2.9,
             "direction": "+",
-            "text": "+2.4% to +5.9%"
+            "text": "+1.1% to +2.9%"
           }
         }
       ]
@@ -188,85 +158,85 @@
     {
       "sector": "Industrials",
       "read": "Bullish",
-      "score": 67,
-      "event_type": "regulatory",
+      "score": 63,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Industrials sector is buoyed by a regulatory event that has prompted a strategic divestiture by TEPCO, signaling a shift toward non-nuclear holdings.",
+          "text": "U.S. rate hike expectations are weighing on Tokyo stocks, dampening the Industrials sector\u2019s momentum.",
           "forecast": {
-            "low": 1.3,
-            "high": 4.0,
+            "low": 1.9,
+            "high": 4.4,
             "direction": "+",
-            "text": "+1.3% to +4.0%"
+            "text": "+1.9% to +4.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "TEPCO\u2019s plan to sell a majority stake in its non-nuclear holding company indicates a broader industry move toward diversification and regulatory compliance.",
+          "text": "Vietnamese banks borrowing $6bn abroad to fund lending at home could boost regional industrial demand.",
           "forecast": {
-            "low": 1.3,
-            "high": 4.0,
+            "low": 1.9,
+            "high": 4.4,
             "direction": "+",
-            "text": "+1.3% to +4.0%"
+            "text": "+1.9% to +4.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "The positive reaction in the Nikkei, driven by gains in chip stocks, reflects confidence in industrial technology sectors.",
+          "text": "Mitsubishi Heavy Industries appears undervalued despite a Vietnam turbine deal, suggesting potential upside for industrial peers.",
           "forecast": {
-            "low": 1.3,
-            "high": 4.0,
+            "low": 1.9,
+            "high": 4.4,
             "direction": "+",
-            "text": "+1.3% to +4.0%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Hitachi\u2019s continued undervaluation despite a strong run suggests potential upside for industrial peers.\u201d",
-          "forecast": {
-            "low": 1.3,
-            "high": 4.0,
-            "direction": "+",
-            "text": "+1.3% to +4.0%"
+            "text": "+1.9% to +4.4%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Bullish",
-      "score": 61,
-      "event_type": "regulatory",
+      "read": "Bearish",
+      "score": 39,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The widening Nvidia inquiry in the US is driving uncertainty in the technology sector, dampening investor confidence in chip-related stocks.",
+          "text": "The Technology sector is being pressured by expectations of a U.S. rate hike, which is dampening investor sentiment.",
           "forecast": {
-            "low": 2.4,
-            "high": 6.1,
-            "direction": "+",
-            "text": "+2.4% to +6.1%"
+            "low": 3.0,
+            "high": 7.3,
+            "direction": "-",
+            "text": "-3.0% to -7.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Asian markets remain mixed as the inquiry expands, reflecting broader concerns about regulatory scrutiny on major chipmakers.",
+          "text": "Nikkei futures are projected to decline next week amid U.S. rate hike expectations.",
           "forecast": {
-            "low": 2.4,
-            "high": 6.1,
-            "direction": "+",
-            "text": "+2.4% to +6.1%"
+            "low": 3.0,
+            "high": 7.3,
+            "direction": "-",
+            "text": "-3.0% to -7.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japanese investors are selling AI-related stocks for a fourth straight week, indicating heightened risk aversion in the sector.",
+          "text": "AI stocks have tumbled, contributing to a broader sell\u2011off in technology names.",
           "forecast": {
-            "low": 2.4,
-            "high": 6.1,
-            "direction": "+",
-            "text": "+2.4% to +6.1%"
+            "low": 3.0,
+            "high": 7.3,
+            "direction": "-",
+            "text": "-3.0% to -7.3%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "OpenAI missed revenue forecasts, adding to negative sentiment in the sector.",
+          "forecast": {
+            "low": 3.0,
+            "high": 7.3,
+            "direction": "-",
+            "text": "-3.0% to -7.3%"
           }
         }
       ]

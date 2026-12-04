@@ -1,52 +1,52 @@
 {
-  "updated_at": "2026-12-03 06:07 UTC",
+  "updated_at": "2026-12-04 14:15 UTC",
   "market": "UK",
-  "macro_theme": "Rate-policy commentary dominates headlines",
+  "macro_theme": "Consumer demand signals dominate headlines",
   "signals": [
     {
       "sector": "Consumer Staples",
       "read": "Bullish",
-      "score": 67,
-      "event_type": "rates",
+      "score": 64,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Lower borrowing costs from the recent rates event are boosting the Consumer Staples sector.",
+          "text": "Consumer staples are benefiting from a demand shock that has lifted the sector within the broader FTSE 100 rally.",
           "forecast": {
             "low": 1.3,
-            "high": 2.7,
+            "high": 3.2,
             "direction": "+",
-            "text": "+1.3% to +2.7%"
+            "text": "+1.3% to +3.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Commodity stocks are leading the market rally, supporting broader consumer spending.",
+          "text": "FTSE 100 reached a record high as defensive stocks, including consumer staples, rallied.",
           "forecast": {
             "low": 1.3,
-            "high": 2.7,
+            "high": 3.2,
             "direction": "+",
-            "text": "+1.3% to +2.7%"
+            "text": "+1.3% to +3.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Diageo\u2019s share price hit a one\u2011year high, reflecting strength in the beverage segment of consumer staples.",
+          "text": "Tesco\u2019s share price slipped only marginally, indicating resilient consumer demand.",
           "forecast": {
             "low": 1.3,
-            "high": 2.7,
+            "high": 3.2,
             "direction": "+",
-            "text": "+1.3% to +2.7%"
+            "text": "+1.3% to +3.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Tesco shares are attracting buyers, indicating confidence in the grocery sub\u2011sector.",
+          "text": "Diageo\u2019s profit resilience suggests continued strength in the consumer staples space.",
           "forecast": {
             "low": 1.3,
-            "high": 2.7,
+            "high": 3.2,
             "direction": "+",
-            "text": "+1.3% to +2.7%"
+            "text": "+1.3% to +3.2%"
           }
         }
       ]
@@ -54,143 +54,103 @@
     {
       "sector": "Energy",
       "read": "Neutral",
-      "score": 58,
-      "event_type": "rates",
+      "score": 57,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Energy sector gains driven by a broad-based rally that lifted commodity stocks to record highs.",
+          "text": "Energy sector bullish due to a demand shock event.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.9,
+            "low": 2.9,
+            "high": 6.8,
             "direction": "+",
-            "text": "+1.2% to +2.9%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Commodity stocks continue to lead the way, boosting energy shares.",
-          "forecast": {
-            "low": 1.2,
-            "high": 2.9,
-            "direction": "+",
-            "text": "+1.2% to +2.9%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The FTSE 100\u2019s record high rally has lifted the entire market, including energy.",
-          "forecast": {
-            "low": 1.2,
-            "high": 2.9,
-            "direction": "+",
-            "text": "+1.2% to +2.9%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "A broad-based rally across the index supports sustained momentum for energy equities.",
-          "forecast": {
-            "low": 1.2,
-            "high": 2.9,
-            "direction": "+",
-            "text": "+1.2% to +2.9%"
+            "text": "+2.9% to +6.8%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Bullish",
-      "score": 69,
-      "event_type": "rates",
+      "read": "Neutral",
+      "score": 52,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "The Financials sector is buoyed by a rates event that has lifted the FTSE 100 to a record high, supporting a bullish outlook.",
+          "text": "The Financials sector is experiencing a mixed outlook as tech-driven market gains are offset by oil price declines and corporate cost-cutting measures.",
           "forecast": {
-            "low": 2.8,
-            "high": 6.9,
+            "low": 1.6,
+            "high": 3.6,
             "direction": "+",
-            "text": "+2.8% to +6.9%"
+            "text": "+1.6% to +3.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "The FTSE 100\u2019s record\u2011high close reflects broad\u2011based rallying that benefits financials.",
+          "text": "Tech sector rally lifts banking and insurance exposure, boosting financials\u2019 earnings outlook.",
           "forecast": {
-            "low": 2.8,
-            "high": 6.9,
+            "low": 1.6,
+            "high": 3.6,
             "direction": "+",
-            "text": "+2.8% to +6.9%"
+            "text": "+1.6% to +3.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Commodity stocks, which are leading the market, provide additional upside for financials.",
+          "text": "Oil price slide pressures energy finance and commodity-linked banks, dampening profitability.",
           "forecast": {
-            "low": 2.8,
-            "high": 6.9,
+            "low": 1.6,
+            "high": 3.6,
             "direction": "+",
-            "text": "+2.8% to +6.9%"
+            "text": "+1.6% to +3.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "AI\u2011driven picks in the UK outpace the FTSE 100, adding further momentum to the sector.",
+          "text": "Barclays\u2019 announced 5,000 job cuts signal broader cost\u2011cutting trends that may reduce fee income for financial institutions.",
           "forecast": {
-            "low": 2.8,
-            "high": 6.9,
+            "low": 1.6,
+            "high": 3.6,
             "direction": "+",
-            "text": "+2.8% to +6.9%"
+            "text": "+1.6% to +3.6%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Neutral",
-      "score": 59,
-      "event_type": "rates",
+      "read": "Bullish",
+      "score": 61,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "The Healthcare sector\u2019s bullish sentiment is primarily driven by strong AI-driven equity picks and significant oncology pipeline progress at key pharma names.",
+          "text": "Positive clinical data for AstraZeneca\u2019s Tagrisso combination in a lung\u2011cancer trial is driving a bullish sentiment in the Healthcare sector.",
           "forecast": {
             "low": 1.2,
-            "high": 2.9,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.2% to +2.9%"
+            "text": "+1.2% to +3.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "AI\u2019s UK picks outpace a record\u2011breaking FTSE 100, boosting healthcare exposure",
+          "text": "AstraZeneca\u2019s five\u2011year survival data for the Tagrisso combination suggests a potential breakthrough in lung\u2011cancer treatment.",
           "forecast": {
             "low": 1.2,
-            "high": 2.9,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.2% to +2.9%"
+            "text": "+1.2% to +3.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "AstraZeneca\u2019s oncology pipeline progress is attracting investor attention",
+          "text": "The headline about GSK raises questions about its growth and income prospects, indicating investor interest in the sector\u2019s earnings potential.",
           "forecast": {
             "low": 1.2,
-            "high": 2.9,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.2% to +2.9%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "GSK share price rise reflects broader sector confidence",
-          "forecast": {
-            "low": 1.2,
-            "high": 2.9,
-            "direction": "+",
-            "text": "+1.2% to +2.9%"
+            "text": "+1.2% to +3.0%"
           }
         }
       ]
@@ -199,36 +159,46 @@
       "sector": "Materials",
       "read": "Bullish",
       "score": 64,
-      "event_type": "rates",
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Commodity stocks are driving the Materials sector\u2019s bullish sentiment.",
+          "text": "The Materials sector is buoyed by a demand shock that has lifted commodity prices, reflected in the recent FTSE 100 milestone and a rally in basic materials stocks.",
           "forecast": {
-            "low": 1.9,
-            "high": 4.5,
+            "low": 3.2,
+            "high": 7.0,
             "direction": "+",
-            "text": "+1.9% to +4.5%"
+            "text": "+3.2% to +7.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "FTSE 100 reached a record high, with commodity stocks leading the rally.",
+          "text": "The FTSE 100\u2019s 11,000 milestone signals a broader market rally that includes basic materials, boosting investor confidence in the sector.",
           "forecast": {
-            "low": 1.9,
-            "high": 4.5,
+            "low": 3.2,
+            "high": 7.0,
             "direction": "+",
-            "text": "+1.9% to +4.5%"
+            "text": "+3.2% to +7.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "ASX mining stocks led the market higher, indicating global demand for metals and mining assets.",
+          "text": "Oil price slides have reduced input costs for some materials producers, improving margins and supporting higher valuations.",
           "forecast": {
-            "low": 1.9,
-            "high": 4.5,
+            "low": 3.2,
+            "high": 7.0,
             "direction": "+",
-            "text": "+1.9% to +4.5%"
+            "text": "+3.2% to +7.0%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Glencore\u2019s share movement indicates volatility in the metals and mining space, suggesting that price swings are translating into sector momentum.",
+          "forecast": {
+            "low": 3.2,
+            "high": 7.0,
+            "direction": "+",
+            "text": "+3.2% to +7.0%"
           }
         }
       ]
@@ -236,47 +206,47 @@
     {
       "sector": "Technology",
       "read": "Neutral",
-      "score": 58,
-      "event_type": "rates",
+      "score": 51,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Technology stocks are buoyed by a record\u2011breaking FTSE 100 rally, driven largely by strong AI\u2011related gains and heightened pension and investment inflows.",
+          "text": "The Technology sector remains mixed as a demand shock event offsets gains from software and defensive stocks.",
           "forecast": {
-            "low": 2.9,
-            "high": 7.0,
+            "low": 2.0,
+            "high": 4.6,
             "direction": "+",
-            "text": "+2.9% to +7.0%"
+            "text": "+2.0% to +4.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "AI\u2011driven picks in the UK outpace the broader market, contributing to the sector\u2019s outperformance",
+          "text": "Software stocks rally pushing the FTSE 100 toward 11,000.",
           "forecast": {
-            "low": 2.9,
-            "high": 7.0,
+            "low": 2.0,
+            "high": 4.6,
             "direction": "+",
-            "text": "+2.9% to +7.0%"
+            "text": "+2.0% to +4.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "The FTSE 100\u2019s record high, supported by increased pension and investment activity, lifts technology shares",
+          "text": "Tech jitters return, causing stock futures to fall.",
           "forecast": {
-            "low": 2.9,
-            "high": 7.0,
+            "low": 2.0,
+            "high": 4.6,
             "direction": "+",
-            "text": "+2.9% to +7.0%"
+            "text": "+2.0% to +4.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Broad\u2011based rally in the index, with commodity stocks leading, reinforces positive sentiment across the sector",
+          "text": "Defensive stocks rally while oil slides, adding volatility to the index.",
           "forecast": {
-            "low": 2.9,
-            "high": 7.0,
+            "low": 2.0,
+            "high": 4.6,
             "direction": "+",
-            "text": "+2.9% to +7.0%"
+            "text": "+2.0% to +4.6%"
           }
         }
       ]

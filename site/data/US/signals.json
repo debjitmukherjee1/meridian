@@ -1,22 +1,42 @@
 {
-  "updated_at": "2026-12-03 06:07 UTC",
+  "updated_at": "2026-12-04 14:15 UTC",
   "market": "US",
-  "macro_theme": "Geopolitical conflict raises energy-sector risk",
+  "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
-      "read": "Bullish",
-      "score": 61,
-      "event_type": "geopolitical_supply",
+      "read": "Neutral",
+      "score": 50,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "No clear supply event impact is evident from the provided headlines.",
+          "text": "The Consumer Discretionary sector remains mixed, with modest retail sales growth tempered by a stagnant job market and rising AI\u2011related concerns.",
           "forecast": {
-            "low": 1.8,
-            "high": 4.3,
+            "low": 2.0,
+            "high": 4.5,
             "direction": "+",
-            "text": "+1.8% to +4.3%"
+            "text": "+2.0% to +4.5%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "California walnut sales and UK retail sales show localized demand gains, but the broader U.S. job market stalled, dampening consumer confidence.",
+          "forecast": {
+            "low": 2.0,
+            "high": 4.5,
+            "direction": "+",
+            "text": "+2.0% to +4.5%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Renewed AI concerns may weigh on Wall Street, adding uncertainty to discretionary spending forecasts.",
+          "forecast": {
+            "low": 2.0,
+            "high": 4.5,
+            "direction": "+",
+            "text": "+2.0% to +4.5%"
           }
         }
       ]
@@ -24,85 +44,85 @@
     {
       "sector": "Consumer Staples",
       "read": "Neutral",
-      "score": 48,
-      "event_type": "geopolitical_supply",
+      "score": 54,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Consumer Staples sentiment remains mixed as unrelated geopolitical and regulatory developments in the tech sector create uncertainty for the broader market.",
+          "text": "Mixed sentiment in the Consumer Staples sector is largely driven by the upcoming interest\u2011rate decision.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.6,
-            "direction": "-",
-            "text": "-1.0% to -2.6%"
+            "low": 1.1,
+            "high": 2.2,
+            "direction": "+",
+            "text": "+1.1% to +2.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Tech companies\u2019 push for advanced encryption and NSA\u2019s cryptographic upgrade signal heightened regulatory scrutiny, potentially affecting consumer spending patterns.",
+          "text": "Job market stalled in November, indicating weaker consumer spending power.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.6,
-            "direction": "-",
-            "text": "-1.0% to -2.6%"
+            "low": 1.1,
+            "high": 2.2,
+            "direction": "+",
+            "text": "+1.1% to +2.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "European leaders\u2019 concerns over U.S.-owned social\u2011media companies add geopolitical risk, which can spill over into the consumer staples sector.",
+          "text": "Renewed AI concerns may weigh on broader market sentiment, indirectly affecting defensive stocks.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.6,
-            "direction": "-",
-            "text": "-1.0% to -2.6%"
+            "low": 1.1,
+            "high": 2.2,
+            "direction": "+",
+            "text": "+1.1% to +2.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "The mixed performance of major tech stocks, such as Salesforce and Nvidia, contributes to overall market volatility that dampens confidence in staples stocks.",
+          "text": "Coca\u2011Cola\u2019s acquisition of Regal\u2019s movie theaters could influence consumer discretionary spending patterns.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.6,
-            "direction": "-",
-            "text": "-1.0% to -2.6%"
+            "low": 1.1,
+            "high": 2.2,
+            "direction": "+",
+            "text": "+1.1% to +2.2%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Bullish",
-      "score": 66,
-      "event_type": "geopolitical_supply",
+      "read": "Bearish",
+      "score": 38,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Oil prices have risen, reflecting heightened Middle East supply risks.",
+          "text": "Oil prices decline globally, weighing on the Energy sector.",
           "forecast": {
-            "low": 5.3,
-            "high": 11.9,
-            "direction": "+",
-            "text": "+5.3% to +11.9%"
+            "low": 1.2,
+            "high": 3.1,
+            "direction": "-",
+            "text": "-1.2% to -3.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Oil prices up on 02-12-26 amid geopolitical concerns.",
+          "text": "Seasonal trading dip adds to a glut outlook",
           "forecast": {
-            "low": 5.3,
-            "high": 11.9,
-            "direction": "+",
-            "text": "+5.3% to +11.9%"
+            "low": 1.2,
+            "high": 3.1,
+            "direction": "-",
+            "text": "-1.2% to -3.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Oil prices edged lower earlier, but the net trend remains upward due to supply fears.",
+          "text": "Oil prices continue to decline worldwide",
           "forecast": {
-            "low": 5.3,
-            "high": 11.9,
-            "direction": "+",
-            "text": "+5.3% to +11.9%"
+            "low": 1.2,
+            "high": 3.1,
+            "direction": "-",
+            "text": "-1.2% to -3.1%"
           }
         }
       ]
@@ -110,47 +130,37 @@
     {
       "sector": "Financials",
       "read": "Neutral",
-      "score": 51,
-      "event_type": "geopolitical_supply",
+      "score": 49,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Geopolitical tensions over U.S.-owned social\u2011media companies create uncertainty for the financial sector.",
+          "text": "RBI\u2019s 50\u2011basis\u2011point repo rate hike has spurred a rally in bank stocks, lifting the Financials sector.",
           "forecast": {
-            "low": 1.0,
-            "high": 3.1,
-            "direction": "+",
-            "text": "+1.0% to +3.1%"
+            "low": 2.0,
+            "high": 5.1,
+            "direction": "-",
+            "text": "-2.0% to -5.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "U.S. tech firms urging rapid migration to advanced encryption amid AI and quantum threats may increase compliance costs for banks.",
+          "text": "Bank stocks rallied following the RBI rate hike",
           "forecast": {
-            "low": 1.0,
-            "high": 3.1,
-            "direction": "+",
-            "text": "+1.0% to +3.1%"
+            "low": 2.0,
+            "high": 5.1,
+            "direction": "-",
+            "text": "-2.0% to -5.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "NSA\u2019s call for immediate cryptographic upgrades signals heightened regulatory scrutiny on financial data security.",
+          "text": "The market ended a three\u2011day losing streak as bank stocks led the rally",
           "forecast": {
-            "low": 1.0,
-            "high": 3.1,
-            "direction": "+",
-            "text": "+1.0% to +3.1%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The mixed sentiment reflects the balance between potential regulatory burdens and opportunities for fintech innovation.",
-          "forecast": {
-            "low": 1.0,
-            "high": 3.1,
-            "direction": "+",
-            "text": "+1.0% to +3.1%"
+            "low": 2.0,
+            "high": 5.1,
+            "direction": "-",
+            "text": "-2.0% to -5.1%"
           }
         }
       ]
@@ -158,27 +168,27 @@
     {
       "sector": "Healthcare",
       "read": "Neutral",
-      "score": 60,
-      "event_type": "geopolitical_supply",
+      "score": 51,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Biotech stocks are gaining as the broader AI sell\u2011off deepens, supporting a bullish outlook for the healthcare sector.",
+          "text": "Healthcare sector shows mixed performance, with gains in some markets offset by losses in others.",
           "forecast": {
-            "low": 0.6,
-            "high": 2.4,
+            "low": 1.0,
+            "high": 2.5,
             "direction": "+",
-            "text": "+0.6% to +2.4%"
+            "text": "+1.0% to +2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "The AI sell\u2011off is driving investors toward biotech as a defensive play.",
+          "text": "Healthcare stocks shine in India\u2019s Sensex, while ASX healthcare stocks lose ground as CSL tumbles.",
           "forecast": {
-            "low": 0.6,
-            "high": 2.4,
+            "low": 1.0,
+            "high": 2.5,
             "direction": "+",
-            "text": "+0.6% to +2.4%"
+            "text": "+1.0% to +2.5%"
           }
         }
       ]
@@ -186,47 +196,37 @@
     {
       "sector": "Technology",
       "read": "Neutral",
-      "score": 47,
-      "event_type": "geopolitical_supply",
+      "score": 45,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Geopolitical concerns over U.S.-owned social media and heightened encryption demands are weighing on the Technology sector.",
+          "text": "Renewed AI concerns are weighing on the Technology sector, contributing to its bearish sentiment.",
           "forecast": {
-            "low": 1.1,
-            "high": 3.2,
+            "low": 2.8,
+            "high": 6.6,
             "direction": "-",
-            "text": "-1.1% to -3.2%"
+            "text": "-2.8% to -6.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "European leaders highlight risks linked to U.S.-owned social\u2011media firms, adding regulatory uncertainty.",
+          "text": "Job Market Stalled in November, With U.S. Losing 6,000 Jobs",
           "forecast": {
-            "low": 1.1,
-            "high": 3.2,
+            "low": 2.8,
+            "high": 6.6,
             "direction": "-",
-            "text": "-1.1% to -3.2%"
+            "text": "-2.8% to -6.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "U.S. tech firms urging rapid migration to advanced encryption amid AI and quantum threats signals increased compliance costs.",
+          "text": "Nasdaq to pay $8million to settle US SEC charges over microcap IPO applications",
           "forecast": {
-            "low": 1.1,
-            "high": 3.2,
+            "low": 2.8,
+            "high": 6.6,
             "direction": "-",
-            "text": "-1.1% to -3.2%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Nvidia\u2019s leadership scrutiny and earnings pressure further dampen investor sentiment in the sector.",
-          "forecast": {
-            "low": 1.1,
-            "high": 3.2,
-            "direction": "-",
-            "text": "-1.1% to -3.2%"
+            "text": "-2.8% to -6.6%"
           }
         }
       ]
