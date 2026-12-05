@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 14:15 UTC",
+  "updated_at": "2026-12-05 15:07 UTC",
   "market": "IN",
   "currency": "\u20b9",
   "companies": [
@@ -10,16 +10,16 @@
       "price": 1341.6,
       "eps": 60.68,
       "pe": 22.109426,
-      "fcf_per_share": null,
-      "ebitda_per_share": null,
-      "net_debt_per_share": null,
-      "sentiment_index": 71.2,
+      "fcf_per_share": 8.768630410813953,
+      "ebitda_per_share": 138.10410199777243,
+      "net_debt_per_share": 178.6332929299608,
+      "sentiment_index": 68.4,
       "sentiment_breakdown": {
         "news": 70,
-        "macro": 73
+        "macro": 66
       },
-      "base_fair_value": 1341.6,
-      "sentiment_adjusted_fair_value": 1426.93
+      "base_fair_value": 138.27,
+      "sentiment_adjusted_fair_value": 145.9
     },
     {
       "ticker": "TCS",
@@ -28,16 +28,16 @@
       "price": 2546.0,
       "eps": 142.66,
       "pe": 17.846628,
-      "fcf_per_share": null,
-      "ebitda_per_share": null,
-      "net_debt_per_share": null,
-      "sentiment_index": 70.0,
+      "fcf_per_share": 109.06245272312398,
+      "ebitda_per_share": 201.3522251343175,
+      "net_debt_per_share": -108.38875513569045,
+      "sentiment_index": 69.6,
       "sentiment_breakdown": {
-        "news": 68,
-        "macro": 73
+        "news": 72,
+        "macro": 66
       },
-      "base_fair_value": 2385.5,
-      "sentiment_adjusted_fair_value": 2528.63
+      "base_fair_value": 34296.95,
+      "sentiment_adjusted_fair_value": 36313.61
     },
     {
       "ticker": "INFY",
@@ -49,13 +49,13 @@
       "fcf_per_share": 0.8148363149414488,
       "ebitda_per_share": 1.2091856215230365,
       "net_debt_per_share": -0.7620980060845812,
-      "sentiment_index": 70.0,
+      "sentiment_index": 69.6,
       "sentiment_breakdown": {
-        "news": 68,
-        "macro": 73
+        "news": 72,
+        "macro": 66
       },
-      "base_fair_value": 634.32,
-      "sentiment_adjusted_fair_value": 672.38
+      "base_fair_value": 620.66,
+      "sentiment_adjusted_fair_value": 657.15
     },
     {
       "ticker": "HDFCBANK",
@@ -67,31 +67,31 @@
       "fcf_per_share": null,
       "ebitda_per_share": null,
       "net_debt_per_share": 214.02367562505628,
-      "sentiment_index": 71.8,
+      "sentiment_index": 73.2,
       "sentiment_breakdown": {
-        "news": 71,
-        "macro": 73
+        "news": 78,
+        "macro": 66
       },
-      "base_fair_value": 908.17,
-      "sentiment_adjusted_fair_value": 967.56
+      "base_fair_value": 898.21,
+      "sentiment_adjusted_fair_value": 960.73
     },
     {
       "ticker": "ICICIBANK",
       "name": "ICICI Bank",
       "sector": "Financials",
       "price": 1663.0,
-      "eps": 79.73,
-      "pe": 20.857895,
+      "eps": 81.43,
+      "pe": 20.42245,
       "fcf_per_share": null,
       "ebitda_per_share": null,
-      "net_debt_per_share": 28.248062670523286,
-      "sentiment_index": 71.8,
+      "net_debt_per_share": 28.247923221549033,
+      "sentiment_index": 73.2,
       "sentiment_breakdown": {
-        "news": 71,
-        "macro": 73
+        "news": 78,
+        "macro": 66
       },
-      "base_fair_value": 1582.7,
-      "sentiment_adjusted_fair_value": 1686.21
+      "base_fair_value": 1598.72,
+      "sentiment_adjusted_fair_value": 1709.99
     },
     {
       "ticker": "HINDUNILVR",
@@ -103,13 +103,13 @@
       "fcf_per_share": 39.41430055931149,
       "ebitda_per_share": 64.20691454546277,
       "net_debt_per_share": -34.61878778471555,
-      "sentiment_index": 59.2,
+      "sentiment_index": 64.2,
       "sentiment_breakdown": {
-        "news": 50,
-        "macro": 73
+        "news": 63,
+        "macro": 66
       },
       "base_fair_value": 621.53,
-      "sentiment_adjusted_fair_value": 638.68
+      "sentiment_adjusted_fair_value": 648.01
     },
     {
       "ticker": "TMPV",
@@ -121,31 +121,31 @@
       "fcf_per_share": -39.652991446239795,
       "ebitda_per_share": 47.05346013957417,
       "net_debt_per_share": 138.13841671723236,
-      "sentiment_index": 70.0,
+      "sentiment_index": 56.4,
       "sentiment_breakdown": {
-        "news": 68,
-        "macro": 73
+        "news": 50,
+        "macro": 66
       },
       "base_fair_value": 259.0,
-      "sentiment_adjusted_fair_value": 274.54
+      "sentiment_adjusted_fair_value": 263.97
     },
     {
       "ticker": "SUNPHARMA",
       "name": "Sun Pharma",
       "sector": "Healthcare",
       "price": 1872.4,
-      "eps": 45.82,
-      "pe": 40.864254,
+      "eps": 45.7,
+      "pe": 40.971554,
       "fcf_per_share": 31.43764350669219,
       "ebitda_per_share": 71.29225740080803,
       "net_debt_per_share": -126.40515711568193,
-      "sentiment_index": 60.4,
+      "sentiment_index": 64.8,
       "sentiment_breakdown": {
-        "news": 52,
-        "macro": 73
+        "news": 64,
+        "macro": 66
       },
       "base_fair_value": 495.75,
-      "sentiment_adjusted_fair_value": 511.22
+      "sentiment_adjusted_fair_value": 517.76
     }
   ]
 }

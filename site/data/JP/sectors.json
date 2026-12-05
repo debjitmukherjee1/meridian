@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-04 14:15 UTC",
+  "updated_at": "2026-12-05 15:07 UTC",
   "market": "JP",
   "index": "Nikkei 225",
   "macro_theme": "Rate-policy commentary dominates headlines",
-  "macro_score": 47,
-  "macro_explanation": "Broad-market headlines scored 47/100 by the model (balanced); this is the macro overlay.",
+  "macro_score": 61,
+  "macro_explanation": "Broad-market headlines scored 61/100 by the model (bullish); this is the macro overlay.",
   "sectors": [
     {
       "name": "Consumer Discretionary",
-      "score": 61,
-      "label": "Bullish"
-    },
-    {
-      "name": "Energy",
-      "score": 53,
-      "label": "Neutral"
-    },
-    {
-      "name": "Financials",
-      "score": 61,
-      "label": "Bullish"
-    },
-    {
-      "name": "Healthcare",
       "score": 57,
       "label": "Neutral"
     },
     {
-      "name": "Industrials",
+      "name": "Energy",
+      "score": 54,
+      "label": "Neutral"
+    },
+    {
+      "name": "Financials",
       "score": 63,
       "label": "Bullish"
     },
     {
+      "name": "Healthcare",
+      "score": 60,
+      "label": "Bullish"
+    },
+    {
+      "name": "Industrials",
+      "score": 59,
+      "label": "Neutral"
+    },
+    {
       "name": "Technology",
-      "score": 39,
-      "label": "Bearish"
+      "score": 47,
+      "label": "Neutral"
     }
   ]
 }

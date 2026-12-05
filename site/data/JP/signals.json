@@ -1,42 +1,42 @@
 {
-  "updated_at": "2026-12-04 14:15 UTC",
+  "updated_at": "2026-12-05 15:07 UTC",
   "market": "JP",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
-      "read": "Bullish",
-      "score": 61,
+      "read": "Neutral",
+      "score": 57,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Anticipated U.S. rate hike expectations are driving a bullish sentiment in the Consumer Discretionary sector.",
+          "text": "Japan\u2019s planned $18.8\u202fbillion annual household support program is likely to lift consumer discretionary demand.",
           "forecast": {
-            "low": 2.4,
-            "high": 5.5,
+            "low": 2.3,
+            "high": 5.1,
             "direction": "+",
-            "text": "+2.4% to +5.5%"
+            "text": "+2.3% to +5.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Nikkei futures are expected to continue rising after a recent correction, reflecting broader market optimism.",
+          "text": "Nikkei reports that Nvidia supplier Ibiden is investing $12.5\u202fbillion in AI chip substrates, signalling strength in high\u2011tech consumer electronics.",
           "forecast": {
-            "low": 2.4,
-            "high": 5.5,
+            "low": 2.3,
+            "high": 5.1,
             "direction": "+",
-            "text": "+2.4% to +5.5%"
+            "text": "+2.3% to +5.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Tokyo stocks are projected to decline next week amid U.S. rate hike expectations, indicating a potential shift in investor focus toward consumer discretionary assets.",
+          "text": "Subaru\u2019s top ranking in Consumer Reports reliability surveys could boost sales of discretionary auto products in Japan.",
           "forecast": {
-            "low": 2.4,
-            "high": 5.5,
+            "low": 2.3,
+            "high": 5.1,
             "direction": "+",
-            "text": "+2.4% to +5.5%"
+            "text": "+2.3% to +5.1%"
           }
         }
       ]
@@ -44,12 +44,12 @@
     {
       "sector": "Energy",
       "read": "Neutral",
-      "score": 53,
+      "score": 54,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Energy sector\u2019s mixed sentiment is primarily driven by expectations of a U.S. rate hike.",
+          "text": "The Energy sector\u2019s mixed sentiment (54/100) is primarily driven by the upcoming rates event, which has introduced uncertainty into the market.",
           "forecast": {
             "low": 1.1,
             "high": 2.7,
@@ -59,7 +59,7 @@
         },
         {
           "role": "supporting",
-          "text": "Nikkei futures anticipate continued upside after a correction, reflecting broader market optimism.",
+          "text": "The headlines provided do not contain any direct or significant catalysts for the Energy sector, leaving the rates event as the main factor.",
           "forecast": {
             "low": 1.1,
             "high": 2.7,
@@ -69,7 +69,17 @@
         },
         {
           "role": "supporting",
-          "text": "Tokyo stocks are projected to decline next week amid U.S. rate hike expectations, adding pressure to the sector.",
+          "text": "The lack of clear positive or negative news specific to Energy companies contributes to a neutral outlook.",
+          "forecast": {
+            "low": 1.1,
+            "high": 2.7,
+            "direction": "+",
+            "text": "+1.1% to +2.7%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Market participants are focusing on the potential impact of rate changes rather than sector\u2011specific developments.",
           "forecast": {
             "low": 1.1,
             "high": 2.7,
@@ -82,161 +92,181 @@
     {
       "sector": "Financials",
       "read": "Bullish",
-      "score": 61,
+      "score": 63,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Vietnamese banks\u2019 $6\u202fbn foreign borrowing is boosting domestic lending capacity, supporting the Financials sector.",
+          "text": "The Financials sector\u2019s bullish sentiment is primarily driven by the anticipation of a Bank of Japan rate hike, which is expected to lift bank earnings and strengthen the banking subsector.",
           "forecast": {
-            "low": 2.4,
-            "high": 6.1,
+            "low": 2.5,
+            "high": 6.3,
             "direction": "+",
-            "text": "+2.4% to +6.1%"
+            "text": "+2.5% to +6.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Morgan Stanley\u2019s expanded alliance with MUFG could enhance market share in Japan equities, adding upside for financials.",
+          "text": "Japan\u2019s potential $18.8\u202fbillion annual household support program could boost consumer spending and increase loan demand for banks.",
           "forecast": {
-            "low": 2.4,
-            "high": 6.1,
+            "low": 2.5,
+            "high": 6.3,
             "direction": "+",
-            "text": "+2.4% to +6.1%"
+            "text": "+2.5% to +6.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Nikkei\u2019s rise ahead of the U.S. jobs report signals a broader market rally that benefits financial stocks.",
+          "text": "Nikkei reports that Nvidia supplier Ibiden\u2019s $12.5\u202fbillion investment in AI chip substrates signals a surge in technology-related financing needs, benefiting financial institutions involved in AI-rela",
           "forecast": {
-            "low": 2.4,
-            "high": 6.1,
+            "low": 2.5,
+            "high": 6.3,
             "direction": "+",
-            "text": "+2.4% to +6.1%"
+            "text": "+2.5% to +6.3%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Morgan Stanley\u2019s deepening alliance with MUFG is poised to enhance market share and cross-border transaction volumes, supporting fee income for financial firms.",
+          "forecast": {
+            "low": 2.5,
+            "high": 6.3,
+            "direction": "+",
+            "text": "+2.5% to +6.3%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Neutral",
-      "score": 57,
+      "read": "Bullish",
+      "score": 60,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Healthcare sector\u2019s bullish stance is primarily driven by expectations of a U.S. rate hike event.",
+          "text": "Japan\u2019s positive outlook for drugmakers is driving the Healthcare sector\u2019s bullish sentiment.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.9,
+            "low": 1.2,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.1% to +2.9%"
+            "text": "+1.2% to +3.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japan is 'positively changing' for drugmakers, indicating potential upside for domestic healthcare stocks.",
+          "text": "Japan\u2019s planned $18.8\u202fbillion annual household support program could boost domestic healthcare demand.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.9,
+            "low": 1.2,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.1% to +2.9%"
+            "text": "+1.2% to +3.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Tokyo stocks are seen lower next week on U.S. rate hike expectations, which could lift the sector as a defensive play.",
+          "text": "The sector\u2019s current bullish sentiment (60/100) is reinforced by favorable macro\u2011policy signals for drugmakers in Japan.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.9,
+            "low": 1.2,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.1% to +2.9%"
+            "text": "+1.2% to +3.0%"
           }
         }
       ]
     },
     {
       "sector": "Industrials",
-      "read": "Bullish",
-      "score": 63,
+      "read": "Neutral",
+      "score": 59,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "U.S. rate hike expectations are weighing on Tokyo stocks, dampening the Industrials sector\u2019s momentum.",
+          "text": "The Industrials sector is being buoyed by heightened demand for advanced manufacturing components, particularly AI chip substrates, which is driving growth for key industrial suppliers.",
           "forecast": {
-            "low": 1.9,
-            "high": 4.4,
+            "low": 1.8,
+            "high": 4.1,
             "direction": "+",
-            "text": "+1.9% to +4.4%"
+            "text": "+1.8% to +4.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Vietnamese banks borrowing $6bn abroad to fund lending at home could boost regional industrial demand.",
+          "text": "Nikkei reports that Nvidia supplier Ibiden has invested $12.5\u202fbillion in AI chip substrate production, signalling a surge in demand for high\u2011precision industrial equipment.",
           "forecast": {
-            "low": 1.9,
-            "high": 4.4,
+            "low": 1.8,
+            "high": 4.1,
             "direction": "+",
-            "text": "+1.9% to +4.4%"
+            "text": "+1.8% to +4.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Mitsubishi Heavy Industries appears undervalued despite a Vietnam turbine deal, suggesting potential upside for industrial peers.",
+          "text": "Japan\u2019s planned $18.8\u202fbillion annual household support program is expected to increase domestic consumption, indirectly benefiting industrial manufacturers that supply consumer goods.",
           "forecast": {
-            "low": 1.9,
-            "high": 4.4,
+            "low": 1.8,
+            "high": 4.1,
             "direction": "+",
-            "text": "+1.9% to +4.4%"
+            "text": "+1.8% to +4.1%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Mitsubishi Heavy Industries\u2019 recent turbine deal in Vietnam underscores the continued expansion of industrial infrastructure projects in emerging markets.",
+          "forecast": {
+            "low": 1.8,
+            "high": 4.1,
+            "direction": "+",
+            "text": "+1.8% to +4.1%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Bearish",
-      "score": 39,
+      "read": "Neutral",
+      "score": 47,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Technology sector is being pressured by expectations of a U.S. rate hike, which is dampening investor sentiment.",
+          "text": "The Technology sector remains mixed as the upcoming rates event dominates sentiment.",
           "forecast": {
-            "low": 3.0,
-            "high": 7.3,
+            "low": 2.7,
+            "high": 6.4,
             "direction": "-",
-            "text": "-3.0% to -7.3%"
+            "text": "-2.7% to -6.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Nikkei futures are projected to decline next week amid U.S. rate hike expectations.",
+          "text": "SoftBank\u2019s record high\u2011yield corporate bond sale could improve funding conditions for tech firms.",
           "forecast": {
-            "low": 3.0,
-            "high": 7.3,
+            "low": 2.7,
+            "high": 6.4,
             "direction": "-",
-            "text": "-3.0% to -7.3%"
+            "text": "-2.7% to -6.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "AI stocks have tumbled, contributing to a broader sell\u2011off in technology names.",
+          "text": "Nvidia supplier Ibiden\u2019s $12.5\u202fbillion bet on AI chip substrates signals continued AI\u2011related growth.",
           "forecast": {
-            "low": 3.0,
-            "high": 7.3,
+            "low": 2.7,
+            "high": 6.4,
             "direction": "-",
-            "text": "-3.0% to -7.3%"
+            "text": "-2.7% to -6.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "OpenAI missed revenue forecasts, adding to negative sentiment in the sector.",
+          "text": "Japan\u2019s potential $18.8\u202fbillion household support program may boost domestic demand for technology products.",
           "forecast": {
-            "low": 3.0,
-            "high": 7.3,
+            "low": 2.7,
+            "high": 6.4,
             "direction": "-",
-            "text": "-3.0% to -7.3%"
+            "text": "-2.7% to -6.4%"
           }
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 14:15 UTC",
+  "updated_at": "2026-12-05 15:07 UTC",
   "market": "JP",
   "currency": "\u00a5",
   "companies": [
@@ -13,13 +13,13 @@
       "fcf_per_share": -259.2223803279385,
       "ebitda_per_share": 507.4109918375712,
       "net_debt_per_share": 2468.745866201704,
-      "sentiment_index": 60.8,
+      "sentiment_index": 56.8,
       "sentiment_breakdown": {
-        "news": 70,
-        "macro": 47
+        "news": 54,
+        "macro": 61
       },
       "base_fair_value": 3474.0,
-      "sentiment_adjusted_fair_value": 3586.56
+      "sentiment_adjusted_fair_value": 3544.87
     },
     {
       "ticker": "6758",
@@ -31,13 +31,13 @@
       "fcf_per_share": 395.98910308099266,
       "ebitda_per_share": 395.57553950964785,
       "net_debt_per_share": 13.330144762008196,
-      "sentiment_index": 39.2,
+      "sentiment_index": 47.2,
       "sentiment_breakdown": {
-        "news": 34,
-        "macro": 47
+        "news": 38,
+        "macro": 61
       },
       "base_fair_value": 4560.36,
-      "sentiment_adjusted_fair_value": 4412.6
+      "sentiment_adjusted_fair_value": 4522.05
     },
     {
       "ticker": "9984",
@@ -49,13 +49,13 @@
       "fcf_per_share": -180.72352184709945,
       "ebitda_per_share": 79.88655771267804,
       "net_debt_per_share": 4612.336070224197,
-      "sentiment_index": 39.2,
+      "sentiment_index": 47.2,
       "sentiment_breakdown": {
-        "news": 34,
-        "macro": 47
+        "news": 38,
+        "macro": 61
       },
       "base_fair_value": 3406.52,
-      "sentiment_adjusted_fair_value": 3296.15
+      "sentiment_adjusted_fair_value": 3377.91
     },
     {
       "ticker": "8306",
@@ -67,13 +67,13 @@
       "fcf_per_share": null,
       "ebitda_per_share": null,
       "net_debt_per_share": -3500.55951597099,
-      "sentiment_index": 60.8,
+      "sentiment_index": 62.8,
       "sentiment_breakdown": {
-        "news": 70,
-        "macro": 47
+        "news": 64,
+        "macro": 61
       },
       "base_fair_value": 3271.0,
-      "sentiment_adjusted_fair_value": 3376.98
+      "sentiment_adjusted_fair_value": 3396.61
     },
     {
       "ticker": "9432",
@@ -85,13 +85,13 @@
       "fcf_per_share": 104.51727685120665,
       "ebitda_per_share": 42.351839171544626,
       "net_debt_per_share": 205.12579829059783,
-      "sentiment_index": 39.2,
+      "sentiment_index": 47.2,
       "sentiment_breakdown": {
-        "news": 34,
-        "macro": 47
+        "news": 38,
+        "macro": 61
       },
       "base_fair_value": 690.89,
-      "sentiment_adjusted_fair_value": 668.51
+      "sentiment_adjusted_fair_value": 685.09
     },
     {
       "ticker": "4502",
@@ -103,13 +103,13 @@
       "fcf_per_share": 426.5408038527069,
       "ebitda_per_share": 855.3776359432424,
       "net_debt_per_share": 3091.7320727938127,
-      "sentiment_index": 56.6,
+      "sentiment_index": 60.4,
       "sentiment_breakdown": {
-        "news": 63,
-        "macro": 47
+        "news": 60,
+        "macro": 61
       },
       "base_fair_value": 6726.22,
-      "sentiment_adjusted_fair_value": 6859.4
+      "sentiment_adjusted_fair_value": 6936.08
     },
     {
       "ticker": "6501",
@@ -121,31 +121,31 @@
       "fcf_per_share": 236.43976999761895,
       "ebitda_per_share": 414.5906716009604,
       "net_debt_per_share": -211.65481585056745,
-      "sentiment_index": 62.6,
+      "sentiment_index": 58.6,
       "sentiment_breakdown": {
-        "news": 73,
-        "macro": 47
+        "news": 57,
+        "macro": 61
       },
       "base_fair_value": 3728.47,
-      "sentiment_adjusted_fair_value": 3869.41
+      "sentiment_adjusted_fair_value": 3824.66
     },
     {
       "ticker": "8058",
       "name": "Mitsubishi Corp",
       "sector": "Energy",
       "price": 5335.0,
-      "eps": 293.92,
-      "pe": 18.151197,
+      "eps": 286.65,
+      "pe": 18.611547,
       "fcf_per_share": 167.87656731100418,
       "ebitda_per_share": 268.8372227863573,
       "net_debt_per_share": 1380.457182121788,
-      "sentiment_index": 53.0,
+      "sentiment_index": 54.4,
       "sentiment_breakdown": {
-        "news": 57,
-        "macro": 47
+        "news": 50,
+        "macro": 61
       },
       "base_fair_value": 2647.28,
-      "sentiment_adjusted_fair_value": 2671.11
+      "sentiment_adjusted_fair_value": 2682.22
     }
   ]
 }

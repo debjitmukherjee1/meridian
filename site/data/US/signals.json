@@ -1,90 +1,80 @@
 {
-  "updated_at": "2026-12-04 14:15 UTC",
+  "updated_at": "2026-12-05 15:07 UTC",
   "market": "US",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
       "read": "Neutral",
-      "score": 50,
+      "score": 51,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Discretionary sector remains mixed, with modest retail sales growth tempered by a stagnant job market and rising AI\u2011related concerns.",
+          "text": "Rising interest rates are dampening consumer discretionary demand, contributing to the sector\u2019s mixed outlook.",
           "forecast": {
             "low": 2.0,
-            "high": 4.5,
+            "high": 4.6,
             "direction": "+",
-            "text": "+2.0% to +4.5%"
+            "text": "+2.0% to +4.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "California walnut sales and UK retail sales show localized demand gains, but the broader U.S. job market stalled, dampening consumer confidence.",
+          "text": "Italian retail sales volumes declined in October, reflecting weaker consumer spending.",
           "forecast": {
             "low": 2.0,
-            "high": 4.5,
+            "high": 4.6,
             "direction": "+",
-            "text": "+2.0% to +4.5%"
+            "text": "+2.0% to +4.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Renewed AI concerns may weigh on Wall Street, adding uncertainty to discretionary spending forecasts.",
+          "text": "The 2026 Jeep Grand Cherokee\u2019s compromised engine has raised concerns about product quality and future sales for automotive discretionary firms.",
           "forecast": {
             "low": 2.0,
-            "high": 4.5,
+            "high": 4.6,
             "direction": "+",
-            "text": "+2.0% to +4.5%"
+            "text": "+2.0% to +4.6%"
           }
         }
       ]
     },
     {
       "sector": "Consumer Staples",
-      "read": "Neutral",
-      "score": 54,
+      "read": "Bullish",
+      "score": 63,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Mixed sentiment in the Consumer Staples sector is largely driven by the upcoming interest\u2011rate decision.",
+          "text": "The Consumer Staples sector benefits from a defensive rally in global markets, as evidenced by the FTSE 100 reaching 11,000 and Coca\u2011Cola\u2019s price resilience.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.2,
+            "low": 1.3,
+            "high": 2.5,
             "direction": "+",
-            "text": "+1.1% to +2.2%"
+            "text": "+1.3% to +2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Job market stalled in November, indicating weaker consumer spending power.",
+          "text": "The FTSE 100\u2019s first\u2011time 11,000 level reflects heightened demand for defensive stocks, lifting the sector\u2019s overall sentiment.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.2,
+            "low": 1.3,
+            "high": 2.5,
             "direction": "+",
-            "text": "+1.1% to +2.2%"
+            "text": "+1.3% to +2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Renewed AI concerns may weigh on broader market sentiment, indirectly affecting defensive stocks.",
+          "text": "Coca\u2011Cola\u2019s share price of $95.72, rising despite an S&P 500 slide, demonstrates the sector\u2019s resilience and attractiveness to risk\u2011averse investors.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.2,
+            "low": 1.3,
+            "high": 2.5,
             "direction": "+",
-            "text": "+1.1% to +2.2%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Coca\u2011Cola\u2019s acquisition of Regal\u2019s movie theaters could influence consumer discretionary spending patterns.",
-          "forecast": {
-            "low": 1.1,
-            "high": 2.2,
-            "direction": "+",
-            "text": "+1.1% to +2.2%"
+            "text": "+1.3% to +2.5%"
           }
         }
       ]
@@ -92,37 +82,37 @@
     {
       "sector": "Energy",
       "read": "Bearish",
-      "score": 38,
+      "score": 37,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Oil prices decline globally, weighing on the Energy sector.",
+          "text": "Trump\u2019s OPEC gamble and the strain on OPEC amid Iraq\u2019s potential withdrawal are weighing on the Energy sector.",
           "forecast": {
-            "low": 1.2,
+            "low": 1.3,
             "high": 3.1,
             "direction": "-",
-            "text": "-1.2% to -3.1%"
+            "text": "-1.3% to -3.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Seasonal trading dip adds to a glut outlook",
+          "text": "Trump\u2019s OPEC gamble could backfire on American oil producers",
           "forecast": {
-            "low": 1.2,
+            "low": 1.3,
             "high": 3.1,
             "direction": "-",
-            "text": "-1.2% to -3.1%"
+            "text": "-1.3% to -3.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Oil prices continue to decline worldwide",
+          "text": "World petrol body OPEC under strain as Iraq considers withdrawing",
           "forecast": {
-            "low": 1.2,
+            "low": 1.3,
             "high": 3.1,
             "direction": "-",
-            "text": "-1.2% to -3.1%"
+            "text": "-1.3% to -3.1%"
           }
         }
       ]
@@ -130,37 +120,37 @@
     {
       "sector": "Financials",
       "read": "Neutral",
-      "score": 49,
+      "score": 50,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "RBI\u2019s 50\u2011basis\u2011point repo rate hike has spurred a rally in bank stocks, lifting the Financials sector.",
+          "text": "RBI\u2019s recent rate hike is driving a rally in bank stocks while potentially increasing EMIs, creating a mixed outlook for the Financials sector.",
           "forecast": {
             "low": 2.0,
-            "high": 5.1,
-            "direction": "-",
-            "text": "-2.0% to -5.1%"
+            "high": 5.0,
+            "direction": "+",
+            "text": "+2.0% to +5.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Bank stocks rallied following the RBI rate hike",
+          "text": "Bank stocks rally, EMIs may rise: The two sides of RBI's rate hike",
           "forecast": {
             "low": 2.0,
-            "high": 5.1,
-            "direction": "-",
-            "text": "-2.0% to -5.1%"
+            "high": 5.0,
+            "direction": "+",
+            "text": "+2.0% to +5.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "The market ended a three\u2011day losing streak as bank stocks led the rally",
+          "text": "FPIs Make Big Bets on Banking, Financial Stocks; Pour in Record $16 Billion into Indian Equities in November",
           "forecast": {
             "low": 2.0,
-            "high": 5.1,
-            "direction": "-",
-            "text": "-2.0% to -5.1%"
+            "high": 5.0,
+            "direction": "+",
+            "text": "+2.0% to +5.0%"
           }
         }
       ]
@@ -168,27 +158,47 @@
     {
       "sector": "Healthcare",
       "read": "Neutral",
-      "score": 51,
+      "score": 58,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Healthcare sector shows mixed performance, with gains in some markets offset by losses in others.",
+          "text": "Regulatory pressure on healthcare stocks, driven by new price\u2011cap and insurance rule proposals, is the primary factor shaping the sector\u2019s bullish outlook.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.5,
+            "low": 1.2,
+            "high": 2.9,
             "direction": "+",
-            "text": "+1.0% to +2.5%"
+            "text": "+1.2% to +2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Healthcare stocks shine in India\u2019s Sensex, while ASX healthcare stocks lose ground as CSL tumbles.",
+          "text": "The focus on price caps signals potential revenue constraints for pharmaceutical and medical\u2011device companies.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.5,
+            "low": 1.2,
+            "high": 2.9,
             "direction": "+",
-            "text": "+1.0% to +2.5%"
+            "text": "+1.2% to +2.9%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Insurance rule changes could alter reimbursement dynamics, impacting earnings across the sector.",
+          "forecast": {
+            "low": 1.2,
+            "high": 2.9,
+            "direction": "+",
+            "text": "+1.2% to +2.9%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Biotech stocks are experiencing heightened price volatility, reflecting investor uncertainty about regulatory outcomes.",
+          "forecast": {
+            "low": 1.2,
+            "high": 2.9,
+            "direction": "+",
+            "text": "+1.2% to +2.9%"
           }
         }
       ]
@@ -196,37 +206,37 @@
     {
       "sector": "Technology",
       "read": "Neutral",
-      "score": 45,
+      "score": 49,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Renewed AI concerns are weighing on the Technology sector, contributing to its bearish sentiment.",
+          "text": "Sharp declines in Nvidia and other AI-focused stocks have erased recent gains in the Technology sector.",
           "forecast": {
-            "low": 2.8,
-            "high": 6.6,
+            "low": 2.5,
+            "high": 6.1,
             "direction": "-",
-            "text": "-2.8% to -6.6%"
+            "text": "-2.5% to -6.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Job Market Stalled in November, With U.S. Losing 6,000 Jobs",
+          "text": "Trump\u2019s focus on semiconductor policy introduces regulatory uncertainty for chipmakers.",
           "forecast": {
-            "low": 2.8,
-            "high": 6.6,
+            "low": 2.5,
+            "high": 6.1,
             "direction": "-",
-            "text": "-2.8% to -6.6%"
+            "text": "-2.5% to -6.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Nasdaq to pay $8million to settle US SEC charges over microcap IPO applications",
+          "text": "Public pension funds hold significant AI exposure, amplifying market sensitivity to Nvidia\u2019s performance.",
           "forecast": {
-            "low": 2.8,
-            "high": 6.6,
+            "low": 2.5,
+            "high": 6.1,
             "direction": "-",
-            "text": "-2.8% to -6.6%"
+            "text": "-2.5% to -6.1%"
           }
         }
       ]
