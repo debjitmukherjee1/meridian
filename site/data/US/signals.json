@@ -1,42 +1,52 @@
 {
-  "updated_at": "2026-12-05 15:07 UTC",
+  "updated_at": "2026-12-06 15:08 UTC",
   "market": "US",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
       "read": "Neutral",
-      "score": 51,
+      "score": 48,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Rising interest rates are dampening consumer discretionary demand, contributing to the sector\u2019s mixed outlook.",
+          "text": "Mixed sentiment in the Consumer Discretionary sector is largely driven by the upcoming rates event.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.6,
-            "direction": "+",
-            "text": "+2.0% to +4.6%"
+            "low": 2.1,
+            "high": 4.7,
+            "direction": "-",
+            "text": "-2.1% to -4.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "Italian retail sales volumes declined in October, reflecting weaker consumer spending.",
+          "text": "Retail sales data scheduled for release may influence consumer spending outlook.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.6,
-            "direction": "+",
-            "text": "+2.0% to +4.6%"
+            "low": 2.1,
+            "high": 4.7,
+            "direction": "-",
+            "text": "-2.1% to -4.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "The 2026 Jeep Grand Cherokee\u2019s compromised engine has raised concerns about product quality and future sales for automotive discretionary firms.",
+          "text": "The shift to 23\u2011hour all\u2011day trading introduces new market access and risk dynamics for discretionary stocks.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.6,
-            "direction": "+",
-            "text": "+2.0% to +4.6%"
+            "low": 2.1,
+            "high": 4.7,
+            "direction": "-",
+            "text": "-2.1% to -4.7%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "O'Reilly Automotive\u2019s underperformance relative to the S&P 500 highlights sector\u2011specific valuation concerns.",
+          "forecast": {
+            "low": 2.1,
+            "high": 4.7,
+            "direction": "-",
+            "text": "-2.1% to -4.7%"
           }
         }
       ]
@@ -44,75 +54,85 @@
     {
       "sector": "Consumer Staples",
       "read": "Bullish",
-      "score": 63,
+      "score": 64,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Staples sector benefits from a defensive rally in global markets, as evidenced by the FTSE 100 reaching 11,000 and Coca\u2011Cola\u2019s price resilience.",
+          "text": "The Consumer Staples sector is bullish due to the recent rates event.",
           "forecast": {
             "low": 1.3,
-            "high": 2.5,
+            "high": 2.6,
             "direction": "+",
-            "text": "+1.3% to +2.5%"
+            "text": "+1.3% to +2.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "The FTSE 100\u2019s first\u2011time 11,000 level reflects heightened demand for defensive stocks, lifting the sector\u2019s overall sentiment.",
+          "text": "Three Consumer Staples stocks have increased dividends, reinforcing income appeal.",
           "forecast": {
             "low": 1.3,
-            "high": 2.5,
+            "high": 2.6,
             "direction": "+",
-            "text": "+1.3% to +2.5%"
+            "text": "+1.3% to +2.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Coca\u2011Cola\u2019s share price of $95.72, rising despite an S&P 500 slide, demonstrates the sector\u2019s resilience and attractiveness to risk\u2011averse investors.",
+          "text": "Procter & Gamble\u2019s transformation push has sparked valuation questions amid AI and savings initiatives.",
           "forecast": {
             "low": 1.3,
-            "high": 2.5,
+            "high": 2.6,
             "direction": "+",
-            "text": "+1.3% to +2.5%"
+            "text": "+1.3% to +2.6%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Bearish",
-      "score": 37,
+      "read": "Neutral",
+      "score": 54,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Trump\u2019s OPEC gamble and the strain on OPEC amid Iraq\u2019s potential withdrawal are weighing on the Energy sector.",
+          "text": "Mixed sentiment in the Energy sector reflects uncertainty around future growth prospects.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.1,
-            "direction": "-",
-            "text": "-1.3% to -3.1%"
+            "low": 1.1,
+            "high": 2.7,
+            "direction": "+",
+            "text": "+1.1% to +2.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "Trump\u2019s OPEC gamble could backfire on American oil producers",
+          "text": "Nigeria\u2019s push for higher OPEC quota highlights geopolitical pressures on oil supply.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.1,
-            "direction": "-",
-            "text": "-1.3% to -3.1%"
+            "low": 1.1,
+            "high": 2.7,
+            "direction": "+",
+            "text": "+1.1% to +2.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "World petrol body OPEC under strain as Iraq considers withdrawing",
+          "text": "The Canadian oil sands stocks offer high per-share returns, indicating value opportunities.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.1,
-            "direction": "-",
-            "text": "-1.3% to -3.1%"
+            "low": 1.1,
+            "high": 2.7,
+            "direction": "+",
+            "text": "+1.1% to +2.7%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Brookfield Infrastructure\u2019s long\u2011term investment outlook underscores the importance of infrastructure resilience in the sector.",
+          "forecast": {
+            "low": 1.1,
+            "high": 2.7,
+            "direction": "+",
+            "text": "+1.1% to +2.7%"
           }
         }
       ]
@@ -120,85 +140,65 @@
     {
       "sector": "Financials",
       "read": "Neutral",
-      "score": 50,
+      "score": 51,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "RBI\u2019s recent rate hike is driving a rally in bank stocks while potentially increasing EMIs, creating a mixed outlook for the Financials sector.",
+          "text": "The Financials sector is being weighed by a mixed outlook as the upcoming rates event introduces uncertainty.",
           "forecast": {
             "low": 2.0,
-            "high": 5.0,
+            "high": 5.1,
             "direction": "+",
-            "text": "+2.0% to +5.0%"
+            "text": "+2.0% to +5.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Bank stocks rally, EMIs may rise: The two sides of RBI's rate hike",
+          "text": "All\u2011day trading expands market hours, adding new access and risk dynamics for banks and financial institutions.",
           "forecast": {
             "low": 2.0,
-            "high": 5.0,
+            "high": 5.1,
             "direction": "+",
-            "text": "+2.0% to +5.0%"
+            "text": "+2.0% to +5.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "FPIs Make Big Bets on Banking, Financial Stocks; Pour in Record $16 Billion into Indian Equities in November",
+          "text": "Bank performance, highlighted by Citigroup\u2019s relative standing, adds complexity to the sector\u2019s sentiment.",
           "forecast": {
             "low": 2.0,
-            "high": 5.0,
+            "high": 5.1,
             "direction": "+",
-            "text": "+2.0% to +5.0%"
+            "text": "+2.0% to +5.1%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Infrastructure insights from Brookfield suggest long\u2011term investment considerations for financial services tied to infrastructure projects.",
+          "forecast": {
+            "low": 2.0,
+            "high": 5.1,
+            "direction": "+",
+            "text": "+2.0% to +5.1%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Neutral",
-      "score": 58,
+      "read": "Bullish",
+      "score": 66,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Regulatory pressure on healthcare stocks, driven by new price\u2011cap and insurance rule proposals, is the primary factor shaping the sector\u2019s bullish outlook.",
+          "text": "The Healthcare sector\u2019s bullish sentiment is primarily driven by the recent rates event.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.9,
+            "low": 1.3,
+            "high": 3.3,
             "direction": "+",
-            "text": "+1.2% to +2.9%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The focus on price caps signals potential revenue constraints for pharmaceutical and medical\u2011device companies.",
-          "forecast": {
-            "low": 1.2,
-            "high": 2.9,
-            "direction": "+",
-            "text": "+1.2% to +2.9%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Insurance rule changes could alter reimbursement dynamics, impacting earnings across the sector.",
-          "forecast": {
-            "low": 1.2,
-            "high": 2.9,
-            "direction": "+",
-            "text": "+1.2% to +2.9%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Biotech stocks are experiencing heightened price volatility, reflecting investor uncertainty about regulatory outcomes.",
-          "forecast": {
-            "low": 1.2,
-            "high": 2.9,
-            "direction": "+",
-            "text": "+1.2% to +2.9%"
+            "text": "+1.3% to +3.3%"
           }
         }
       ]
@@ -206,37 +206,47 @@
     {
       "sector": "Technology",
       "read": "Neutral",
-      "score": 49,
+      "score": 50,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Sharp declines in Nvidia and other AI-focused stocks have erased recent gains in the Technology sector.",
+          "text": "Tech sector extends losses as chip stocks tumble",
           "forecast": {
             "low": 2.5,
-            "high": 6.1,
-            "direction": "-",
-            "text": "-2.5% to -6.1%"
+            "high": 6.0,
+            "direction": "+",
+            "text": "+2.5% to +6.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Trump\u2019s focus on semiconductor policy introduces regulatory uncertainty for chipmakers.",
+          "text": "All\u2011day trading introduces new access and risk dynamics for U.S. stocks",
           "forecast": {
             "low": 2.5,
-            "high": 6.1,
-            "direction": "-",
-            "text": "-2.5% to -6.1%"
+            "high": 6.0,
+            "direction": "+",
+            "text": "+2.5% to +6.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Public pension funds hold significant AI exposure, amplifying market sensitivity to Nvidia\u2019s performance.",
+          "text": "Chip sector volatility is driving broader tech weakness",
           "forecast": {
             "low": 2.5,
-            "high": 6.1,
-            "direction": "-",
-            "text": "-2.5% to -6.1%"
+            "high": 6.0,
+            "direction": "+",
+            "text": "+2.5% to +6.0%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "AI\u2011related concerns are adding pressure to technology equities",
+          "forecast": {
+            "low": 2.5,
+            "high": 6.0,
+            "direction": "+",
+            "text": "+2.5% to +6.0%"
           }
         }
       ]

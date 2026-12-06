@@ -1,42 +1,42 @@
 {
-  "updated_at": "2026-12-05 15:07 UTC",
+  "updated_at": "2026-12-06 15:08 UTC",
   "market": "IN",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
-      "read": "Neutral",
-      "score": 56,
+      "read": "Bullish",
+      "score": 67,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Strong auto sales and a surge in electric vehicle demand are driving the Consumer Discretionary sector higher.",
+          "text": "The Consumer Discretionary sector is buoyed primarily by the anticipation of a Fed rate decision that is expected to lift market sentiment.",
           "forecast": {
-            "low": 2.2,
-            "high": 5.0,
+            "low": 2.7,
+            "high": 6.0,
             "direction": "+",
-            "text": "+2.2% to +5.0%"
+            "text": "+2.7% to +6.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "India-US trade deal hopes are keeping sentiment upbeat, supporting broader equity gains.",
+          "text": "Strong FPI inflows into Indian stocks are reinforcing the rally in the sector\u2019s key indices.",
           "forecast": {
-            "low": 2.2,
-            "high": 5.0,
+            "low": 2.7,
+            "high": 6.0,
             "direction": "+",
-            "text": "+2.2% to +5.0%"
+            "text": "+2.7% to +6.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Foreign portfolio investors remain net buyers, adding liquidity to the market.",
+          "text": "Recent auto sales data show a surge in EV demand, boosting the performance of automotive and related discretionary companies.",
           "forecast": {
-            "low": 2.2,
-            "high": 5.0,
+            "low": 2.7,
+            "high": 6.0,
             "direction": "+",
-            "text": "+2.2% to +5.0%"
+            "text": "+2.7% to +6.0%"
           }
         }
       ]
@@ -44,143 +44,123 @@
     {
       "sector": "Consumer Staples",
       "read": "Bullish",
-      "score": 64,
+      "score": 62,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Modest gains in the Consumer Staples sector are driven by investor optimism amid hopes of an India\u2011US trade deal, supported by net foreign portfolio inflows and a generally stable market backdrop.",
+          "text": "The Consumer Staples sector is benefiting from the anticipated Fed rate decision, which is expected to lift market sentiment and support the sector\u2019s valuation.",
           "forecast": {
-            "low": 1.3,
-            "high": 2.6,
+            "low": 1.2,
+            "high": 2.5,
             "direction": "+",
-            "text": "+1.3% to +2.6%"
+            "text": "+1.2% to +2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "FPIs remain net buyers of Rs 6,645 crore on a weekly basis",
+          "text": "Strong FPI inflows into Indian stocks are providing additional demand for consumer staples shares.",
           "forecast": {
-            "low": 1.3,
-            "high": 2.6,
+            "low": 1.2,
+            "high": 2.5,
             "direction": "+",
-            "text": "+1.3% to +2.6%"
+            "text": "+1.2% to +2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Sensex and Nifty post modest gains as profit\u2011booking caps rally",
+          "text": "Rising crude oil prices are boosting the profitability of commodity\u2011linked staples companies.",
           "forecast": {
-            "low": 1.3,
-            "high": 2.6,
+            "low": 1.2,
+            "high": 2.5,
             "direction": "+",
-            "text": "+1.3% to +2.6%"
+            "text": "+1.2% to +2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Indian Stock Market Outlook indicates potential gains amid trade deal hopes",
+          "text": "The Fed\u2019s policy decision is likely to reduce borrowing costs, improving consumer spending on staples.",
           "forecast": {
-            "low": 1.3,
-            "high": 2.6,
+            "low": 1.2,
+            "high": 2.5,
             "direction": "+",
-            "text": "+1.3% to +2.6%"
+            "text": "+1.2% to +2.5%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Bullish",
-      "score": 68,
+      "read": "Neutral",
+      "score": 56,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Energy sector remains bullish as the recent rates event supports demand and investor sentiment.",
+          "text": "The Energy sector is bullish mainly because the Fed\u2019s upcoming rate decision is expected to lift commodity prices, particularly crude oil.",
           "forecast": {
-            "low": 1.4,
-            "high": 3.4,
+            "low": 1.1,
+            "high": 2.8,
             "direction": "+",
-            "text": "+1.4% to +3.4%"
+            "text": "+1.1% to +2.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "FPIs continue to be net buyers, indicating broader market confidence that can benefit energy stocks.",
+          "text": "Strong FPI inflows into Indian stocks are supporting broader market sentiment, which benefits energy equities.",
           "forecast": {
-            "low": 1.4,
-            "high": 3.4,
+            "low": 1.1,
+            "high": 2.8,
             "direction": "+",
-            "text": "+1.4% to +3.4%"
+            "text": "+1.1% to +2.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "RBI\u2019s stance on listing norms for upper\u2011layer NBFCs may ease financing for energy projects.",
+          "text": "Crude oil prices are a key driver for the sector, and their focus in market discussions indicates potential upside.",
           "forecast": {
-            "low": 1.4,
-            "high": 3.4,
+            "low": 1.1,
+            "high": 2.8,
             "direction": "+",
-            "text": "+1.4% to +3.4%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Positive outlook on India\u2011US trade relations could enhance energy export prospects.",
-          "forecast": {
-            "low": 1.4,
-            "high": 3.4,
-            "direction": "+",
-            "text": "+1.4% to +3.4%"
+            "text": "+1.1% to +2.8%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Bullish",
-      "score": 73,
+      "read": "Neutral",
+      "score": 56,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "RBI\u2019s rate hike is driving a rally in bank stocks, boosting the Financials sector.",
+          "text": "The Financials sector is buoyed by expectations of a Fed rate hike, which is driving positive sentiment and inflows into banks and financial stocks.",
           "forecast": {
-            "low": 2.9,
-            "high": 7.3,
+            "low": 2.2,
+            "high": 5.6,
             "direction": "+",
-            "text": "+2.9% to +7.3%"
+            "text": "+2.2% to +5.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Foreign portfolio investors remain net buyers, adding demand for financial shares.",
+          "text": "FPI inflows of Rs\u202f12,733\u202fcrore into Indian stocks in December are reinforcing the rally in the sector.",
           "forecast": {
-            "low": 2.9,
-            "high": 7.3,
+            "low": 2.2,
+            "high": 5.6,
             "direction": "+",
-            "text": "+2.9% to +7.3%"
+            "text": "+2.2% to +5.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Positive sentiment around a potential India\u2011US trade deal is supporting broader market gains.",
+          "text": "Early trade saw the Sensex rise over 500 points, with sustained FII inflows supporting bank and financial stocks.",
           "forecast": {
-            "low": 2.9,
-            "high": 7.3,
+            "low": 2.2,
+            "high": 5.6,
             "direction": "+",
-            "text": "+2.9% to +7.3%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Market volatility is prompting profit\u2011booking, which could temper the rally in the near term.",
-          "forecast": {
-            "low": 2.9,
-            "high": 7.3,
-            "direction": "+",
-            "text": "+2.9% to +7.3%"
+            "text": "+2.2% to +5.6%"
           }
         }
       ]
@@ -188,37 +168,37 @@
     {
       "sector": "Healthcare",
       "read": "Bullish",
-      "score": 65,
+      "score": 67,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Healthcare sector is benefiting from strong investor interest in pharma and healthcare mutual funds, driving sector gains.",
+          "text": "The Healthcare sector\u2019s bullish stance is primarily driven by the upcoming Fed policy decision, which is expected to influence market sentiment and valuations.",
           "forecast": {
             "low": 1.3,
-            "high": 3.2,
+            "high": 3.4,
             "direction": "+",
-            "text": "+1.3% to +3.2%"
+            "text": "+1.3% to +3.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Mutual funds in 2026: Pharma & healthcare schemes top performers, offered up to 36% returns",
+          "text": "Strong FPI inflows into Indian stocks are reinforcing positive market momentum, benefiting healthcare equities.",
           "forecast": {
             "low": 1.3,
-            "high": 3.2,
+            "high": 3.4,
             "direction": "+",
-            "text": "+1.3% to +3.2%"
+            "text": "+1.3% to +3.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Nifty Pharma Today: Performance, Stocks & Analysis",
+          "text": "Crude oil price dynamics are influencing commodity-linked healthcare costs and investor risk appetite.",
           "forecast": {
             "low": 1.3,
-            "high": 3.2,
+            "high": 3.4,
             "direction": "+",
-            "text": "+1.3% to +3.2%"
+            "text": "+1.3% to +3.4%"
           }
         }
       ]
@@ -226,47 +206,37 @@
     {
       "sector": "Technology",
       "read": "Bullish",
-      "score": 70,
+      "score": 62,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Technology sector gains driven by positive market sentiment and a strong rally in IT stocks.",
+          "text": "The Technology sector\u2019s bullish sentiment is primarily driven by the upcoming Fed policy decision and its anticipated impact on interest rates.",
           "forecast": {
-            "low": 3.5,
-            "high": 8.4,
+            "low": 3.1,
+            "high": 7.4,
             "direction": "+",
-            "text": "+3.5% to +8.4%"
+            "text": "+3.1% to +7.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "FPIs remain net buyers of Rs 6,645 crore on a weekly basis",
+          "text": "Strong FPI inflows into Indian stocks are reinforcing market momentum, benefiting technology shares.",
           "forecast": {
-            "low": 3.5,
-            "high": 8.4,
+            "low": 3.1,
+            "high": 7.4,
             "direction": "+",
-            "text": "+3.5% to +8.4%"
+            "text": "+3.1% to +7.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Indian Stock Market Outlook highlights potential gains amid India\u2011US trade deal hopes",
+          "text": "Crude oil price movements are influencing overall market sentiment, indirectly supporting the technology sector.",
           "forecast": {
-            "low": 3.5,
-            "high": 8.4,
+            "low": 3.1,
+            "high": 7.4,
             "direction": "+",
-            "text": "+3.5% to +8.4%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Nifty IT index up 1.94% to 32,923.90",
-          "forecast": {
-            "low": 3.5,
-            "high": 8.4,
-            "direction": "+",
-            "text": "+3.5% to +8.4%"
+            "text": "+3.1% to +7.4%"
           }
         }
       ]
