@@ -1,52 +1,52 @@
 {
-  "updated_at": "2026-12-06 15:08 UTC",
+  "updated_at": "2026-12-07 18:19 UTC",
   "market": "JP",
-  "macro_theme": "Consumer demand signals dominate headlines",
+  "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
       "read": "Neutral",
-      "score": 54,
-      "event_type": "demand_shock",
+      "score": 55,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Consumer Discretionary demand is being hit by quality concerns surrounding American\u2011made vehicles, dampening sales momentum.",
+          "text": "The Consumer Discretionary sector remains bullish primarily because the recent rates event has bolstered investor confidence in consumer spending.",
           "forecast": {
-            "low": 2.7,
-            "high": 5.9,
+            "low": 2.2,
+            "high": 5.0,
             "direction": "+",
-            "text": "+2.7% to +5.9%"
+            "text": "+2.2% to +5.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japanese auto stocks rally on strong trading company bets, highlighting a contrasting regional strength.",
+          "text": "Market turmoil in tech, evidenced by Nasdaq slides and Tesla declines, has not dampened discretionary demand; investors are focusing on broader economic signals rather than sector-specific tech volati",
           "forecast": {
-            "low": 2.7,
-            "high": 5.9,
+            "low": 2.2,
+            "high": 5.0,
             "direction": "+",
-            "text": "+2.7% to +5.9%"
+            "text": "+2.2% to +5.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Toyota and Nissan\u2019s admission that their U.S. models fall short of Japanese standards fuels consumer hesitation.",
+          "text": "AI concerns driving Nikkei falls and heightened market jitters have increased the appeal of consumer discretionary as a defensive play amid uncertainty.",
           "forecast": {
-            "low": 2.7,
-            "high": 5.9,
+            "low": 2.2,
+            "high": 5.0,
             "direction": "+",
-            "text": "+2.7% to +5.9%"
+            "text": "+2.2% to +5.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "The launch of Toyota\u2019s new affordable car lineup could partially offset the demand shock by offering lower\u2011priced options.",
+          "text": "Japanese automakers\u2019 collaboration to improve competitiveness signals potential upside for auto-related discretionary stocks, reinforcing the sector\u2019s positive outlook.",
           "forecast": {
-            "low": 2.7,
-            "high": 5.9,
+            "low": 2.2,
+            "high": 5.0,
             "direction": "+",
-            "text": "+2.7% to +5.9%"
+            "text": "+2.2% to +5.0%"
           }
         }
       ]
@@ -54,103 +54,103 @@
     {
       "sector": "Energy",
       "read": "Neutral",
-      "score": 54,
-      "event_type": "demand_shock",
+      "score": 44,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Energy sector remains mixed with no clear headline drivers identified.",
+          "text": "The Energy sector remains bearish, primarily due to the impact of the recent rates event.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.5,
-            "direction": "+",
-            "text": "+2.7% to +6.5%"
+            "low": 1.1,
+            "high": 2.8,
+            "direction": "-",
+            "text": "-1.1% to -2.8%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Bullish",
-      "score": 67,
-      "event_type": "demand_shock",
+      "read": "Neutral",
+      "score": 53,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Institutional investment, highlighted by Buffett\u2019s large bet on Japanese trading companies, is driving a bullish rally in the Japanese financial sector.",
+          "text": "The Financials sector is being weighed down by a rates event that has amplified market volatility.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.7,
+            "low": 2.1,
+            "high": 5.3,
             "direction": "+",
-            "text": "+2.0% to +4.7%"
+            "text": "+2.1% to +5.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "The significant stake taken by Buffett\u2019s investment vehicle has spurred a market\u2011beating Nikkei rally, lifting financial stocks.",
+          "text": "Tech sector turmoil, with Nasdaq slides and Tesla declines, is contributing to broader market uncertainty.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.7,
+            "low": 2.1,
+            "high": 5.3,
             "direction": "+",
-            "text": "+2.0% to +4.7%"
+            "text": "+2.1% to +5.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "The rally has been reinforced by broader market strength, with Japanese stocks posting gains and the Nikkei 225 chart showing upward momentum.",
+          "text": "AI concerns are driving sell\u2011offs in Asian markets, adding pressure on financial stocks.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.7,
+            "low": 2.1,
+            "high": 5.3,
             "direction": "+",
-            "text": "+2.0% to +4.7%"
+            "text": "+2.1% to +5.3%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Mixed early market sentiment reflects the uncertainty surrounding potential rate hikes and their impact on financial earnings.",
+          "forecast": {
+            "low": 2.1,
+            "high": 5.3,
+            "direction": "+",
+            "text": "+2.1% to +5.3%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Bullish",
-      "score": 60,
-      "event_type": "demand_shock",
+      "read": "Neutral",
+      "score": 50,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Japan\u2019s positive outlook for drugmakers signals a surge in domestic demand for pharmaceuticals.",
+          "text": "The Healthcare sector remains mixed as rate-sensitive sentiment offsets positive drugmaker outlooks.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.0,
+            "low": 1.0,
+            "high": 2.5,
             "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "text": "+1.0% to +2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japan\u2019s industry chief highlighted a favorable environment for drugmakers, indicating stronger sales prospects for healthcare companies in the country.",
+          "text": "AI concerns are weighing on broader markets, indirectly dampening healthcare exposure.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.0,
+            "low": 1.0,
+            "high": 2.5,
             "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "text": "+1.0% to +2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "The concurrent rise in South Korean stocks, including major pharma players, suggests a broader regional demand uptick that could benefit the healthcare sector.",
+          "text": "Japan\u2019s drugmakers are reporting a positive shift, offering a potential upside for the sector.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.0,
+            "low": 1.0,
+            "high": 2.5,
             "direction": "+",
-            "text": "+1.2% to +3.0%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The overall bullish sentiment in the sector, driven by this demand shock, reflects expectations of sustained growth in pharmaceutical sales across the region.",
-          "forecast": {
-            "low": 1.2,
-            "high": 3.0,
-            "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "text": "+1.0% to +2.5%"
           }
         }
       ]
@@ -158,85 +158,95 @@
     {
       "sector": "Industrials",
       "read": "Neutral",
-      "score": 55,
-      "event_type": "demand_shock",
+      "score": 41,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Defense spending surge is propelling heavy industrial stocks.",
+          "text": "Rate hikes are dampening industrial demand, contributing to the sector\u2019s bearish stance.",
           "forecast": {
-            "low": 2.2,
-            "high": 5.0,
-            "direction": "+",
-            "text": "+2.2% to +5.0%"
+            "low": 1.8,
+            "high": 4.1,
+            "direction": "-",
+            "text": "-1.8% to -4.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Mitsubishi Heavy Industries reports no share repurchases, indicating capital allocation toward defense projects.",
+          "text": "AI concerns are weighing on Nikkei, signaling broader tech\u2011related uncertainty that can spill into industrials.",
           "forecast": {
-            "low": 2.2,
-            "high": 5.0,
-            "direction": "+",
-            "text": "+2.2% to +5.0%"
+            "low": 1.8,
+            "high": 4.1,
+            "direction": "-",
+            "text": "-1.8% to -4.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japan\u2019s 60 trillion yen defense budget signals increased demand for heavy industry equipment.",
+          "text": "Mitsubishi Heavy Industries\u2019 decision not to repurchase shares suggests a cautious capital allocation stance amid higher financing costs.",
           "forecast": {
-            "low": 2.2,
-            "high": 5.0,
-            "direction": "+",
-            "text": "+2.2% to +5.0%"
+            "low": 1.8,
+            "high": 4.1,
+            "direction": "-",
+            "text": "-1.8% to -4.1%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The company\u2019s potential undervaluation linked to a Vietnam turbine deal highlights valuation pressures in the industrials space.",
+          "forecast": {
+            "low": 1.8,
+            "high": 4.1,
+            "direction": "-",
+            "text": "-1.8% to -4.1%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Neutral",
-      "score": 58,
-      "event_type": "demand_shock",
+      "read": "Bearish",
+      "score": 35,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Technology sector is buoyed by a surge in corporate earnings and liquidity from a record high\u2011yield bond sale, driving a demand shock that lifts the Nikkei and related tech stocks.",
+          "text": "The Technology sector is under pressure from market turmoil driven by rate\u2011hike expectations, reflected in a slide in the Nasdaq and sharp declines in key tech stocks.",
           "forecast": {
-            "low": 2.3,
-            "high": 5.2,
-            "direction": "+",
-            "text": "+2.3% to +5.2%"
+            "low": 3.2,
+            "high": 7.8,
+            "direction": "-",
+            "text": "-3.2% to -7.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "SoftBank\u2019s record high\u2011yield corporate bond sale injects liquidity into the market, supporting tech valuations.",
+          "text": "Nasdaq fell 1.3\u20111.7% amid the turmoil, weighing on the sector\u2019s valuation.",
           "forecast": {
-            "low": 2.3,
-            "high": 5.2,
-            "direction": "+",
-            "text": "+2.3% to +5.2%"
+            "low": 3.2,
+            "high": 7.8,
+            "direction": "-",
+            "text": "-3.2% to -7.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "Strong earnings from Japanese and South Korean tech firms, such as SK Hynix and Samsung, contribute to the rally.",
+          "text": "Tesla\u2019s share price dropped 10\u201112%, underscoring the broader sell\u2011off in high\u2011growth tech names.",
           "forecast": {
-            "low": 2.3,
-            "high": 5.2,
-            "direction": "+",
-            "text": "+2.3% to +5.2%"
+            "low": 3.2,
+            "high": 7.8,
+            "direction": "-",
+            "text": "-3.2% to -7.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "The Nikkei\u2019s rally, fueled by Buffett\u2019s investment in Japanese trading companies, signals renewed confidence in the sector.",
+          "text": "AI\u2011related concerns, highlighted by Nikkei falls and SoftBank\u2019s credit risk surge, add to the negative sentiment.",
           "forecast": {
-            "low": 2.3,
-            "high": 5.2,
-            "direction": "+",
-            "text": "+2.3% to +5.2%"
+            "low": 3.2,
+            "high": 7.8,
+            "direction": "-",
+            "text": "-3.2% to -7.8%"
           }
         }
       ]

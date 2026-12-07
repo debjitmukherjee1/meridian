@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-06 15:08 UTC",
+  "updated_at": "2026-12-07 18:19 UTC",
   "market": "UK",
   "index": "FTSE 100",
-  "macro_theme": "Geopolitical conflict raises energy-sector risk",
-  "macro_score": 66,
-  "macro_explanation": "Broad-market headlines scored 66/100 by the model (bullish); this is the macro overlay.",
+  "macro_theme": "Rate-policy commentary dominates headlines",
+  "macro_score": 49,
+  "macro_explanation": "Broad-market headlines scored 49/100 by the model (balanced); this is the macro overlay.",
   "sectors": [
     {
       "name": "Consumer Staples",
-      "score": 65,
-      "label": "Bullish"
+      "score": 48,
+      "label": "Neutral"
     },
     {
       "name": "Energy",
-      "score": 67,
+      "score": 60,
       "label": "Bullish"
     },
     {
@@ -23,18 +23,18 @@
     },
     {
       "name": "Healthcare",
-      "score": 61,
-      "label": "Bullish"
+      "score": 56,
+      "label": "Neutral"
     },
     {
       "name": "Materials",
-      "score": 62,
+      "score": 60,
       "label": "Bullish"
     },
     {
       "name": "Technology",
-      "score": 62,
-      "label": "Bullish"
+      "score": 45,
+      "label": "Neutral"
     }
   ]
 }

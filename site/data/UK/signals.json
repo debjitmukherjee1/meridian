@@ -1,42 +1,42 @@
 {
-  "updated_at": "2026-12-06 15:08 UTC",
+  "updated_at": "2026-12-07 18:19 UTC",
   "market": "UK",
-  "macro_theme": "Geopolitical conflict raises energy-sector risk",
+  "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Staples",
-      "read": "Bullish",
-      "score": 65,
-      "event_type": "geopolitical_supply",
+      "read": "Neutral",
+      "score": 48,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Unilever\u2019s leadership change is lifting sentiment in the Consumer Staples sector.",
+          "text": "The Consumer Staples sector is experiencing mixed sentiment largely due to the impact of the upcoming rates event.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.2,
-            "direction": "+",
-            "text": "+1.3% to +3.2%"
+            "low": 1.0,
+            "high": 2.1,
+            "direction": "-",
+            "text": "-1.0% to -2.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "The FTSE 100\u2019s recent rally to 11,000 reflects broader market optimism that benefits staples stocks.",
+          "text": "The FTSE 100\u2019s recent record intraday high ahead of central bank decisions signals heightened sensitivity to rate expectations.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.2,
-            "direction": "+",
-            "text": "+1.3% to +3.2%"
+            "low": 1.0,
+            "high": 2.1,
+            "direction": "-",
+            "text": "-1.0% to -2.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "High dividend yields in the FTSE 250, such as the 10.2% yield on a leading dividend stock, underscore the sector\u2019s income appeal.",
+          "text": "The FTSE 100\u2019s record close at 10,976 amid a deepening Nvidia sell\u2011off reflects broader market volatility that can weigh on consumer staples stocks.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.2,
-            "direction": "+",
-            "text": "+1.3% to +3.2%"
+            "low": 1.0,
+            "high": 2.1,
+            "direction": "-",
+            "text": "-1.0% to -2.1%"
           }
         }
       ]
@@ -44,47 +44,37 @@
     {
       "sector": "Energy",
       "read": "Bullish",
-      "score": 67,
-      "event_type": "geopolitical_supply",
+      "score": 60,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Easing tensions in the Strait of Hormuz have lifted oil prices, boosting the Energy sector\u2019s bullish sentiment.",
+          "text": "Energy stocks are gaining ahead of central bank decisions, driving the sector\u2019s bullish sentiment.",
           "forecast": {
-            "low": 5.4,
-            "high": 12.1,
+            "low": 1.2,
+            "high": 3.0,
             "direction": "+",
-            "text": "+5.4% to +12.1%"
+            "text": "+1.2% to +3.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Oil prices have risen as geopolitical pressure in the Strait of Hormuz eases.",
+          "text": "FTSE 100 near record highs as energy stocks gain ahead of central bank decisions",
           "forecast": {
-            "low": 5.4,
-            "high": 12.1,
+            "low": 1.2,
+            "high": 3.0,
             "direction": "+",
-            "text": "+5.4% to +12.1%"
+            "text": "+1.2% to +3.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "The FTSE 100\u2019s record rise reflects stronger energy\u2011related shares.",
+          "text": "Central bank decisions are a key catalyst for the sector\u2019s positive outlook",
           "forecast": {
-            "low": 5.4,
-            "high": 12.1,
+            "low": 1.2,
+            "high": 3.0,
             "direction": "+",
-            "text": "+5.4% to +12.1%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Profit\u2011taking in mining stocks has freed capital for energy investments.",
-          "forecast": {
-            "low": 5.4,
-            "high": 12.1,
-            "direction": "+",
-            "text": "+5.4% to +12.1%"
+            "text": "+1.2% to +3.0%"
           }
         }
       ]
@@ -93,74 +83,54 @@
       "sector": "Financials",
       "read": "Bullish",
       "score": 62,
-      "event_type": "geopolitical_supply",
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Financials sector is buoyed by the recent rally in the FTSE 100, which has lifted UK banking and insurance stocks.",
+          "text": "The Financials sector is buoyed by expectations of a forthcoming interest rate decision that is likely to lift borrowing costs and support bank earnings.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.7,
+            "low": 2.5,
+            "high": 6.2,
             "direction": "+",
-            "text": "+1.2% to +3.7%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "A high\u2011yield FTSE 250 dividend stock is attracting investor interest, adding to the sector\u2019s appeal.",
-          "forecast": {
-            "low": 1.2,
-            "high": 3.7,
-            "direction": "+",
-            "text": "+1.2% to +3.7%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The anticipated addition of Airtel Money to the FTSE 100 is expected to broaden the index\u2019s exposure to fintech and emerging\u2011market banking.\u201d",
-          "forecast": {
-            "low": 1.2,
-            "high": 3.7,
-            "direction": "+",
-            "text": "+1.2% to +3.7%"
+            "text": "+2.5% to +6.2%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Bullish",
-      "score": 61,
-      "event_type": "geopolitical_supply",
+      "read": "Neutral",
+      "score": 56,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "AstraZeneca\u2019s TAGRISSO survival data update is the primary driver of the Healthcare sector\u2019s bullish sentiment.",
+          "text": "The Healthcare sector\u2019s bullish stance is primarily driven by the recent rates event.",
           "forecast": {
-            "low": 0.6,
-            "high": 2.4,
+            "low": 1.1,
+            "high": 2.8,
             "direction": "+",
-            "text": "+0.6% to +2.4%"
+            "text": "+1.1% to +2.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "The sector remains buoyant despite GSK\u2019s downgrade to Underperform, indicating resilience in the broader healthcare space.",
+          "text": "The downgrade of GSK to Underperform may weigh on the sector\u2019s earnings outlook.",
           "forecast": {
-            "low": 0.6,
-            "high": 2.4,
+            "low": 1.1,
+            "high": 2.8,
             "direction": "+",
-            "text": "+0.6% to +2.4%"
+            "text": "+1.1% to +2.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "The positive market reaction to AstraZeneca\u2019s data has helped offset any negative impact from the GSK downgrade.",
+          "text": "AstraZeneca\u2019s TAGRISSO survival data update could support the sector\u2019s valuation prospects.",
           "forecast": {
-            "low": 0.6,
-            "high": 2.4,
+            "low": 1.1,
+            "high": 2.8,
             "direction": "+",
-            "text": "+0.6% to +2.4%"
+            "text": "+1.1% to +2.8%"
           }
         }
       ]
@@ -168,65 +138,85 @@
     {
       "sector": "Materials",
       "read": "Bullish",
-      "score": 62,
-      "event_type": "geopolitical_supply",
+      "score": 60,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Profit\u2011taking has weighed on FTSE\u202f100 miners, dragging down the Materials sector.",
+          "text": "Materials sector gains on expectations of a rate cut",
           "forecast": {
-            "low": 3.7,
-            "high": 8.7,
+            "low": 1.8,
+            "high": 4.2,
             "direction": "+",
-            "text": "+3.7% to +8.7%"
+            "text": "+1.8% to +4.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Antofagasta shares fell over 4\u202f% as investors took profits, signalling a short\u2011term sell\u2011off for the sector.",
+          "text": "Swiss digital trade deal may lift UK manufacturing, boosting demand for industrial materials",
           "forecast": {
-            "low": 3.7,
-            "high": 8.7,
+            "low": 1.8,
+            "high": 4.2,
             "direction": "+",
-            "text": "+3.7% to +8.7%"
+            "text": "+1.8% to +4.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Southern Copper has maintained its mining expansion plans, indicating continued demand for copper and related materials.",
+          "text": "Nvidia sell\u2011off could dampen tech demand for certain metals, slightly offsetting the upside",
           "forecast": {
-            "low": 3.7,
-            "high": 8.7,
+            "low": 1.8,
+            "high": 4.2,
             "direction": "+",
-            "text": "+3.7% to +8.7%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Aya Gold & Silver updated its guidance as silver production advances, reflecting positive operational momentum for precious\u2011metal producers.",
-          "forecast": {
-            "low": 3.7,
-            "high": 8.7,
-            "direction": "+",
-            "text": "+3.7% to +8.7%"
+            "text": "+1.8% to +4.2%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Bullish",
-      "score": 62,
-      "event_type": "geopolitical_supply",
+      "read": "Neutral",
+      "score": 45,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "No discernible impact on the Technology sector from the provided headlines.",
+          "text": "The Technology sector remains bearish mainly due to the upcoming rates event.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.7,
-            "direction": "+",
-            "text": "+1.2% to +3.7%"
+            "low": 2.8,
+            "high": 6.6,
+            "direction": "-",
+            "text": "-2.8% to -6.6%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "FTSE 100 hits record intraday high ahead of central bank decisions, indicating market sensitivity to rate expectations.",
+          "forecast": {
+            "low": 2.8,
+            "high": 6.6,
+            "direction": "-",
+            "text": "-2.8% to -6.6%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "FTSE 100 concedes gains amid fresh US tech woes, reflecting broader tech sector concerns.",
+          "forecast": {
+            "low": 2.8,
+            "high": 6.6,
+            "direction": "-",
+            "text": "-2.8% to -6.6%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "FTSE 100 hits another record close as Nvidia sell\u2011off deepens, underscoring sector\u2011specific volatility.",
+          "forecast": {
+            "low": 2.8,
+            "high": 6.6,
+            "direction": "-",
+            "text": "-2.8% to -6.6%"
           }
         }
       ]
