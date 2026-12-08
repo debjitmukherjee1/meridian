@@ -1,186 +1,176 @@
 {
-  "updated_at": "2026-12-07 18:19 UTC",
+  "updated_at": "2026-12-08 17:35 UTC",
   "market": "IN",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
-      "read": "Neutral",
-      "score": 58,
+      "read": "Bullish",
+      "score": 64,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "IT stocks are driving the Consumer Discretionary sector higher, boosting overall market sentiment.",
+          "text": "The Consumer Discretionary sector remains bullish, buoyed by a favorable rates environment, though recent price hikes by major automakers may temper upside.",
           "forecast": {
-            "low": 2.3,
-            "high": 5.2,
+            "low": 2.6,
+            "high": 5.8,
             "direction": "+",
-            "text": "+2.3% to +5.2%"
+            "text": "+2.6% to +5.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "India\u2019s mining equipment market is projected to reach \u20b93.84 lakh crore by 2030, adding growth potential for discretionary spending.",
+          "text": "Nissan and Renault announced up to 3.5% price increases, potentially dampening consumer demand for discretionary goods.",
           "forecast": {
-            "low": 2.3,
-            "high": 5.2,
+            "low": 2.6,
+            "high": 5.8,
             "direction": "+",
-            "text": "+2.3% to +5.2%"
+            "text": "+2.6% to +5.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "High interest rates are expected to curb automobile sales in December, which could temper consumer discretionary demand in that segment.",
+          "text": "Mixed market activity with Sensex falling 71 points while Nifty gains 14 points reflects cautious investor sentiment.",
           "forecast": {
-            "low": 2.3,
-            "high": 5.2,
+            "low": 2.6,
+            "high": 5.8,
             "direction": "+",
-            "text": "+2.3% to +5.2%"
+            "text": "+2.6% to +5.8%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The sector\u2019s positive sentiment (64/100) is supported by a broader market outlook that anticipates a favorable 2026 close, indicating confidence in discretionary spending.",
+          "forecast": {
+            "low": 2.6,
+            "high": 5.8,
+            "direction": "+",
+            "text": "+2.6% to +5.8%"
           }
         }
       ]
     },
     {
       "sector": "Consumer Staples",
-      "read": "Bullish",
-      "score": 65,
+      "read": "Neutral",
+      "score": 57,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Staples sector is bullish mainly because the upcoming rates event is expected to support the broader market.",
+          "text": "Consumer Staples gains are primarily driven by Britannia Industries Ltd\u2019s 1.12% surge.",
           "forecast": {
-            "low": 1.3,
-            "high": 2.6,
+            "low": 1.1,
+            "high": 2.3,
             "direction": "+",
-            "text": "+1.3% to +2.6%"
+            "text": "+1.1% to +2.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "IT stocks have driven a broad market rally, lifting sentiment for all sectors including Consumer Staples.",
+          "text": "Market volatility and cautious sentiment are reflected in mixed Nifty and Sensex movements, which can amplify sector momentum.",
           "forecast": {
-            "low": 1.3,
-            "high": 2.6,
+            "low": 1.1,
+            "high": 2.3,
             "direction": "+",
-            "text": "+1.3% to +2.6%"
+            "text": "+1.1% to +2.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Foreign institutional investors have poured record capital into Indian equities, boosting overall market confidence.",
+          "text": "The IPO rush and Middle East tensions are weighing on overall sentiment, creating a complex backdrop for the sector\u2019s performance.",
           "forecast": {
-            "low": 1.3,
-            "high": 2.6,
+            "low": 1.1,
+            "high": 2.3,
             "direction": "+",
-            "text": "+1.3% to +2.6%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Easing crude oil prices have reduced input costs for many consumer staples companies, supporting their earnings outlook.",
-          "forecast": {
-            "low": 1.3,
-            "high": 2.6,
-            "direction": "+",
-            "text": "+1.3% to +2.6%"
+            "text": "+1.1% to +2.3%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Bullish",
-      "score": 61,
+      "read": "Neutral",
+      "score": 55,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "IT sector gains lift the broader market, with easing crude oil prices supporting the rally.",
+          "text": "The Energy sector is bullish mainly because crude oil prices have fallen, lifting the earnings outlook for oil\u2011related stocks.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.0,
+            "low": 1.1,
+            "high": 2.8,
             "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "text": "+1.1% to +2.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "Record FII inflows boost investor sentiment in Indian equities",
+          "text": "HPCL shares have risen as a direct result of lower oil prices.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.0,
+            "low": 1.1,
+            "high": 2.8,
             "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "text": "+1.1% to +2.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "Rupee strengthening adds to a positive market environment",
+          "text": "The decline in crude prices is boosting profitability for other energy players such as IndiGo and Asian Paints.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.0,
+            "low": 1.1,
+            "high": 2.8,
             "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "text": "+1.1% to +2.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "Reliance Industries\u2019 strong cash flow signals resilience in the sector",
+          "text": "The overall market sentiment remains cautious, but the positive oil price movement is the key driver for the sector\u2019s upside.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.0,
+            "low": 1.1,
+            "high": 2.8,
             "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "text": "+1.1% to +2.8%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Bullish",
-      "score": 62,
+      "read": "Neutral",
+      "score": 45,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "IT sector gains are lifting the Financials sector, driving the market higher.",
+          "text": "The Financials sector is facing a bearish outlook primarily due to market volatility and profit\u2011booking pressures reflected in mixed index movements.",
           "forecast": {
-            "low": 2.5,
-            "high": 6.2,
-            "direction": "+",
-            "text": "+2.5% to +6.2%"
+            "low": 2.2,
+            "high": 5.5,
+            "direction": "-",
+            "text": "-2.2% to -5.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Foreign institutional investors poured record USD 17.3\u202fbillion into Indian equities, boosting overall market sentiment.",
+          "text": "Sensex fell 71 points while Nifty remained flat, indicating cautious sentiment across financial stocks.",
           "forecast": {
-            "low": 2.5,
-            "high": 6.2,
-            "direction": "+",
-            "text": "+2.5% to +6.2%"
+            "low": 2.2,
+            "high": 5.5,
+            "direction": "-",
+            "text": "-2.2% to -5.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "IT stocks jumped 4.6% and led the rally, supporting broader market gains.",
+          "text": "Profit booking after a sharp recovery has pressured banks and financial services, contributing to the sector\u2019s downturn.",
           "forecast": {
-            "low": 2.5,
-            "high": 6.2,
-            "direction": "+",
-            "text": "+2.5% to +6.2%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The Sensex and Nifty closed higher, with IT stocks as key contributors to the recovery.",
-          "forecast": {
-            "low": 2.5,
-            "high": 6.2,
-            "direction": "+",
-            "text": "+2.5% to +6.2%"
+            "low": 2.2,
+            "high": 5.5,
+            "direction": "-",
+            "text": "-2.2% to -5.5%"
           }
         }
       ]
@@ -188,47 +178,47 @@
     {
       "sector": "Healthcare",
       "read": "Bullish",
-      "score": 74,
+      "score": 66,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Technology and pharmaceutical stocks rally, driving the Healthcare sector higher.",
+          "text": "Positive sentiment in the Healthcare sector is primarily driven by an anticipated rates event.",
           "forecast": {
-            "low": 1.5,
-            "high": 3.7,
+            "low": 1.3,
+            "high": 3.3,
             "direction": "+",
-            "text": "+1.5% to +3.7%"
+            "text": "+1.3% to +3.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "IT stocks lead market gains, boosting overall market sentiment",
+          "text": "Market volatility remains muted, with the Nifty crossing the 26,100 mark intraday, indicating a supportive backdrop for equities.",
           "forecast": {
-            "low": 1.5,
-            "high": 3.7,
+            "low": 1.3,
+            "high": 3.3,
             "direction": "+",
-            "text": "+1.5% to +3.7%"
+            "text": "+1.3% to +3.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Foreign institutional investors poured record USD 17.3\u202fbillion into Indian equities, indicating strong investor confidence",
+          "text": "Sensex and Nifty exhibit mixed but generally cautious movements, reflecting a balanced market sentiment that benefits the sector.",
           "forecast": {
-            "low": 1.5,
-            "high": 3.7,
+            "low": 1.3,
+            "high": 3.3,
             "direction": "+",
-            "text": "+1.5% to +3.7%"
+            "text": "+1.3% to +3.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Easing crude oil prices support a broader market rally, indirectly benefiting the sector",
+          "text": "The discussion around a peptide policy highlights potential regulatory support that could further bolster healthcare companies.",
           "forecast": {
-            "low": 1.5,
-            "high": 3.7,
+            "low": 1.3,
+            "high": 3.3,
             "direction": "+",
-            "text": "+1.5% to +3.7%"
+            "text": "+1.3% to +3.3%"
           }
         }
       ]
@@ -236,37 +226,37 @@
     {
       "sector": "Technology",
       "read": "Bullish",
-      "score": 72,
+      "score": 63,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "IT stocks are the primary driver of the Technology sector\u2019s bullish momentum.",
+          "text": "AI\u2011driven partnerships are lifting the Technology sector, driving recent gains in key IT stocks.",
           "forecast": {
-            "low": 3.6,
-            "high": 8.6,
+            "low": 3.1,
+            "high": 7.6,
             "direction": "+",
-            "text": "+3.6% to +8.6%"
+            "text": "+3.1% to +7.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Record FII inflows of USD 17.3\u202fbillion into Indian equities are boosting investor confidence in the sector.",
+          "text": "Infosys ADRs surged over 4% after announcing an AI\u2011led deal with TITAN.",
           "forecast": {
-            "low": 3.6,
-            "high": 8.6,
+            "low": 3.1,
+            "high": 7.6,
             "direction": "+",
-            "text": "+3.6% to +8.6%"
+            "text": "+3.1% to +7.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Easing crude oil prices are supporting a broader market rally that benefits technology shares.",
+          "text": "TCS shares rose following its partnership with Mistral AI to develop automotive engineering solutions.",
           "forecast": {
-            "low": 3.6,
-            "high": 8.6,
+            "low": 3.1,
+            "high": 7.6,
             "direction": "+",
-            "text": "+3.6% to +8.6%"
+            "text": "+3.1% to +7.6%"
           }
         }
       ]

@@ -1,98 +1,128 @@
 {
-  "updated_at": "2026-12-07 18:19 UTC",
+  "updated_at": "2026-12-08 17:35 UTC",
   "market": "UK",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Staples",
       "read": "Neutral",
-      "score": 48,
+      "score": 52,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Staples sector is experiencing mixed sentiment largely due to the impact of the upcoming rates event.",
+          "text": "The Consumer Staples sector is experiencing a muted impact as the FTSE 100\u2019s mixed performance amid an upcoming U.S. rate decision dampens investor sentiment.",
           "forecast": {
             "low": 1.0,
             "high": 2.1,
-            "direction": "-",
-            "text": "-1.0% to -2.1%"
+            "direction": "+",
+            "text": "+1.0% to +2.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "The FTSE 100\u2019s recent record intraday high ahead of central bank decisions signals heightened sensitivity to rate expectations.",
+          "text": "Retailers\u2019 cautious stance on the FTSE 100 reflects broader uncertainty around U.S. rate hikes.",
           "forecast": {
             "low": 1.0,
             "high": 2.1,
-            "direction": "-",
-            "text": "-1.0% to -2.1%"
+            "direction": "+",
+            "text": "+1.0% to +2.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "The FTSE 100\u2019s record close at 10,976 amid a deepening Nvidia sell\u2011off reflects broader market volatility that can weigh on consumer staples stocks.",
+          "text": "The sector\u2019s performance is tied to the overall market decline, with key staples stocks like Tesco showing limited upside.",
           "forecast": {
             "low": 1.0,
             "high": 2.1,
-            "direction": "-",
-            "text": "-1.0% to -2.1%"
+            "direction": "+",
+            "text": "+1.0% to +2.1%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Investor focus on rate-sensitive sectors has shifted attention away from consumer staples, contributing to the sector\u2019s mixed outlook.",
+          "forecast": {
+            "low": 1.0,
+            "high": 2.1,
+            "direction": "+",
+            "text": "+1.0% to +2.1%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Bullish",
-      "score": 60,
+      "read": "Neutral",
+      "score": 44,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Energy stocks are gaining ahead of central bank decisions, driving the sector\u2019s bullish sentiment.",
+          "text": "The Energy sector is being weighed down by a broader market sell\u2011off triggered by expectations of a U.S. rate hike.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.0,
-            "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "low": 1.1,
+            "high": 2.8,
+            "direction": "-",
+            "text": "-1.1% to -2.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "FTSE 100 near record highs as energy stocks gain ahead of central bank decisions",
+          "text": "U.S. rate call looming has pushed the FTSE 100 lower, reflecting wider risk\u2011off sentiment.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.0,
-            "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "low": 1.1,
+            "high": 2.8,
+            "direction": "-",
+            "text": "-1.1% to -2.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "Central bank decisions are a key catalyst for the sector\u2019s positive outlook",
+          "text": "The Energy sector\u2019s bearish sentiment is amplified by the overall decline in U.K. stocks, indicating a sector\u2011wide pullback.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.0,
-            "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "low": 1.1,
+            "high": 2.8,
+            "direction": "-",
+            "text": "-1.1% to -2.8%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Bullish",
-      "score": 62,
+      "read": "Neutral",
+      "score": 58,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Financials sector is buoyed by expectations of a forthcoming interest rate decision that is likely to lift borrowing costs and support bank earnings.",
+          "text": "The Financials sector is being buoyed by expectations of a U.S. rate decision that is lifting the FTSE 100 to record highs.",
           "forecast": {
-            "low": 2.5,
-            "high": 6.2,
+            "low": 2.3,
+            "high": 5.8,
             "direction": "+",
-            "text": "+2.5% to +6.2%"
+            "text": "+2.3% to +5.8%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The FTSE 100 reached a record 11,025 points amid the rate call anticipation.",
+          "forecast": {
+            "low": 2.3,
+            "high": 5.8,
+            "direction": "+",
+            "text": "+2.3% to +5.8%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Lloyds shares are trading near a resistance level, indicating potential upside for financials.",
+          "forecast": {
+            "low": 2.3,
+            "high": 5.8,
+            "direction": "+",
+            "text": "+2.3% to +5.8%"
           }
         }
       ]
@@ -100,37 +130,37 @@
     {
       "sector": "Healthcare",
       "read": "Neutral",
-      "score": 56,
+      "score": 47,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Healthcare sector\u2019s bullish stance is primarily driven by the recent rates event.",
+          "text": "The Healthcare sector is being weighed down by a looming U.S. rate hike, leading to mixed sentiment.",
           "forecast": {
             "low": 1.1,
-            "high": 2.8,
-            "direction": "+",
-            "text": "+1.1% to +2.8%"
+            "high": 2.7,
+            "direction": "-",
+            "text": "-1.1% to -2.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "The downgrade of GSK to Underperform may weigh on the sector\u2019s earnings outlook.",
+          "text": "GSK shares are trading at a discount amid a pending FDA review, adding downside pressure.",
           "forecast": {
             "low": 1.1,
-            "high": 2.8,
-            "direction": "+",
-            "text": "+1.1% to +2.8%"
+            "high": 2.7,
+            "direction": "-",
+            "text": "-1.1% to -2.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "AstraZeneca\u2019s TAGRISSO survival data update could support the sector\u2019s valuation prospects.",
+          "text": "The FTSE 100 reached a record high before falling, reflecting broader market volatility that impacts healthcare stocks.",
           "forecast": {
             "low": 1.1,
-            "high": 2.8,
-            "direction": "+",
-            "text": "+1.1% to +2.8%"
+            "high": 2.7,
+            "direction": "-",
+            "text": "-1.1% to -2.7%"
           }
         }
       ]
@@ -138,37 +168,37 @@
     {
       "sector": "Materials",
       "read": "Bullish",
-      "score": 60,
+      "score": 64,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Materials sector gains on expectations of a rate cut",
+          "text": "The Materials sector is buoyed by expectations of a U.S. rate decision that is lifting commodity\u2011heavy stocks.",
           "forecast": {
-            "low": 1.8,
-            "high": 4.2,
+            "low": 1.9,
+            "high": 4.5,
             "direction": "+",
-            "text": "+1.8% to +4.2%"
+            "text": "+1.9% to +4.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Swiss digital trade deal may lift UK manufacturing, boosting demand for industrial materials",
+          "text": "Gold mining shares have outperformed the metal itself, indicating a rally in mining equities.",
           "forecast": {
-            "low": 1.8,
-            "high": 4.2,
+            "low": 1.9,
+            "high": 4.5,
             "direction": "+",
-            "text": "+1.8% to +4.2%"
+            "text": "+1.9% to +4.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Nvidia sell\u2011off could dampen tech demand for certain metals, slightly offsetting the upside",
+          "text": "Greenland mining stocks issued a positive guide covering six listed companies, adding further upside to the sector.",
           "forecast": {
-            "low": 1.8,
-            "high": 4.2,
+            "low": 1.9,
+            "high": 4.5,
             "direction": "+",
-            "text": "+1.8% to +4.2%"
+            "text": "+1.9% to +4.5%"
           }
         }
       ]
@@ -176,47 +206,37 @@
     {
       "sector": "Technology",
       "read": "Neutral",
-      "score": 45,
+      "score": 52,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Technology sector remains bearish mainly due to the upcoming rates event.",
+          "text": "The Technology sector is being weighed down by the anticipation of a U.S. rate hike, which has dampened broader market sentiment.",
           "forecast": {
-            "low": 2.8,
-            "high": 6.6,
-            "direction": "-",
-            "text": "-2.8% to -6.6%"
+            "low": 2.6,
+            "high": 6.2,
+            "direction": "+",
+            "text": "+2.6% to +6.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "FTSE 100 hits record intraday high ahead of central bank decisions, indicating market sensitivity to rate expectations.",
+          "text": "U.K. stocks fell at the close of trade, reflecting broader market caution ahead of the rate decision.",
           "forecast": {
-            "low": 2.8,
-            "high": 6.6,
-            "direction": "-",
-            "text": "-2.8% to -6.6%"
+            "low": 2.6,
+            "high": 6.2,
+            "direction": "+",
+            "text": "+2.6% to +6.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "FTSE 100 concedes gains amid fresh US tech woes, reflecting broader tech sector concerns.",
+          "text": "The FTSE 100 reached a record high before declining, indicating volatility that could spill over into tech stocks.",
           "forecast": {
-            "low": 2.8,
-            "high": 6.6,
-            "direction": "-",
-            "text": "-2.8% to -6.6%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "FTSE 100 hits another record close as Nvidia sell\u2011off deepens, underscoring sector\u2011specific volatility.",
-          "forecast": {
-            "low": 2.8,
-            "high": 6.6,
-            "direction": "-",
-            "text": "-2.8% to -6.6%"
+            "low": 2.6,
+            "high": 6.2,
+            "direction": "+",
+            "text": "+2.6% to +6.2%"
           }
         }
       ]

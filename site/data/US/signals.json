@@ -1,116 +1,186 @@
 {
-  "updated_at": "2026-12-07 18:19 UTC",
+  "updated_at": "2026-12-08 17:35 UTC",
   "market": "US",
   "macro_theme": "Consumer demand signals dominate headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
-      "read": "Neutral",
-      "score": 57,
+      "read": "Bullish",
+      "score": 66,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Consumer discretionary sector gains from a demand shock event.",
+          "text": "Demand shock from a surge in consumer spending, highlighted by Tesla\u2019s China sales rebound, is driving the Consumer Discretionary sector higher.",
           "forecast": {
-            "low": 2.9,
-            "high": 6.3,
+            "low": 3.3,
+            "high": 7.3,
             "direction": "+",
-            "text": "+2.9% to +6.3%"
+            "text": "+3.3% to +7.3%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Tesla\u2019s China retail sales rebounded 519% in November, indicating strong demand for high\u2011tech vehicles.",
+          "forecast": {
+            "low": 3.3,
+            "high": 7.3,
+            "direction": "+",
+            "text": "+3.3% to +7.3%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Nvidia\u2019s recent stabilization has helped lift broader tech and consumer discretionary stocks.",
+          "forecast": {
+            "low": 3.3,
+            "high": 7.3,
+            "direction": "+",
+            "text": "+3.3% to +7.3%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The S&P\u202f500 and Nasdaq edged higher with hyperscalers leading the recovery, supporting the sector\u2019s bullish sentiment.",
+          "forecast": {
+            "low": 3.3,
+            "high": 7.3,
+            "direction": "+",
+            "text": "+3.3% to +7.3%"
           }
         }
       ]
     },
     {
       "sector": "Consumer Staples",
-      "read": "Neutral",
-      "score": 59,
+      "read": "Bullish",
+      "score": 67,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "The recent news about Lamb Weston Holdings, Inc. (LW) suggests a potential lift for the Consumer Staples sector.",
+          "text": "Defensive buying of consumer staples stocks, exemplified by Coca\u2011Cola\u2019s near\u2011$96 price level, is driving a demand shock that fuels the sector\u2019s bullish sentiment.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.9,
+            "low": 1.3,
+            "high": 3.4,
             "direction": "+",
-            "text": "+1.2% to +2.9%"
+            "text": "+1.3% to +3.4%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Coca\u2011Cola\u2019s stock holding near $96 indicates strong defensive demand amid a sliding S&P 500.",
+          "forecast": {
+            "low": 1.3,
+            "high": 3.4,
+            "direction": "+",
+            "text": "+1.3% to +3.4%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The broader market\u2019s modest gains, led by hyperscalers, suggest that defensive staples are outperforming riskier sectors.",
+          "forecast": {
+            "low": 1.3,
+            "high": 3.4,
+            "direction": "+",
+            "text": "+1.3% to +3.4%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The stability of consumer staples stocks, highlighted by recommendations for mid\u2011cap staples, underscores the sector\u2019s resilience during market volatility.",
+          "forecast": {
+            "low": 1.3,
+            "high": 3.4,
+            "direction": "+",
+            "text": "+1.3% to +3.4%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Bearish",
-      "score": 32,
+      "read": "Neutral",
+      "score": 55,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Oil prices have slipped as tanker attacks in the Middle East continue, dampening the Energy sector's outlook.",
+          "text": "Oil prices remain near a two\u2011week low amid dollar strength and risk\u2011off sentiment.",
           "forecast": {
-            "low": 3.4,
-            "high": 8.2,
-            "direction": "-",
-            "text": "-3.4% to -8.2%"
+            "low": 2.8,
+            "high": 6.6,
+            "direction": "+",
+            "text": "+2.8% to +6.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Oil prices have plunged 20% despite the Strait of Hormuz remaining blocked, indicating a disconnect between supply constraints and market pricing.",
+          "text": "Oil prices hold near two\u2011week low as economic worries weigh",
           "forecast": {
-            "low": 3.4,
-            "high": 8.2,
-            "direction": "-",
-            "text": "-3.4% to -8.2%"
+            "low": 2.8,
+            "high": 6.6,
+            "direction": "+",
+            "text": "+2.8% to +6.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Ongoing tanker attacks in the Middle East are sustaining pressure on oil supply, contributing to the sector's bearish sentiment.",
+          "text": "Crude Oil Prices Pressured by Dollar Strength and Risk\u2011Off Sentiment",
           "forecast": {
-            "low": 3.4,
-            "high": 8.2,
-            "direction": "-",
-            "text": "-3.4% to -8.2%"
+            "low": 2.8,
+            "high": 6.6,
+            "direction": "+",
+            "text": "+2.8% to +6.6%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Neutral",
-      "score": 46,
+      "read": "Bullish",
+      "score": 60,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Tech sector volatility, driven by AI concerns and recent Nasdaq slide, is dampening financial sector sentiment.",
+          "text": "Financials are buoyed by a surge in demand for banking services triggered by global supply chain disruptions.",
           "forecast": {
-            "low": 1.6,
-            "high": 3.8,
-            "direction": "-",
-            "text": "-1.6% to -3.8%"
+            "low": 1.8,
+            "high": 4.2,
+            "direction": "+",
+            "text": "+1.8% to +4.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Wall Street worries about the AI boom are weighing on financial stocks.",
+          "text": "Global supply chain shifts increase need for corporate financing",
           "forecast": {
-            "low": 1.6,
-            "high": 3.8,
-            "direction": "-",
-            "text": "-1.6% to -3.8%"
+            "low": 1.8,
+            "high": 4.2,
+            "direction": "+",
+            "text": "+1.8% to +4.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "The 1.7% Nasdaq slide and Tesla\u2019s 10% plunge are contributing to market turmoil that spills over into financials.",
+          "text": "Anticipation of Fed meeting fuels short\u2011term liquidity demand",
           "forecast": {
-            "low": 1.6,
-            "high": 3.8,
-            "direction": "-",
-            "text": "-1.6% to -3.8%"
+            "low": 1.8,
+            "high": 4.2,
+            "direction": "+",
+            "text": "+1.8% to +4.2%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Growth in hyperscaler sector boosts related financial services",
+          "forecast": {
+            "low": 1.8,
+            "high": 4.2,
+            "direction": "+",
+            "text": "+1.8% to +4.2%"
           }
         }
       ]
@@ -118,12 +188,12 @@
     {
       "sector": "Healthcare",
       "read": "Neutral",
-      "score": 59,
+      "score": 58,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Positive momentum in pharma stocks is driving the Healthcare sector's bullish sentiment.",
+          "text": "Healthcare sector is buoyed by resilient demand reflected in rising dividend payouts across key stocks.",
           "forecast": {
             "low": 1.2,
             "high": 2.9,
@@ -133,7 +203,7 @@
         },
         {
           "role": "supporting",
-          "text": "Sensex surged 681 points as pharma stocks rallied, boosting the sector's outlook.",
+          "text": "Three highlighted healthcare stocks have increased payouts in every market cycle, signaling strong earnings and investor confidence.",
           "forecast": {
             "low": 1.2,
             "high": 2.9,
@@ -143,7 +213,17 @@
         },
         {
           "role": "supporting",
-          "text": "Nifty topped 25,900 with IT and pharma stocks leading gains, reinforcing the positive trend.",
+          "text": "DexCom\u2019s performance remains robust relative to its peers, underscoring sector stability.",
+          "forecast": {
+            "low": 1.2,
+            "high": 2.9,
+            "direction": "+",
+            "text": "+1.2% to +2.9%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Broad market recovery, led by hyperscalers, has lifted investor sentiment, indirectly supporting healthcare valuations.",
           "forecast": {
             "low": 1.2,
             "high": 2.9,
@@ -155,48 +235,48 @@
     },
     {
       "sector": "Technology",
-      "read": "Bearish",
-      "score": 39,
+      "read": "Neutral",
+      "score": 50,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "The Technology sector is under pressure due to a combination of AI\u2011related valuation concerns and recent high\u2011profile stock sell\u2011offs.",
+          "text": "Nvidia\u2019s sharp 47% slide from its record high has dampened momentum in the technology sector.",
           "forecast": {
-            "low": 2.4,
-            "high": 5.5,
-            "direction": "-",
-            "text": "-2.4% to -5.5%"
+            "low": 2.0,
+            "high": 4.5,
+            "direction": "+",
+            "text": "+2.0% to +4.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Wall Street\u2019s repeated downgrades of GE Vernova and broader AI\u2011boom worries have dampened investor sentiment.",
+          "text": "The decline erases much of the gains attributed to Nvidia\u2019s recent performance, weakening overall sector sentiment.",
           "forecast": {
-            "low": 2.4,
-            "high": 5.5,
-            "direction": "-",
-            "text": "-2.4% to -5.5%"
+            "low": 2.0,
+            "high": 4.5,
+            "direction": "+",
+            "text": "+2.0% to +4.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "The Nasdaq\u2019s 1.7% slide and sharp declines in Nvidia and Tesla stocks have amplified market volatility.",
+          "text": "Hyperscalers are still leading a modest recovery, but the impact of Nvidia\u2019s slide offsets much of that upside.",
           "forecast": {
-            "low": 2.4,
-            "high": 5.5,
-            "direction": "-",
-            "text": "-2.4% to -5.5%"
+            "low": 2.0,
+            "high": 4.5,
+            "direction": "+",
+            "text": "+2.0% to +4.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Microsoft\u2019s worst week since 2020, coupled with the SpaceX merger fallout, signals broader tech weakness.",
+          "text": "Apple\u2019s stock remains tight in a buy zone during the holiday season, indicating limited upside to counterbalance the broader weakness.",
           "forecast": {
-            "low": 2.4,
-            "high": 5.5,
-            "direction": "-",
-            "text": "-2.4% to -5.5%"
+            "low": 2.0,
+            "high": 4.5,
+            "direction": "+",
+            "text": "+2.0% to +4.5%"
           }
         }
       ]

@@ -1,52 +1,52 @@
 {
-  "updated_at": "2026-12-07 18:19 UTC",
+  "updated_at": "2026-12-08 17:35 UTC",
   "market": "JP",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
-      "read": "Neutral",
-      "score": 55,
+      "read": "Bullish",
+      "score": 65,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Discretionary sector remains bullish primarily because the recent rates event has bolstered investor confidence in consumer spending.",
+          "text": "AI and chip sector gains are lifting the Consumer Discretionary sector.",
           "forecast": {
-            "low": 2.2,
-            "high": 5.0,
+            "low": 2.6,
+            "high": 5.9,
             "direction": "+",
-            "text": "+2.2% to +5.0%"
+            "text": "+2.6% to +5.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Market turmoil in tech, evidenced by Nasdaq slides and Tesla declines, has not dampened discretionary demand; investors are focusing on broader economic signals rather than sector-specific tech volati",
+          "text": "Nikkei 225 climbs after a rebound in chip stocks, indicating strength in technology\u2011related consumer goods.",
           "forecast": {
-            "low": 2.2,
-            "high": 5.0,
+            "low": 2.6,
+            "high": 5.9,
             "direction": "+",
-            "text": "+2.2% to +5.0%"
+            "text": "+2.6% to +5.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "AI concerns driving Nikkei falls and heightened market jitters have increased the appeal of consumer discretionary as a defensive play amid uncertainty.",
+          "text": "Tokyo\u2019s AI and chip share buying, including Nvidia concerns easing, signals renewed investor confidence in high\u2011growth consumer tech.",
           "forecast": {
-            "low": 2.2,
-            "high": 5.0,
+            "low": 2.6,
+            "high": 5.9,
             "direction": "+",
-            "text": "+2.2% to +5.0%"
+            "text": "+2.6% to +5.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japanese automakers\u2019 collaboration to improve competitiveness signals potential upside for auto-related discretionary stocks, reinforcing the sector\u2019s positive outlook.",
+          "text": "Automaker output shifts\u2014Honda\u2019s sharp decline and Toyota\u2019s hybrid focus\u2014highlight sector diversification and potential for new consumer product demand.",
           "forecast": {
-            "low": 2.2,
-            "high": 5.0,
+            "low": 2.6,
+            "high": 5.9,
             "direction": "+",
-            "text": "+2.2% to +5.0%"
+            "text": "+2.6% to +5.9%"
           }
         }
       ]
@@ -54,17 +54,17 @@
     {
       "sector": "Energy",
       "read": "Neutral",
-      "score": 44,
+      "score": 57,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Energy sector remains bearish, primarily due to the impact of the recent rates event.",
+          "text": "No discernible impact on the Energy sector from the provided headlines.",
           "forecast": {
             "low": 1.1,
-            "high": 2.8,
-            "direction": "-",
-            "text": "-1.1% to -2.8%"
+            "high": 2.9,
+            "direction": "+",
+            "text": "+1.1% to +2.9%"
           }
         }
       ]
@@ -72,181 +72,131 @@
     {
       "sector": "Financials",
       "read": "Neutral",
-      "score": 53,
+      "score": 56,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Financials sector is being weighed down by a rates event that has amplified market volatility.",
+          "text": "Nikkei 225 fell 1.4% as the Bank of Japan\u2019s looming 1.5% rate hike weighed on market sentiment.",
           "forecast": {
-            "low": 2.1,
-            "high": 5.3,
+            "low": 2.2,
+            "high": 5.6,
             "direction": "+",
-            "text": "+2.1% to +5.3%"
+            "text": "+2.2% to +5.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Tech sector turmoil, with Nasdaq slides and Tesla declines, is contributing to broader market uncertainty.",
+          "text": "Tokyo stocks rose on AI and chip share buying as Nvidia concerns eased, providing a counter\u2011weight to the broader sell\u2011off.",
           "forecast": {
-            "low": 2.1,
-            "high": 5.3,
+            "low": 2.2,
+            "high": 5.6,
             "direction": "+",
-            "text": "+2.1% to +5.3%"
+            "text": "+2.2% to +5.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "AI concerns are driving sell\u2011offs in Asian markets, adding pressure on financial stocks.",
+          "text": "Nikkei index recovered losses after short positions were closed, indicating a short\u2011covering dynamic that temporarily buoyed the market.",
           "forecast": {
-            "low": 2.1,
-            "high": 5.3,
+            "low": 2.2,
+            "high": 5.6,
             "direction": "+",
-            "text": "+2.1% to +5.3%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Mixed early market sentiment reflects the uncertainty surrounding potential rate hikes and their impact on financial earnings.",
-          "forecast": {
-            "low": 2.1,
-            "high": 5.3,
-            "direction": "+",
-            "text": "+2.1% to +5.3%"
+            "text": "+2.2% to +5.6%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Neutral",
-      "score": 50,
+      "read": "Bullish",
+      "score": 67,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Healthcare sector remains mixed as rate-sensitive sentiment offsets positive drugmaker outlooks.",
+          "text": "Healthcare sector remains bullish as the recent rates event supports growth prospects.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.5,
+            "low": 1.3,
+            "high": 3.4,
             "direction": "+",
-            "text": "+1.0% to +2.5%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "AI concerns are weighing on broader markets, indirectly dampening healthcare exposure.",
-          "forecast": {
-            "low": 1.0,
-            "high": 2.5,
-            "direction": "+",
-            "text": "+1.0% to +2.5%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Japan\u2019s drugmakers are reporting a positive shift, offering a potential upside for the sector.",
-          "forecast": {
-            "low": 1.0,
-            "high": 2.5,
-            "direction": "+",
-            "text": "+1.0% to +2.5%"
+            "text": "+1.3% to +3.4%"
           }
         }
       ]
     },
     {
       "sector": "Industrials",
-      "read": "Neutral",
-      "score": 41,
+      "read": "Bullish",
+      "score": 66,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Rate hikes are dampening industrial demand, contributing to the sector\u2019s bearish stance.",
+          "text": "Nikkei\u2019s rebound on chip sector gains lifts the Industrials sector.",
           "forecast": {
-            "low": 1.8,
-            "high": 4.1,
-            "direction": "-",
-            "text": "-1.8% to -4.1%"
+            "low": 2.0,
+            "high": 4.6,
+            "direction": "+",
+            "text": "+2.0% to +4.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "AI concerns are weighing on Nikkei, signaling broader tech\u2011related uncertainty that can spill into industrials.",
+          "text": "Tokyo stocks rise on AI, chip share buying as Nvidia concerns ease",
           "forecast": {
-            "low": 1.8,
-            "high": 4.1,
-            "direction": "-",
-            "text": "-1.8% to -4.1%"
+            "low": 2.0,
+            "high": 4.6,
+            "direction": "+",
+            "text": "+2.0% to +4.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Mitsubishi Heavy Industries\u2019 decision not to repurchase shares suggests a cautious capital allocation stance amid higher financing costs.",
+          "text": "Nikkei 225 Closes Higher at 60,012 After Chip Rebound",
           "forecast": {
-            "low": 1.8,
-            "high": 4.1,
-            "direction": "-",
-            "text": "-1.8% to -4.1%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The company\u2019s potential undervaluation linked to a Vietnam turbine deal highlights valuation pressures in the industrials space.",
-          "forecast": {
-            "low": 1.8,
-            "high": 4.1,
-            "direction": "-",
-            "text": "-1.8% to -4.1%"
+            "low": 2.0,
+            "high": 4.6,
+            "direction": "+",
+            "text": "+2.0% to +4.6%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Bearish",
-      "score": 35,
+      "read": "Neutral",
+      "score": 55,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Technology sector is under pressure from market turmoil driven by rate\u2011hike expectations, reflected in a slide in the Nasdaq and sharp declines in key tech stocks.",
+          "text": "AI and chip sector buying, buoyed by easing Nvidia concerns, is driving the Technology sector higher.",
           "forecast": {
-            "low": 3.2,
-            "high": 7.8,
-            "direction": "-",
-            "text": "-3.2% to -7.8%"
+            "low": 2.8,
+            "high": 6.6,
+            "direction": "+",
+            "text": "+2.8% to +6.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Nasdaq fell 1.3\u20111.7% amid the turmoil, weighing on the sector\u2019s valuation.",
+          "text": "Nikkei 225 gains after a rebound in chip stocks",
           "forecast": {
-            "low": 3.2,
-            "high": 7.8,
-            "direction": "-",
-            "text": "-3.2% to -7.8%"
+            "low": 2.8,
+            "high": 6.6,
+            "direction": "+",
+            "text": "+2.8% to +6.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Tesla\u2019s share price dropped 10\u201112%, underscoring the broader sell\u2011off in high\u2011growth tech names.",
+          "text": "Sony\u2019s new PlayStation Portal launch adds momentum to the sector",
           "forecast": {
-            "low": 3.2,
-            "high": 7.8,
-            "direction": "-",
-            "text": "-3.2% to -7.8%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "AI\u2011related concerns, highlighted by Nikkei falls and SoftBank\u2019s credit risk surge, add to the negative sentiment.",
-          "forecast": {
-            "low": 3.2,
-            "high": 7.8,
-            "direction": "-",
-            "text": "-3.2% to -7.8%"
+            "low": 2.8,
+            "high": 6.6,
+            "direction": "+",
+            "text": "+2.8% to +6.6%"
           }
         }
       ]
