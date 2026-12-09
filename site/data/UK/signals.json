@@ -1,52 +1,52 @@
 {
-  "updated_at": "2026-12-08 17:35 UTC",
+  "updated_at": "2026-12-09 19:53 UTC",
   "market": "UK",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Staples",
       "read": "Neutral",
-      "score": 52,
+      "score": 58,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Staples sector is experiencing a muted impact as the FTSE 100\u2019s mixed performance amid an upcoming U.S. rate decision dampens investor sentiment.",
+          "text": "The Consumer Staples sector is benefiting from a bullish sentiment driven by expectations of a favorable rates event.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.1,
+            "low": 1.2,
+            "high": 2.3,
             "direction": "+",
-            "text": "+1.0% to +2.1%"
+            "text": "+1.2% to +2.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Retailers\u2019 cautious stance on the FTSE 100 reflects broader uncertainty around U.S. rate hikes.",
+          "text": "FTSE 100 closed at a record high as Melrose surged 22%, indicating strong market momentum.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.1,
+            "low": 1.2,
+            "high": 2.3,
             "direction": "+",
-            "text": "+1.0% to +2.1%"
+            "text": "+1.2% to +2.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "The sector\u2019s performance is tied to the overall market decline, with key staples stocks like Tesco showing limited upside.",
+          "text": "The market\u2019s progress ahead of the US rate call suggests optimism about future interest rate policy.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.1,
+            "low": 1.2,
+            "high": 2.3,
             "direction": "+",
-            "text": "+1.0% to +2.1%"
+            "text": "+1.2% to +2.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Investor focus on rate-sensitive sectors has shifted attention away from consumer staples, contributing to the sector\u2019s mixed outlook.",
+          "text": "U.K. stocks were higher at the close of trade, reflecting broader positive sentiment in the market.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.1,
+            "low": 1.2,
+            "high": 2.3,
             "direction": "+",
-            "text": "+1.0% to +2.1%"
+            "text": "+1.2% to +2.3%"
           }
         }
       ]
@@ -54,37 +54,47 @@
     {
       "sector": "Energy",
       "read": "Neutral",
-      "score": 44,
+      "score": 58,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Energy sector is being weighed down by a broader market sell\u2011off triggered by expectations of a U.S. rate hike.",
+          "text": "The Energy sector\u2019s bullish sentiment is primarily driven by the anticipation of a U.S. rate decision that is lifting the broader market, particularly the FTSE 100.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
-            "direction": "-",
-            "text": "-1.1% to -2.8%"
+            "low": 1.2,
+            "high": 2.9,
+            "direction": "+",
+            "text": "+1.2% to +2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "U.S. rate call looming has pushed the FTSE 100 lower, reflecting wider risk\u2011off sentiment.",
+          "text": "FTSE 100 has reached record highs, reflecting broader market optimism.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
-            "direction": "-",
-            "text": "-1.1% to -2.8%"
+            "low": 1.2,
+            "high": 2.9,
+            "direction": "+",
+            "text": "+1.2% to +2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "The Energy sector\u2019s bearish sentiment is amplified by the overall decline in U.K. stocks, indicating a sector\u2011wide pullback.",
+          "text": "Melrose\u2019s surge on takeover interest has helped lift the index, supporting sector sentiment.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
-            "direction": "-",
-            "text": "-1.1% to -2.8%"
+            "low": 1.2,
+            "high": 2.9,
+            "direction": "+",
+            "text": "+1.2% to +2.9%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The overall market rally ahead of the U.S. rate call is reinforcing positive expectations for Energy stocks.",
+          "forecast": {
+            "low": 1.2,
+            "high": 2.9,
+            "direction": "+",
+            "text": "+1.2% to +2.9%"
           }
         }
       ]
@@ -92,37 +102,47 @@
     {
       "sector": "Financials",
       "read": "Neutral",
-      "score": 58,
+      "score": 56,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Financials sector is being buoyed by expectations of a U.S. rate decision that is lifting the FTSE 100 to record highs.",
+          "text": "The Financials sector is buoyed by a positive rates outlook, reflected in record\u2011high FTSE 100 performance.",
           "forecast": {
-            "low": 2.3,
-            "high": 5.8,
+            "low": 2.2,
+            "high": 5.6,
             "direction": "+",
-            "text": "+2.3% to +5.8%"
+            "text": "+2.2% to +5.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "The FTSE 100 reached a record 11,025 points amid the rate call anticipation.",
+          "text": "FTSE 100 closes at record high as Melrose soars on bid interest",
           "forecast": {
-            "low": 2.3,
-            "high": 5.8,
+            "low": 2.2,
+            "high": 5.6,
             "direction": "+",
-            "text": "+2.3% to +5.8%"
+            "text": "+2.2% to +5.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Lloyds shares are trading near a resistance level, indicating potential upside for financials.",
+          "text": "FTSE 100 makes progress ahead of US rate call",
           "forecast": {
-            "low": 2.3,
-            "high": 5.8,
+            "low": 2.2,
+            "high": 5.6,
             "direction": "+",
-            "text": "+2.3% to +5.8%"
+            "text": "+2.2% to +5.6%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "FTSE 100 Hits New Record Close as Melrose Surges 22%",
+          "forecast": {
+            "low": 2.2,
+            "high": 5.6,
+            "direction": "+",
+            "text": "+2.2% to +5.6%"
           }
         }
       ]
@@ -130,113 +150,123 @@
     {
       "sector": "Healthcare",
       "read": "Neutral",
-      "score": 47,
+      "score": 59,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Healthcare sector is being weighed down by a looming U.S. rate hike, leading to mixed sentiment.",
+          "text": "The Healthcare sector\u2019s bullish sentiment is primarily driven by the recent U.S. rate hike outlook, which has lifted the broader market and lifted healthcare stocks.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.7,
-            "direction": "-",
-            "text": "-1.1% to -2.7%"
+            "low": 1.2,
+            "high": 2.9,
+            "direction": "+",
+            "text": "+1.2% to +2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "GSK shares are trading at a discount amid a pending FDA review, adding downside pressure.",
+          "text": "GSK shares extended a London rally to 2,031p, drawing attention to a valuation discount.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.7,
-            "direction": "-",
-            "text": "-1.1% to -2.7%"
+            "low": 1.2,
+            "high": 2.9,
+            "direction": "+",
+            "text": "+1.2% to +2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "The FTSE 100 reached a record high before falling, reflecting broader market volatility that impacts healthcare stocks.",
+          "text": "The FTSE 100 closed at a record high, with Melrose surging 22%, signalling broader market strength that benefits healthcare companies.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.7,
-            "direction": "-",
-            "text": "-1.1% to -2.7%"
+            "low": 1.2,
+            "high": 2.9,
+            "direction": "+",
+            "text": "+1.2% to +2.9%"
           }
         }
       ]
     },
     {
       "sector": "Materials",
-      "read": "Bullish",
-      "score": 64,
+      "read": "Neutral",
+      "score": 56,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Materials sector is buoyed by expectations of a U.S. rate decision that is lifting commodity\u2011heavy stocks.",
+          "text": "The Materials sector is buoyed by a positive rates outlook, reflected in the FTSE 100\u2019s record highs and strong performance of key constituents.",
           "forecast": {
-            "low": 1.9,
-            "high": 4.5,
+            "low": 1.7,
+            "high": 3.9,
             "direction": "+",
-            "text": "+1.9% to +4.5%"
+            "text": "+1.7% to +3.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Gold mining shares have outperformed the metal itself, indicating a rally in mining equities.",
+          "text": "FTSE 100 closes at record high as Melrose soars on bid interest",
           "forecast": {
-            "low": 1.9,
-            "high": 4.5,
+            "low": 1.7,
+            "high": 3.9,
             "direction": "+",
-            "text": "+1.9% to +4.5%"
+            "text": "+1.7% to +3.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Greenland mining stocks issued a positive guide covering six listed companies, adding further upside to the sector.",
+          "text": "FTSE 100 makes progress ahead of US rate call",
           "forecast": {
-            "low": 1.9,
-            "high": 4.5,
+            "low": 1.7,
+            "high": 3.9,
             "direction": "+",
-            "text": "+1.9% to +4.5%"
+            "text": "+1.7% to +3.9%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "FTSE 100 Hits New Record Close as Melrose Surges 22%",
+          "forecast": {
+            "low": 1.7,
+            "high": 3.9,
+            "direction": "+",
+            "text": "+1.7% to +3.9%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Neutral",
-      "score": 52,
+      "read": "Bullish",
+      "score": 64,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Technology sector is being weighed down by the anticipation of a U.S. rate hike, which has dampened broader market sentiment.",
+          "text": "The Technology sector\u2019s bullish sentiment is primarily driven by the anticipation of a U.S. rate decision.",
           "forecast": {
-            "low": 2.6,
-            "high": 6.2,
+            "low": 3.2,
+            "high": 7.7,
             "direction": "+",
-            "text": "+2.6% to +6.2%"
+            "text": "+3.2% to +7.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "U.K. stocks fell at the close of trade, reflecting broader market caution ahead of the rate decision.",
+          "text": "FTSE 100\u2019s record\u2011high close and progress ahead of the U.S. rate call signal market optimism.",
           "forecast": {
-            "low": 2.6,
-            "high": 6.2,
+            "low": 3.2,
+            "high": 7.7,
             "direction": "+",
-            "text": "+2.6% to +6.2%"
+            "text": "+3.2% to +7.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "The FTSE 100 reached a record high before declining, indicating volatility that could spill over into tech stocks.",
+          "text": "Melrose\u2019s 22% surge and its influence on the index underscore the tech sector\u2019s momentum.",
           "forecast": {
-            "low": 2.6,
-            "high": 6.2,
+            "low": 3.2,
+            "high": 7.7,
             "direction": "+",
-            "text": "+2.6% to +6.2%"
+            "text": "+3.2% to +7.7%"
           }
         }
       ]
