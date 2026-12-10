@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-09 19:53 UTC",
+  "updated_at": "2026-12-10 21:54 UTC",
   "market": "IN",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
-      "read": "Bullish",
-      "score": 62,
+      "read": "Bearish",
+      "score": 39,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Discretionary sector is buoyed by expectations of a US Fed rate hike, which historically lifts Indian equities.",
+          "text": "The Consumer Discretionary sector is being dragged lower by the recent U.S. Federal Reserve rate hike, which has triggered a selloff in key consumer discretionary names such as Reliance and IT stocks.",
           "forecast": {
-            "low": 2.5,
-            "high": 5.6,
-            "direction": "+",
-            "text": "+2.5% to +5.6%"
+            "low": 2.4,
+            "high": 5.5,
+            "direction": "-",
+            "text": "-2.4% to -5.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Record FPI inflows in November attracted significant foreign capital to discretionary stocks.",
+          "text": "The Fed hike has led to a sharp decline in the Sensex, with IT and Reliance stocks falling significantly.",
           "forecast": {
-            "low": 2.5,
-            "high": 5.6,
-            "direction": "+",
-            "text": "+2.5% to +5.6%"
+            "low": 2.4,
+            "high": 5.5,
+            "direction": "-",
+            "text": "-2.4% to -5.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Strong buying in IT and banking shares helped lift the Sensex and Nifty, supporting discretionary exposure.",
+          "text": "The broader market reaction to the rate increase has weighed on consumer discretionary shares, contributing to the sector\u2019s bearish sentiment.",
           "forecast": {
-            "low": 2.5,
-            "high": 5.6,
-            "direction": "+",
-            "text": "+2.5% to +5.6%"
+            "low": 2.4,
+            "high": 5.5,
+            "direction": "-",
+            "text": "-2.4% to -5.5%"
           }
         }
       ]
     },
     {
       "sector": "Consumer Staples",
-      "read": "Neutral",
-      "score": 58,
+      "read": "Bearish",
+      "score": 38,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Staples sector is benefiting from a bullish sentiment driven by expectations of a US Fed rate decision.",
+          "text": "The Consumer Staples sector is being pressured by a hawkish US Fed rate hike, which has triggered a broader selloff in Indian equities.",
           "forecast": {
             "low": 1.2,
-            "high": 2.3,
-            "direction": "+",
-            "text": "+1.2% to +2.3%"
+            "high": 2.5,
+            "direction": "-",
+            "text": "-1.2% to -2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Record FPI inflows in November are attracting foreign capital into Indian equities, including staples.",
+          "text": "The Fed hike has led to a 672\u2011point fall in the Sensex, indicating a market-wide retreat that includes staples stocks.",
           "forecast": {
             "low": 1.2,
-            "high": 2.3,
-            "direction": "+",
-            "text": "+1.2% to +2.3%"
+            "high": 2.5,
+            "direction": "-",
+            "text": "-1.2% to -2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Investors are closely watching the Fed decision, which has historically influenced market direction and supports a positive outlook for staples.",
+          "text": "Investor sentiment has weakened as the hawkish Fed outlook weighs on the market, contributing to the sector\u2019s bearish stance.",
           "forecast": {
             "low": 1.2,
-            "high": 2.3,
-            "direction": "+",
-            "text": "+1.2% to +2.3%"
+            "high": 2.5,
+            "direction": "-",
+            "text": "-1.2% to -2.5%"
           }
         }
       ]
@@ -82,47 +82,47 @@
     {
       "sector": "Energy",
       "read": "Neutral",
-      "score": 55,
+      "score": 41,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Energy sector\u2019s bullish sentiment is primarily driven by the anticipation of a US Federal Reserve rate hike, which historically has supported energy stocks.",
+          "text": "The Energy sector is bearish mainly because the recent U.S. Federal Reserve rate hike has triggered a broad market selloff, pulling down large-cap stocks including those in the energy space.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
-            "direction": "+",
-            "text": "+1.1% to +2.8%"
+            "low": 1.2,
+            "high": 2.9,
+            "direction": "-",
+            "text": "-1.2% to -2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Foreign portfolio inflows hit record highs in November, with energy firms among the top recipients.",
+          "text": "The Fed hike caused a significant drop in the Sensex and Nifty, indicating a market-wide pullback that likely affects energy shares as well.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
-            "direction": "+",
-            "text": "+1.1% to +2.8%"
+            "low": 1.2,
+            "high": 2.9,
+            "direction": "-",
+            "text": "-1.2% to -2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Indian equity markets have been rallying ahead of the Fed decision, lifting energy shares along with broader indices.",
+          "text": "Large-cap selloffs such as those seen in Reliance and other major companies suggest a risk-off sentiment that can pressure the energy sector.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
-            "direction": "+",
-            "text": "+1.1% to +2.8%"
+            "low": 1.2,
+            "high": 2.9,
+            "direction": "-",
+            "text": "-1.2% to -2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Brokerages, including Morgan Stanley, Goldman Sachs, and Jefferies, remain bullish on Reliance Industries, a key player in the energy space.",
+          "text": "The overall market weakness, driven by the rate hike, reduces investor appetite for cyclical sectors like energy, contributing to the bearish outlook.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
-            "direction": "+",
-            "text": "+1.1% to +2.8%"
+            "low": 1.2,
+            "high": 2.9,
+            "direction": "-",
+            "text": "-1.2% to -2.9%"
           }
         }
       ]
@@ -130,93 +130,123 @@
     {
       "sector": "Financials",
       "read": "Neutral",
-      "score": 58,
+      "score": 43,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Financials sector is buoyed by expectations of a US Fed rate hike, which historically has lifted Indian markets.",
+          "text": "The Financials sector is under pressure as the U.S. Federal Reserve\u2019s rate hike triggers a selloff in key financial stocks, dragging the broader market lower.",
           "forecast": {
             "low": 2.3,
-            "high": 5.8,
-            "direction": "+",
-            "text": "+2.3% to +5.8%"
+            "high": 5.7,
+            "direction": "-",
+            "text": "-2.3% to -5.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "FPI inflows hit a record high in November, with significant capital flowing into financial stocks.",
+          "text": "IT and Reliance stocks have fallen sharply following the Fed hike, pulling the sector down",
           "forecast": {
             "low": 2.3,
-            "high": 5.8,
-            "direction": "+",
-            "text": "+2.3% to +5.8%"
+            "high": 5.7,
+            "direction": "-",
+            "text": "-2.3% to -5.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "Sensex and Nifty rose sharply on gains in IT and banking shares, indicating sectoral strength.",
+          "text": "PSU bank stocks buck the trend but remain insufficient to offset the broader selloff",
           "forecast": {
             "low": 2.3,
-            "high": 5.8,
-            "direction": "+",
-            "text": "+2.3% to +5.8%"
+            "high": 5.7,
+            "direction": "-",
+            "text": "-2.3% to -5.7%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Foreign institutional investors are actively buying, indicating a potential short\u2011term support but not enough to reverse the bearish sentiment",
+          "forecast": {
+            "low": 2.3,
+            "high": 5.7,
+            "direction": "-",
+            "text": "-2.3% to -5.7%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Bullish",
-      "score": 62,
+      "read": "Neutral",
+      "score": 50,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Healthcare sector\u2019s bullish sentiment is primarily driven by the anticipation of a US Federal Reserve rate decision, which historically has spurred market optimism.",
+          "text": "The Healthcare sector is being weighed down by the recent U.S. Federal Reserve rate hike, which has triggered a broader sell\u2011off in Indian equities.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.1,
+            "low": 1.0,
+            "high": 2.5,
             "direction": "+",
-            "text": "+1.2% to +3.1%"
+            "text": "+1.0% to +2.5%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The Fed hike has led to a sharp decline in the Sensex and Nifty, impacting all sectors including Healthcare.",
+          "forecast": {
+            "low": 1.0,
+            "high": 2.5,
+            "direction": "+",
+            "text": "+1.0% to +2.5%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The sell\u2011off has been particularly pronounced in IT and large conglomerates, which are key drivers of market sentiment.",
+          "forecast": {
+            "low": 1.0,
+            "high": 2.5,
+            "direction": "+",
+            "text": "+1.0% to +2.5%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Foreign institutional investors have increased buying in the second session, indicating a potential counterbalance but not enough to offset the rate\u2011driven pressure.",
+          "forecast": {
+            "low": 1.0,
+            "high": 2.5,
+            "direction": "+",
+            "text": "+1.0% to +2.5%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Bullish",
-      "score": 65,
+      "read": "Bearish",
+      "score": 31,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "IT stocks are driving the Technology sector\u2019s bullish momentum",
+          "text": "Fed rate hike triggers a sell\u2011off in IT stocks, dragging the Technology sector lower.",
           "forecast": {
-            "low": 3.2,
-            "high": 7.8,
-            "direction": "+",
-            "text": "+3.2% to +7.8%"
+            "low": 3.4,
+            "high": 8.3,
+            "direction": "-",
+            "text": "-3.4% to -8.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Record FPI inflows in November attracted significant foreign capital to IT shares",
+          "text": "IT shares like HCL Tech and Reliance fall sharply as the Fed outlook weighs on market sentiment.",
           "forecast": {
-            "low": 3.2,
-            "high": 7.8,
-            "direction": "+",
-            "text": "+3.2% to +7.8%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Invesco\u2019s launch of a Nifty IT ETF on December 9 is likely to increase liquidity and investor interest in the sector",
-          "forecast": {
-            "low": 3.2,
-            "high": 7.8,
-            "direction": "+",
-            "text": "+3.2% to +7.8%"
+            "low": 3.4,
+            "high": 8.3,
+            "direction": "-",
+            "text": "-3.4% to -8.3%"
           }
         }
       ]

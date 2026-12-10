@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 19:53 UTC",
+  "updated_at": "2026-12-10 21:54 UTC",
   "market": "JP",
   "currency": "\u00a5",
   "companies": [
@@ -7,145 +7,145 @@
       "ticker": "7203",
       "name": "Toyota Motor",
       "sector": "Consumer Discretionary",
-      "price": 3368.0,
+      "price": 3373.0,
       "eps": 345.15,
-      "pe": 9.758077,
+      "pe": 9.772563,
       "fcf_per_share": -259.2223803279385,
       "ebitda_per_share": 507.4109918375712,
       "net_debt_per_share": 2468.745866201704,
-      "sentiment_index": 28.0,
+      "sentiment_index": 57.6,
       "sentiment_breakdown": {
-        "news": 28,
-        "macro": 28
+        "news": 54,
+        "macro": 63
       },
-      "base_fair_value": 3368.0,
-      "sentiment_adjusted_fair_value": 3145.71
+      "base_fair_value": 3373.0,
+      "sentiment_adjusted_fair_value": 3449.9
     },
     {
       "ticker": "6758",
       "name": "Sony Group",
       "sector": "Technology",
-      "price": 4200.0,
+      "price": 4118.0,
       "eps": 211.05,
-      "pe": 19.900497,
+      "pe": 19.511963,
       "fcf_per_share": 395.98910308099266,
       "ebitda_per_share": 395.57553950964785,
       "net_debt_per_share": 13.330144762008196,
-      "sentiment_index": 42.4,
+      "sentiment_index": 66.0,
       "sentiment_breakdown": {
-        "news": 52,
-        "macro": 28
+        "news": 68,
+        "macro": 63
       },
-      "base_fair_value": 4558.18,
-      "sentiment_adjusted_fair_value": 4454.25
+      "base_fair_value": 4533.43,
+      "sentiment_adjusted_fair_value": 4751.03
     },
     {
       "ticker": "9984",
       "name": "SoftBank Group",
       "sector": "Technology",
-      "price": 3300.0,
+      "price": 3458.0,
       "eps": 225.4,
-      "pe": 14.640639,
+      "pe": 15.341616,
       "fcf_per_share": -180.72352184709945,
       "ebitda_per_share": 79.88655771267804,
       "net_debt_per_share": 4612.336070224197,
-      "sentiment_index": 42.4,
+      "sentiment_index": 66.0,
       "sentiment_breakdown": {
-        "news": 52,
-        "macro": 28
+        "news": 68,
+        "macro": 63
       },
-      "base_fair_value": 3449.72,
-      "sentiment_adjusted_fair_value": 3371.07
+      "base_fair_value": 3458.0,
+      "sentiment_adjusted_fair_value": 3623.98
     },
     {
       "ticker": "8306",
       "name": "Mitsubishi UFJ",
       "sector": "Financials",
-      "price": 3167.0,
+      "price": 3184.0,
       "eps": 243.96,
-      "pe": 12.981636,
+      "pe": 13.051319,
       "fcf_per_share": null,
       "ebitda_per_share": null,
       "net_debt_per_share": -3500.55951597099,
-      "sentiment_index": 39.4,
+      "sentiment_index": 63.0,
       "sentiment_breakdown": {
-        "news": 47,
-        "macro": 28
+        "news": 63,
+        "macro": 63
       },
-      "base_fair_value": 3167.0,
-      "sentiment_adjusted_fair_value": 3066.29
+      "base_fair_value": 3184.0,
+      "sentiment_adjusted_fair_value": 3308.18
     },
     {
       "ticker": "9432",
       "name": "NTT",
       "sector": "Technology",
-      "price": 175.7,
+      "price": 174.9,
       "eps": 11.48,
-      "pe": 15.304878,
+      "pe": 15.235191,
       "fcf_per_share": 104.51727685120665,
       "ebitda_per_share": 42.351839171544626,
       "net_debt_per_share": 205.12579829059783,
-      "sentiment_index": 42.4,
+      "sentiment_index": 66.0,
       "sentiment_breakdown": {
-        "news": 52,
-        "macro": 28
+        "news": 68,
+        "macro": 63
       },
-      "base_fair_value": 689.94,
-      "sentiment_adjusted_fair_value": 674.21
+      "base_fair_value": 687.16,
+      "sentiment_adjusted_fair_value": 720.14
     },
     {
       "ticker": "4502",
       "name": "Takeda Pharma",
       "sector": "Healthcare",
-      "price": 7224.0,
+      "price": 7207.0,
       "eps": 22.32,
-      "pe": 323.6559,
+      "pe": 322.89426,
       "fcf_per_share": 426.5408038527069,
       "ebitda_per_share": 855.3776359432424,
       "net_debt_per_share": 3091.7320727938127,
-      "sentiment_index": 41.2,
+      "sentiment_index": 55.2,
       "sentiment_breakdown": {
         "news": 50,
-        "macro": 28
+        "macro": 63
       },
       "base_fair_value": 6726.22,
-      "sentiment_adjusted_fair_value": 6548.65
+      "sentiment_adjusted_fair_value": 6831.15
     },
     {
       "ticker": "6501",
       "name": "Hitachi",
       "sector": "Industrials",
-      "price": 5562.0,
+      "price": 5593.0,
       "eps": 166.18,
-      "pe": 33.469734,
+      "pe": 33.656277,
       "fcf_per_share": 236.43976999761895,
       "ebitda_per_share": 414.5906716009604,
       "net_debt_per_share": -211.65481585056745,
-      "sentiment_index": 45.4,
+      "sentiment_index": 55.2,
       "sentiment_breakdown": {
-        "news": 57,
-        "macro": 28
+        "news": 50,
+        "macro": 63
       },
       "base_fair_value": 3728.47,
-      "sentiment_adjusted_fair_value": 3677.02
+      "sentiment_adjusted_fair_value": 3786.63
     },
     {
       "ticker": "8058",
       "name": "Mitsubishi Corp",
       "sector": "Energy",
-      "price": 5250.0,
+      "price": 5282.0,
       "eps": 286.65,
-      "pe": 18.31502,
+      "pe": 18.426653,
       "fcf_per_share": 167.87656731100418,
       "ebitda_per_share": 268.8372227863573,
       "net_debt_per_share": 1380.457182121788,
-      "sentiment_index": 50.8,
+      "sentiment_index": 55.2,
       "sentiment_breakdown": {
-        "news": 66,
-        "macro": 28
+        "news": 50,
+        "macro": 63
       },
       "base_fair_value": 2647.28,
-      "sentiment_adjusted_fair_value": 2653.63
+      "sentiment_adjusted_fair_value": 2688.58
     }
   ]
 }

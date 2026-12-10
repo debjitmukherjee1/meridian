@@ -1,42 +1,42 @@
 {
-  "updated_at": "2026-12-09 19:53 UTC",
+  "updated_at": "2026-12-10 21:54 UTC",
   "market": "JP",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
-      "read": "Bearish",
-      "score": 28,
+      "read": "Neutral",
+      "score": 58,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Discretionary sector is being weighed down by a rates event, leading to a bearish sentiment.",
+          "text": "The Consumer Discretionary sector is bullish because the recent Fed rate hike has lifted Japanese consumer stocks such as SoftBank Group and Fast Retailing, driving the Nikkei higher.",
           "forecast": {
-            "low": 2.9,
-            "high": 6.5,
-            "direction": "-",
-            "text": "-2.9% to -6.5%"
+            "low": 2.3,
+            "high": 5.2,
+            "direction": "+",
+            "text": "+2.3% to +5.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japanese chip shares are sliding, contributing to broader market weakness.",
+          "text": "SoftBank Group and Fast Retailing accounted for half the Nikkei\u2019s 0.77% gain after the Fed hike.",
           "forecast": {
-            "low": 2.9,
-            "high": 6.5,
-            "direction": "-",
-            "text": "-2.9% to -6.5%"
+            "low": 2.3,
+            "high": 5.2,
+            "direction": "+",
+            "text": "+2.3% to +5.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Concerns over the quality of American-made vehicles in Japan are adding to investor caution.",
+          "text": "The Nikkei\u2019s 0.77% rise shows that technology weakness is being offset by global demand for consumer goods.",
           "forecast": {
-            "low": 2.9,
-            "high": 6.5,
-            "direction": "-",
-            "text": "-2.9% to -6.5%"
+            "low": 2.3,
+            "high": 5.2,
+            "direction": "+",
+            "text": "+2.3% to +5.2%"
           }
         }
       ]
@@ -44,85 +44,55 @@
     {
       "sector": "Energy",
       "read": "Neutral",
-      "score": 51,
+      "score": 55,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Easing U.S. yields ahead of the Fed\u2019s next meeting are the primary driver behind the Energy sector\u2019s mixed sentiment.",
+          "text": "No direct impact on the Energy sector is evident from the provided headlines.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.5,
+            "low": 1.1,
+            "high": 2.8,
             "direction": "+",
-            "text": "+1.0% to +2.5%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The decline in Japanese chip shares, which are heavily weighted in the Nikkei, is contributing to broader market volatility.",
-          "forecast": {
-            "low": 1.0,
-            "high": 2.5,
-            "direction": "+",
-            "text": "+1.0% to +2.5%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Electronics makers and trading houses dragging the Nikkei lower, adding to uncertainty for energy-related equities.",
-          "forecast": {
-            "low": 1.0,
-            "high": 2.5,
-            "direction": "+",
-            "text": "+1.0% to +2.5%"
+            "text": "+1.1% to +2.8%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Bearish",
-      "score": 39,
+      "read": "Bullish",
+      "score": 63,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Financials sector is pressured by easing U.S. yields ahead of the Fed, dampening bank profitability expectations.",
+          "text": "The Financials sector is buoyed by the Federal Reserve\u2019s rate hike, which has lifted Japanese equity markets and supported financial\u2011sector stocks.",
           "forecast": {
-            "low": 2.4,
-            "high": 6.1,
-            "direction": "-",
-            "text": "-2.4% to -6.1%"
+            "low": 2.5,
+            "high": 6.3,
+            "direction": "+",
+            "text": "+2.5% to +6.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japan bank lending held steady, missing forecasts, indicating limited credit growth support for banks.",
+          "text": "Japanese Nikkei gains 0.77% after the Fed rate hike, reflecting positive sentiment toward financials.",
           "forecast": {
-            "low": 2.4,
-            "high": 6.1,
-            "direction": "-",
-            "text": "-2.4% to -6.1%"
+            "low": 2.5,
+            "high": 6.3,
+            "direction": "+",
+            "text": "+2.5% to +6.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Chip shares in Japan slid, weighing on the broader market and reducing demand for financial services.",
+          "text": "SoftBank and chip stocks shrugged off the rate hike, indicating resilience in technology\u2011related financial holdings.",
           "forecast": {
-            "low": 2.4,
-            "high": 6.1,
-            "direction": "-",
-            "text": "-2.4% to -6.1%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Nikkei 225 fell 1.10% as chip shares declined, reflecting broader market weakness that can impact financial sector earnings.",
-          "forecast": {
-            "low": 2.4,
-            "high": 6.1,
-            "direction": "-",
-            "text": "-2.4% to -6.1%"
+            "low": 2.5,
+            "high": 6.3,
+            "direction": "+",
+            "text": "+2.5% to +6.3%"
           }
         }
       ]
@@ -130,17 +100,17 @@
     {
       "sector": "Healthcare",
       "read": "Neutral",
-      "score": 41,
+      "score": 55,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Healthcare sector remains bearish, primarily due to the anticipated rates event and lack of sector-specific positive catalysts.",
+          "text": "The Healthcare sector remains bullish due to the positive impact of the recent rates event.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.9,
-            "direction": "-",
-            "text": "-1.2% to -2.9%"
+            "low": 1.1,
+            "high": 2.8,
+            "direction": "+",
+            "text": "+1.1% to +2.8%"
           }
         }
       ]
@@ -148,85 +118,85 @@
     {
       "sector": "Industrials",
       "read": "Neutral",
-      "score": 45,
+      "score": 55,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Higher interest rates are weighing on the Industrials sector, dampening demand for capital goods and infrastructure projects.",
+          "text": "The Industrials sector is buoyed by a positive reaction to the recent Fed rate hike, reflected in gains across key Japanese industrial stocks.",
           "forecast": {
             "low": 1.7,
             "high": 3.9,
-            "direction": "-",
-            "text": "-1.7% to -3.9%"
+            "direction": "+",
+            "text": "+1.7% to +3.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japanese industrial stocks fell as chipmaker shares slid, reflecting broader sector weakness.",
+          "text": "SoftBank Group and Fast Retailing contributed half of the Nikkei\u2019s 0.77% rise, underscoring the strength of large industrial players.",
           "forecast": {
             "low": 1.7,
             "high": 3.9,
-            "direction": "-",
-            "text": "-1.7% to -3.9%"
+            "direction": "+",
+            "text": "+1.7% to +3.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Nikkei 225 declined over 1% amid concerns over AI semiconductor competition, signaling a sell\u2011off in technology\u2011related industrials.",
+          "text": "Chip stocks in Japan shrugged off the Fed rate hike, helping lift the Nikkei and supporting industrial sentiment.",
           "forecast": {
             "low": 1.7,
             "high": 3.9,
-            "direction": "-",
-            "text": "-1.7% to -3.9%"
+            "direction": "+",
+            "text": "+1.7% to +3.9%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Mitsubishi Heavy Industries\u2019 stock activity indicates continued investor interest in heavy industrial firms amid the broader market rally.",
+          "forecast": {
+            "low": 1.7,
+            "high": 3.9,
+            "direction": "+",
+            "text": "+1.7% to +3.9%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Neutral",
-      "score": 42,
+      "read": "Bullish",
+      "score": 66,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Technology sector is bearish mainly due to expectations of a Fed rate event.",
+          "text": "Technology stocks in Japan have shown resilience to the Fed rate hike, with SoftBank and chip stocks driving gains.",
           "forecast": {
-            "low": 2.9,
-            "high": 7.0,
-            "direction": "-",
-            "text": "-2.9% to -7.0%"
+            "low": 3.3,
+            "high": 7.9,
+            "direction": "+",
+            "text": "+3.3% to +7.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Chipmaker shares in Japan fell, dragging down the Nikkei and weighing on technology stocks.",
+          "text": "SoftBank and chip stocks shrugged off the Fed rate hike, contributing to a 0.77% rise in the Nikkei 225.",
           "forecast": {
-            "low": 2.9,
-            "high": 7.0,
-            "direction": "-",
-            "text": "-2.9% to -7.0%"
+            "low": 3.3,
+            "high": 7.9,
+            "direction": "+",
+            "text": "+3.3% to +7.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Concerns over China\u2019s AI semiconductor policy added further pressure on technology shares.",
+          "text": "Global demand has helped offset technology weakness, balancing the sector\u2019s performance.",
           "forecast": {
-            "low": 2.9,
-            "high": 7.0,
-            "direction": "-",
-            "text": "-2.9% to -7.0%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "SoftBank\u2019s rebound was offset by broader sector weakness, indicating a complex mix of short\u2011term relief and long\u2011term uncertainty.",
-          "forecast": {
-            "low": 2.9,
-            "high": 7.0,
-            "direction": "-",
-            "text": "-2.9% to -7.0%"
+            "low": 3.3,
+            "high": 7.9,
+            "direction": "+",
+            "text": "+3.3% to +7.9%"
           }
         }
       ]
