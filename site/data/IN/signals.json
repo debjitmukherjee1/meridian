@@ -1,80 +1,100 @@
 {
-  "updated_at": "2026-12-10 21:54 UTC",
+  "updated_at": "2026-12-11 22:47 UTC",
   "market": "IN",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
-      "read": "Bearish",
-      "score": 39,
+      "read": "Bullish",
+      "score": 70,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Discretionary sector is being dragged lower by the recent U.S. Federal Reserve rate hike, which has triggered a selloff in key consumer discretionary names such as Reliance and IT stocks.",
+          "text": "Consumer discretionary stocks in India are rising, led by a strong rally in auto shares.",
           "forecast": {
-            "low": 2.4,
-            "high": 5.5,
-            "direction": "-",
-            "text": "-2.4% to -5.5%"
+            "low": 2.8,
+            "high": 6.3,
+            "direction": "+",
+            "text": "+2.8% to +6.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "The Fed hike has led to a sharp decline in the Sensex, with IT and Reliance stocks falling significantly.",
+          "text": "Auto stocks are the primary driver of the sector\u2019s gains.",
           "forecast": {
-            "low": 2.4,
-            "high": 5.5,
-            "direction": "-",
-            "text": "-2.4% to -5.5%"
+            "low": 2.8,
+            "high": 6.3,
+            "direction": "+",
+            "text": "+2.8% to +6.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "The broader market reaction to the rate increase has weighed on consumer discretionary shares, contributing to the sector\u2019s bearish sentiment.",
+          "text": "Falling crude prices and a stronger rupee are boosting investor sentiment.",
           "forecast": {
-            "low": 2.4,
-            "high": 5.5,
-            "direction": "-",
-            "text": "-2.4% to -5.5%"
+            "low": 2.8,
+            "high": 6.3,
+            "direction": "+",
+            "text": "+2.8% to +6.3%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The rally is supported by broader market recovery across IT and banking shares.",
+          "forecast": {
+            "low": 2.8,
+            "high": 6.3,
+            "direction": "+",
+            "text": "+2.8% to +6.3%"
           }
         }
       ]
     },
     {
       "sector": "Consumer Staples",
-      "read": "Bearish",
-      "score": 38,
+      "read": "Bullish",
+      "score": 61,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Staples sector is being pressured by a hawkish US Fed rate hike, which has triggered a broader selloff in Indian equities.",
+          "text": "The Consumer Staples sector is benefiting from the broader Indian market rally, which has lifted sentiment and driven a bullish outlook.",
           "forecast": {
             "low": 1.2,
-            "high": 2.5,
-            "direction": "-",
-            "text": "-1.2% to -2.5%"
+            "high": 2.4,
+            "direction": "+",
+            "text": "+1.2% to +2.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "The Fed hike has led to a 672\u2011point fall in the Sensex, indicating a market-wide retreat that includes staples stocks.",
+          "text": "The Sensex and Nifty have surged, indicating strong overall market momentum that lifts all sectors, including Consumer Staples.",
           "forecast": {
             "low": 1.2,
-            "high": 2.5,
-            "direction": "-",
-            "text": "-1.2% to -2.5%"
+            "high": 2.4,
+            "direction": "+",
+            "text": "+1.2% to +2.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Investor sentiment has weakened as the hawkish Fed outlook weighs on the market, contributing to the sector\u2019s bearish stance.",
+          "text": "The rally is supported by gains in auto and banking stocks, which tend to boost related consumer spending and confidence.",
           "forecast": {
             "low": 1.2,
-            "high": 2.5,
-            "direction": "-",
-            "text": "-1.2% to -2.5%"
+            "high": 2.4,
+            "direction": "+",
+            "text": "+1.2% to +2.4%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The recent recovery in the Indian stock market has improved investor sentiment, creating a favorable environment for defensive sectors like Consumer Staples.",
+          "forecast": {
+            "low": 1.2,
+            "high": 2.4,
+            "direction": "+",
+            "text": "+1.2% to +2.4%"
           }
         }
       ]
@@ -82,171 +102,161 @@
     {
       "sector": "Energy",
       "read": "Neutral",
-      "score": 41,
+      "score": 49,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Energy sector is bearish mainly because the recent U.S. Federal Reserve rate hike has triggered a broad market selloff, pulling down large-cap stocks including those in the energy space.",
+          "text": "Energy sector sentiment remains mixed as interest rate expectations weigh on demand outlook, while a recent gas migration dispute settlement by Reliance adds uncertainty to supply dynamics.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.9,
+            "low": 1.0,
+            "high": 2.5,
             "direction": "-",
-            "text": "-1.2% to -2.9%"
+            "text": "-1.0% to -2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "The Fed hike caused a significant drop in the Sensex and Nifty, indicating a market-wide pullback that likely affects energy shares as well.",
+          "text": "Reliance\u2019s settlement of the KG\u2011D6 gas migration dispute may influence future gas supply and pricing in the sector.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.9,
+            "low": 1.0,
+            "high": 2.5,
             "direction": "-",
-            "text": "-1.2% to -2.9%"
+            "text": "-1.0% to -2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Large-cap selloffs such as those seen in Reliance and other major companies suggest a risk-off sentiment that can pressure the energy sector.",
+          "text": "Expectations of rising interest rates dampen industrial demand for energy, contributing to sector volatility.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.9,
+            "low": 1.0,
+            "high": 2.5,
             "direction": "-",
-            "text": "-1.2% to -2.9%"
+            "text": "-1.0% to -2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "The overall market weakness, driven by the rate hike, reduces investor appetite for cyclical sectors like energy, contributing to the bearish outlook.",
+          "text": "Geopolitical developments highlighted in broader market news add to overall uncertainty affecting energy stocks.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.9,
+            "low": 1.0,
+            "high": 2.5,
             "direction": "-",
-            "text": "-1.2% to -2.9%"
+            "text": "-1.0% to -2.5%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Neutral",
-      "score": 43,
+      "read": "Bullish",
+      "score": 67,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Financials sector is under pressure as the U.S. Federal Reserve\u2019s rate hike triggers a selloff in key financial stocks, dragging the broader market lower.",
+          "text": "The Financials sector is buoyed by a strong market recovery, with banking shares driving significant gains.",
           "forecast": {
-            "low": 2.3,
-            "high": 5.7,
-            "direction": "-",
-            "text": "-2.3% to -5.7%"
+            "low": 2.7,
+            "high": 6.7,
+            "direction": "+",
+            "text": "+2.7% to +6.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "IT and Reliance stocks have fallen sharply following the Fed hike, pulling the sector down",
+          "text": "Auto stocks are leading the Sensex rally, contributing to the overall market upturn.",
           "forecast": {
-            "low": 2.3,
-            "high": 5.7,
-            "direction": "-",
-            "text": "-2.3% to -5.7%"
+            "low": 2.7,
+            "high": 6.7,
+            "direction": "+",
+            "text": "+2.7% to +6.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "PSU bank stocks buck the trend but remain insufficient to offset the broader selloff",
+          "text": "Buying in banking shares has helped the sector rally, reinforcing the bullish sentiment.",
           "forecast": {
-            "low": 2.3,
-            "high": 5.7,
-            "direction": "-",
-            "text": "-2.3% to -5.7%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Foreign institutional investors are actively buying, indicating a potential short\u2011term support but not enough to reverse the bearish sentiment",
-          "forecast": {
-            "low": 2.3,
-            "high": 5.7,
-            "direction": "-",
-            "text": "-2.3% to -5.7%"
+            "low": 2.7,
+            "high": 6.7,
+            "direction": "+",
+            "text": "+2.7% to +6.7%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Neutral",
-      "score": 50,
+      "read": "Bullish",
+      "score": 61,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Healthcare sector is being weighed down by the recent U.S. Federal Reserve rate hike, which has triggered a broader sell\u2011off in Indian equities.",
+          "text": "EU drug recommendations this month lift the Healthcare sector.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.5,
+            "low": 1.2,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.0% to +2.5%"
+            "text": "+1.2% to +3.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "The Fed hike has led to a sharp decline in the Sensex and Nifty, impacting all sectors including Healthcare.",
+          "text": "Regeneron, Moderna, and Merck are among the winners of the EU drug recommendations.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.5,
+            "low": 1.2,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.0% to +2.5%"
+            "text": "+1.2% to +3.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "The sell\u2011off has been particularly pronounced in IT and large conglomerates, which are key drivers of market sentiment.",
+          "text": "The positive outlook from these approvals is expected to strengthen earnings outlook for the sector.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.5,
+            "low": 1.2,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.0% to +2.5%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Foreign institutional investors have increased buying in the second session, indicating a potential counterbalance but not enough to offset the rate\u2011driven pressure.",
-          "forecast": {
-            "low": 1.0,
-            "high": 2.5,
-            "direction": "+",
-            "text": "+1.0% to +2.5%"
+            "text": "+1.2% to +3.0%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Bearish",
-      "score": 31,
+      "read": "Neutral",
+      "score": 60,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Fed rate hike triggers a sell\u2011off in IT stocks, dragging the Technology sector lower.",
+          "text": "The Technology sector is buoyed by robust buying in IT stocks, driving a strong rally in the Indian market.",
           "forecast": {
-            "low": 3.4,
-            "high": 8.3,
-            "direction": "-",
-            "text": "-3.4% to -8.3%"
+            "low": 3.0,
+            "high": 7.2,
+            "direction": "+",
+            "text": "+3.0% to +7.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "IT shares like HCL Tech and Reliance fall sharply as the Fed outlook weighs on market sentiment.",
+          "text": "Banking shares are also experiencing significant buying pressure, adding to the sector\u2019s momentum.",
           "forecast": {
-            "low": 3.4,
-            "high": 8.3,
-            "direction": "-",
-            "text": "-3.4% to -8.3%"
+            "low": 3.0,
+            "high": 7.2,
+            "direction": "+",
+            "text": "+3.0% to +7.2%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The overall market recovery, reflected in the Sensex\u2019s multi\u2011hundred point gains, underscores a favorable environment for technology equities.",
+          "forecast": {
+            "low": 3.0,
+            "high": 7.2,
+            "direction": "+",
+            "text": "+3.0% to +7.2%"
           }
         }
       ]

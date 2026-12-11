@@ -1,90 +1,70 @@
 {
-  "updated_at": "2026-12-10 21:54 UTC",
+  "updated_at": "2026-12-11 22:47 UTC",
   "market": "US",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
       "read": "Neutral",
-      "score": 42,
+      "score": 46,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Consumer Discretionary sentiment is weakened by heightened expectations of further rate hikes.",
+          "text": "Consumer Discretionary sentiment is dampened by upcoming rate-sensitive retail sales data and central bank policy decisions.",
           "forecast": {
-            "low": 2.3,
-            "high": 5.2,
+            "low": 2.2,
+            "high": 4.9,
             "direction": "-",
-            "text": "-2.3% to -5.2%"
+            "text": "-2.2% to -4.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Inflation concerns and rising interest rates are dampening consumer spending power.",
+          "text": "Upcoming U.S. retail sales figures are expected to influence consumer spending outlooks.",
           "forecast": {
-            "low": 2.3,
-            "high": 5.2,
+            "low": 2.2,
+            "high": 4.9,
             "direction": "-",
-            "text": "-2.3% to -5.2%"
+            "text": "-2.2% to -4.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "AI-related fears are adding volatility to tech and related discretionary stocks.",
+          "text": "Three major central bank decisions next week will shape expectations for future interest rates.",
           "forecast": {
-            "low": 2.3,
-            "high": 5.2,
+            "low": 2.2,
+            "high": 4.9,
             "direction": "-",
-            "text": "-2.3% to -5.2%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "July retail sales decline signals weaker demand for discretionary goods.",
-          "forecast": {
-            "low": 2.3,
-            "high": 5.2,
-            "direction": "-",
-            "text": "-2.3% to -5.2%"
+            "text": "-2.2% to -4.9%"
           }
         }
       ]
     },
     {
       "sector": "Consumer Staples",
-      "read": "Neutral",
-      "score": 42,
+      "read": "Bullish",
+      "score": 70,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Consumer Staples are bearish mainly because of heightened rate\u2011hike anxiety and persistent inflation concerns.",
+          "text": "Positive performance of BJ's Wholesale Club supports the Consumer Staples sector\u2019s bullish outlook.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.3,
-            "direction": "-",
-            "text": "-1.2% to -2.3%"
+            "low": 1.4,
+            "high": 2.8,
+            "direction": "+",
+            "text": "+1.4% to +2.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "Rate\u2011hike anxiety overshadows Wall Street, dampening demand for staples.",
+          "text": "The steady growth and strong sales at BJ's Wholesale Club reflect robust consumer demand for staple goods.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.3,
-            "direction": "-",
-            "text": "-1.2% to -2.3%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Investors fret over stubborn inflation, weighing on consumer spending.",
-          "forecast": {
-            "low": 1.2,
-            "high": 2.3,
-            "direction": "-",
-            "text": "-1.2% to -2.3%"
+            "low": 1.4,
+            "high": 2.8,
+            "direction": "+",
+            "text": "+1.4% to +2.8%"
           }
         }
       ]
@@ -92,181 +72,131 @@
     {
       "sector": "Energy",
       "read": "Neutral",
-      "score": 41,
+      "score": 44,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Energy sector is bearish mainly because Fed rate\u2011hike anxiety is dampening demand while a blockade in Iran is adding supply\u2011side pressure on oil prices.",
+          "text": "Oil prices drop, driving a bearish sentiment in the Energy sector",
           "forecast": {
-            "low": 1.2,
-            "high": 2.9,
+            "low": 1.1,
+            "high": 2.8,
             "direction": "-",
-            "text": "-1.2% to -2.9%"
+            "text": "-1.1% to -2.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "Fed rate\u2011hike anxiety is weighing on overall market sentiment, reducing demand for energy commodities.",
+          "text": "AI stocks stabilize, providing limited counterbalance to the sell\u2011off",
           "forecast": {
-            "low": 1.2,
-            "high": 2.9,
+            "low": 1.1,
+            "high": 2.8,
             "direction": "-",
-            "text": "-1.2% to -2.9%"
+            "text": "-1.1% to -2.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "The blockade of Iran is tightening supply routes, increasing oil price volatility and uncertainty for the sector.",
+          "text": "Wall Street halts a global sell\u2011off after oil prices drop, indicating temporary relief",
           "forecast": {
-            "low": 1.2,
-            "high": 2.9,
+            "low": 1.1,
+            "high": 2.8,
             "direction": "-",
-            "text": "-1.2% to -2.9%"
+            "text": "-1.1% to -2.8%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Bearish",
-      "score": 24,
+      "read": "Neutral",
+      "score": 54,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Financials sector is being pressured by concerns over higher interest rates and persistent inflation, which are dampening bank profitability and investor sentiment.",
+          "text": "The Financials sector is experiencing a mixed outlook largely driven by the recent rates event.",
           "forecast": {
-            "low": 3.0,
-            "high": 7.6,
-            "direction": "-",
-            "text": "-3.0% to -7.6%"
+            "low": 2.2,
+            "high": 5.4,
+            "direction": "+",
+            "text": "+2.2% to +5.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Bank stocks are selling off, dragging broader indices lower.",
+          "text": "Sector Update: Financial Stocks Decline Late Afternoon",
           "forecast": {
-            "low": 3.0,
-            "high": 7.6,
-            "direction": "-",
-            "text": "-3.0% to -7.6%"
+            "low": 2.2,
+            "high": 5.4,
+            "direction": "+",
+            "text": "+2.2% to +5.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Fed rate\u2011hike anxiety is dominating market discourse, outweighing positive earnings news.",
+          "text": "Sensex rises 765 pts, Nifty reclaims 25,900 on rally in auto, bank stocks",
           "forecast": {
-            "low": 3.0,
-            "high": 7.6,
-            "direction": "-",
-            "text": "-3.0% to -7.6%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Inflation remains stubborn, adding to uncertainty about future rate paths.",
-          "forecast": {
-            "low": 3.0,
-            "high": 7.6,
-            "direction": "-",
-            "text": "-3.0% to -7.6%"
+            "low": 2.2,
+            "high": 5.4,
+            "direction": "+",
+            "text": "+2.2% to +5.4%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Neutral",
-      "score": 44,
+      "read": "Bullish",
+      "score": 63,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Healthcare sector remains bearish as rate\u2011hike anxiety dominates market sentiment.",
+          "text": "Rising interest rates are boosting the Healthcare sector.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
-            "direction": "-",
-            "text": "-1.1% to -2.8%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Rate\u2011hike anxiety overshadows Wall Street, dampening investor confidence across sectors.",
-          "forecast": {
-            "low": 1.1,
-            "high": 2.8,
-            "direction": "-",
-            "text": "-1.1% to -2.8%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Persistent inflation concerns and rising interest rates weigh on equity valuations.",
-          "forecast": {
-            "low": 1.1,
-            "high": 2.8,
-            "direction": "-",
-            "text": "-1.1% to -2.8%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Despite individual company expansions, the broader sector sentiment is driven by macro\u2011economic uncertainty.",
-          "forecast": {
-            "low": 1.1,
-            "high": 2.8,
-            "direction": "-",
-            "text": "-1.1% to -2.8%"
+            "low": 1.3,
+            "high": 3.1,
+            "direction": "+",
+            "text": "+1.3% to +3.1%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Bearish",
-      "score": 34,
+      "read": "Neutral",
+      "score": 53,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Technology sector is bearish due to heightened concerns over rising interest rates and inflation, which have amplified fears around AI-related valuations.",
+          "text": "Oil price decline has dampened AI\u2011related sentiment, offsetting gains from Nvidia\u2019s rally.",
           "forecast": {
-            "low": 3.3,
-            "high": 7.9,
-            "direction": "-",
-            "text": "-3.3% to -7.9%"
+            "low": 2.7,
+            "high": 6.4,
+            "direction": "+",
+            "text": "+2.7% to +6.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "AI-related stocks have experienced sell-offs, with Nvidia and other AI names falling while some AI-focused companies like Anthropic see mixed performance.",
+          "text": "Oil prices drop, AI stocks stabilize following Wall Street sell-off",
           "forecast": {
-            "low": 3.3,
-            "high": 7.9,
-            "direction": "-",
-            "text": "-3.3% to -7.9%"
+            "low": 2.7,
+            "high": 6.4,
+            "direction": "+",
+            "text": "+2.7% to +6.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Inflationary pressures and expectations of further rate hikes have led to broader market declines, impacting technology indices.",
+          "text": "Tech Rout Calms as Nvidia Lifts Chip Stocks",
           "forecast": {
-            "low": 3.3,
-            "high": 7.9,
-            "direction": "-",
-            "text": "-3.3% to -7.9%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The sector\u2019s volatility is compounded by mixed earnings and funding concerns for AI firms, contributing to a complex risk environment.",
-          "forecast": {
-            "low": 3.3,
-            "high": 7.9,
-            "direction": "-",
-            "text": "-3.3% to -7.9%"
+            "low": 2.7,
+            "high": 6.4,
+            "direction": "+",
+            "text": "+2.7% to +6.4%"
           }
         }
       ]

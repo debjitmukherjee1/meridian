@@ -1,42 +1,42 @@
 {
-  "updated_at": "2026-12-10 21:54 UTC",
+  "updated_at": "2026-12-11 22:47 UTC",
   "market": "JP",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
       "read": "Neutral",
-      "score": 58,
+      "score": 51,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Discretionary sector is bullish because the recent Fed rate hike has lifted Japanese consumer stocks such as SoftBank Group and Fast Retailing, driving the Nikkei higher.",
+          "text": "The Consumer Discretionary sector is being weighed down by a sharp decline in oil prices, which dampens consumer spending and retail sales.",
           "forecast": {
-            "low": 2.3,
-            "high": 5.2,
+            "low": 2.0,
+            "high": 4.6,
             "direction": "+",
-            "text": "+2.3% to +5.2%"
+            "text": "+2.0% to +4.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "SoftBank Group and Fast Retailing accounted for half the Nikkei\u2019s 0.77% gain after the Fed hike.",
+          "text": "Japanese automakers\u2019 quality concerns and the joint takeover bid for Imperial Brands add uncertainty to the sector\u2019s outlook.",
           "forecast": {
-            "low": 2.3,
-            "high": 5.2,
+            "low": 2.0,
+            "high": 4.6,
             "direction": "+",
-            "text": "+2.3% to +5.2%"
+            "text": "+2.0% to +4.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "The Nikkei\u2019s 0.77% rise shows that technology weakness is being offset by global demand for consumer goods.",
+          "text": "The electrification push in Vietnam by Mitsubishi Outlander signals a shift in automotive demand that could reshape discretionary spending patterns.",
           "forecast": {
-            "low": 2.3,
-            "high": 5.2,
+            "low": 2.0,
+            "high": 4.6,
             "direction": "+",
-            "text": "+2.3% to +5.2%"
+            "text": "+2.0% to +4.6%"
           }
         }
       ]
@@ -44,55 +44,95 @@
     {
       "sector": "Energy",
       "read": "Neutral",
-      "score": 55,
+      "score": 47,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "No direct impact on the Energy sector is evident from the provided headlines.",
+          "text": "The Energy sector is mixed mainly because crude prices have slumped.",
           "forecast": {
             "low": 1.1,
-            "high": 2.8,
-            "direction": "+",
-            "text": "+1.1% to +2.8%"
+            "high": 2.7,
+            "direction": "-",
+            "text": "-1.1% to -2.7%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Oil prices fell after a power shift in Israel, dampening energy sentiment.",
+          "forecast": {
+            "low": 1.1,
+            "high": 2.7,
+            "direction": "-",
+            "text": "-1.1% to -2.7%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Nifty gains were offset by the decline in crude, reflecting broader market volatility.",
+          "forecast": {
+            "low": 1.1,
+            "high": 2.7,
+            "direction": "-",
+            "text": "-1.1% to -2.7%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Japan stocks closed lower, adding to the mixed outlook for the sector.",
+          "forecast": {
+            "low": 1.1,
+            "high": 2.7,
+            "direction": "-",
+            "text": "-1.1% to -2.7%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Bullish",
-      "score": 63,
+      "read": "Neutral",
+      "score": 50,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Financials sector is buoyed by the Federal Reserve\u2019s rate hike, which has lifted Japanese equity markets and supported financial\u2011sector stocks.",
+          "text": "Higher interest rates are likely to benefit Japanese bank stocks within the Financials sector.",
           "forecast": {
-            "low": 2.5,
-            "high": 6.3,
+            "low": 2.0,
+            "high": 5.0,
             "direction": "+",
-            "text": "+2.5% to +6.3%"
+            "text": "+2.0% to +5.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japanese Nikkei gains 0.77% after the Fed rate hike, reflecting positive sentiment toward financials.",
+          "text": "Oil prices have tumbled, contributing to a mixed market backdrop.",
           "forecast": {
-            "low": 2.5,
-            "high": 6.3,
+            "low": 2.0,
+            "high": 5.0,
             "direction": "+",
-            "text": "+2.5% to +6.3%"
+            "text": "+2.0% to +5.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "SoftBank and chip stocks shrugged off the rate hike, indicating resilience in technology\u2011related financial holdings.",
+          "text": "US markets are pointing higher, adding to the sector\u2019s mixed sentiment.",
           "forecast": {
-            "low": 2.5,
-            "high": 6.3,
+            "low": 2.0,
+            "high": 5.0,
             "direction": "+",
-            "text": "+2.5% to +6.3%"
+            "text": "+2.0% to +5.0%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The Nikkei 225 is down, reflecting broader market volatility.",
+          "forecast": {
+            "low": 2.0,
+            "high": 5.0,
+            "direction": "+",
+            "text": "+2.0% to +5.0%"
           }
         }
       ]
@@ -100,17 +140,47 @@
     {
       "sector": "Healthcare",
       "read": "Neutral",
-      "score": 55,
+      "score": 52,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Healthcare sector remains bullish due to the positive impact of the recent rates event.",
+          "text": "The Healthcare sector remains mixed, with a 52/100 sentiment largely influenced by the upcoming rates event, while a separate rally in Japanese pharma shares offers a counterbalancing lift.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
+            "low": 1.0,
+            "high": 2.6,
             "direction": "+",
-            "text": "+1.1% to +2.8%"
+            "text": "+1.0% to +2.6%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Japanese pharmaceutical stocks are rallying on new drug and pricing prospects, providing a sector\u2011specific upside.",
+          "forecast": {
+            "low": 1.0,
+            "high": 2.6,
+            "direction": "+",
+            "text": "+1.0% to +2.6%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The broader market\u2019s reaction to falling oil prices and geopolitical shifts is adding volatility to healthcare valuations.",
+          "forecast": {
+            "low": 1.0,
+            "high": 2.6,
+            "direction": "+",
+            "text": "+1.0% to +2.6%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The impending rates decision is the primary driver of the sector\u2019s overall mixed outlook.",
+          "forecast": {
+            "low": 1.0,
+            "high": 2.6,
+            "direction": "+",
+            "text": "+1.0% to +2.6%"
           }
         }
       ]
@@ -118,85 +188,95 @@
     {
       "sector": "Industrials",
       "read": "Neutral",
-      "score": 55,
+      "score": 46,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Industrials sector is buoyed by a positive reaction to the recent Fed rate hike, reflected in gains across key Japanese industrial stocks.",
+          "text": "The Industrials sector is being weighed down by a decline in oil prices, which dampens demand for industrial goods and services.",
           "forecast": {
-            "low": 1.7,
-            "high": 3.9,
-            "direction": "+",
-            "text": "+1.7% to +3.9%"
+            "low": 1.6,
+            "high": 3.8,
+            "direction": "-",
+            "text": "-1.6% to -3.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "SoftBank Group and Fast Retailing contributed half of the Nikkei\u2019s 0.77% rise, underscoring the strength of large industrial players.",
+          "text": "Nifty holds gains as crude slumps, indicating a broader impact of falling oil on industrial activity.",
           "forecast": {
-            "low": 1.7,
-            "high": 3.9,
-            "direction": "+",
-            "text": "+1.7% to +3.9%"
+            "low": 1.6,
+            "high": 3.8,
+            "direction": "-",
+            "text": "-1.6% to -3.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "Chip stocks in Japan shrugged off the Fed rate hike, helping lift the Nikkei and supporting industrial sentiment.",
+          "text": "Japan stocks lower at close of trade; Nikkei 225 down 3.81%, reflecting regional sensitivity to commodity price swings.",
           "forecast": {
-            "low": 1.7,
-            "high": 3.9,
-            "direction": "+",
-            "text": "+1.7% to +3.9%"
+            "low": 1.6,
+            "high": 3.8,
+            "direction": "-",
+            "text": "-1.6% to -3.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "Mitsubishi Heavy Industries\u2019 stock activity indicates continued investor interest in heavy industrial firms amid the broader market rally.",
+          "text": "US markets point higher as oil prices tumble after power shift in Israel, underscoring the link between oil movements and industrial sentiment.",
           "forecast": {
-            "low": 1.7,
-            "high": 3.9,
-            "direction": "+",
-            "text": "+1.7% to +3.9%"
+            "low": 1.6,
+            "high": 3.8,
+            "direction": "-",
+            "text": "-1.6% to -3.8%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Bullish",
-      "score": 66,
+      "read": "Neutral",
+      "score": 50,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Technology stocks in Japan have shown resilience to the Fed rate hike, with SoftBank and chip stocks driving gains.",
+          "text": "Technology sector remains flat as mixed global market sentiment offsets rate\u2011hike expectations.",
           "forecast": {
-            "low": 3.3,
-            "high": 7.9,
+            "low": 2.5,
+            "high": 6.0,
             "direction": "+",
-            "text": "+3.3% to +7.9%"
+            "text": "+2.5% to +6.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "SoftBank and chip stocks shrugged off the Fed rate hike, contributing to a 0.77% rise in the Nikkei 225.",
+          "text": "Oil prices tumble, lifting US markets but not enough to lift tech stocks",
           "forecast": {
-            "low": 3.3,
-            "high": 7.9,
+            "low": 2.5,
+            "high": 6.0,
             "direction": "+",
-            "text": "+3.3% to +7.9%"
+            "text": "+2.5% to +6.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Global demand has helped offset technology weakness, balancing the sector\u2019s performance.",
+          "text": "Nikkei gains 2% after Wall Street erases Fed rate\u2011hike losses, reflecting broader market uncertainty",
           "forecast": {
-            "low": 3.3,
-            "high": 7.9,
+            "low": 2.5,
+            "high": 6.0,
             "direction": "+",
-            "text": "+3.3% to +7.9%"
+            "text": "+2.5% to +6.0%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Global equity movements, including Nikkei and Nifty, show mixed sentiment, keeping tech exposure neutral",
+          "forecast": {
+            "low": 2.5,
+            "high": 6.0,
+            "direction": "+",
+            "text": "+2.5% to +6.0%"
           }
         }
       ]

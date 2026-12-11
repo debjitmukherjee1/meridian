@@ -1,78 +1,60 @@
 {
-  "updated_at": "2026-12-10 21:54 UTC",
+  "updated_at": "2026-12-11 22:47 UTC",
   "market": "JP",
   "items": [
     {
-      "title": "Chartbook: Chart JP Nikkei Update: Room to extend losses in the new year",
-      "source": "Continuum Economics",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX2JUTHRPcm5VNmZfQWFkb1dhNVBTeG83WmE1NE8tb2VlRV9DWjFqdjdmdnctTDJWZHM2NHNYa0NlSDBlVmRnMzB4dGlkU3JzZHJuUXJzTWwzdHZTVjBmQmYtSW5kdWVzV0tJbnl4aXlyQUVUbThQZVlyUVlzdVQ5NkFmSlM3d1k1dC1WWmx0aXpqZHFGY0VjcWxSajRBT3dqQnRzWTRNVXlCcS0xSXBtLVFn?oc=5",
-      "published": "2026-12-10 20:23 UTC",
+      "title": "Trade Setup for Today: Nifty Holds Gains as Crude Slumps; Nikkei Tumbles, Wall Street Mixed as of December 12, 2026",
+      "source": "scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUEU0Q3IwdDdld0FaSnlmN3U1Y3ZWUjFPcVE3ckViRC1OMXlQTzhZVHNvRXRKOWkyNTdOZHNWV3hYSVAzZTNhcC1xRjQtYTFpV1VmZmpRWHZ0OE5KbHhZY2RRVFE5ZlhwR1o5UU9MaVBUSVAtbk54T1FUeWtzcnFma2dNemI2UV9Zb3lVVHJFdmozdThQbDJ3S01tMFE3Z3NueVNtNmw5MkRRTVliQnFERElZTWtsY3JpeTN4bGUwLV9La2s1M2prVEVkYmV0RDMxRHZ2TGN4bVNBcjJ0RmNwRW16TkZSZlluSVJkcVp1UUU2clBrTGUzR1BlVlQ2NHZ5?oc=5",
+      "published": "2026-12-11 20:40 UTC",
+      "sector": "Market",
+      "tone": 0.0,
+      "note": "Mixed global market, Nikkei down but not decisive."
+    },
+    {
+      "title": "Why Did Japan's Stock Market Fall? The Answer Starts in the US",
+      "source": "BeInCrypto",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NWmZFay1xWF92T2RoUTB1SlE4VlNLeW9COWp5eXZVazhOdWJleDJhODFFRHZ2Q245c0Z2blU3ZFloUVJ1cXZEbFZfdVo0anMxQTA2Q21fNEppekdFbzRBTw?oc=5",
+      "published": "2026-12-11 19:00 UTC",
       "sector": "Market",
       "tone": -3.0,
-      "note": "Losses likely extend into new year, negative outlook."
+      "note": "Headline explains Japan\u2019s fall, signals bearish sentiment."
     },
     {
-      "title": "Nikkei 225 Closes 0.77% Higher After Fed Rate Hike",
-      "source": "ad-hoc-news.de",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcTN0SjZlbnQweUFfbFdtOGZYRkthcXJ0S1J5ejY3UGdyY1pJWTJoVXZCTWVmSW5FY0xnMnpqbzN4MUQ0Y0VUOUFZVkRvbllScW9OdVhfLUhPQ2ZTNG5TN1YzTGwxdUJ2b1loakhvLWlyNXlEZWs3dTJxSWlaYVlfM29zaXdjUmptMjVkVDBLYnhTVzZFUDBxMjI0ZzVlNzNyNnhweFpKS01uTlhfaFIwZ3VHN3hzakRUNVBB?oc=5",
-      "published": "2026-12-10 17:48 UTC",
-      "sector": "Market",
-      "tone": 3.0,
-      "note": "Fed hike boosts Nikkei, signals strength."
-    },
-    {
-      "title": "Japan's Nikkei Stock Average rises 459 yen to 59,814, stalling just short of 60,000 as SoftBank Group and Fast Retailing account for half the gain",
-      "source": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xNjNXOTh0T0RIM0ZpUU1ld3E1V3hObnRXblJBdGsxSHhnNEp2anFuYnlYQ2RCTi1nMDRBaGNXMHZOaEZxcndpNklLTE90VGpTR3luUUwzZkZKWHNqdHY5NmxXTUJFUng1WVlWVmZXaHBQa1dVUFE?oc=5",
-      "published": "2026-12-10 17:35 UTC",
-      "sector": "Market",
-      "tone": 4.0,
-      "note": "Nikkei near 60k, driven by SoftBank and Fast Retailing."
-    },
-    {
-      "title": "Japan\u2019s Nikkei Balances Technology Weakness Against Global Demand",
-      "source": "kalkine.ca",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR1ZYV0dQdDBXVnk0VlJKMTA2ZEl5Tjd2V0l0Sk1PeG1qalFqUC01Z3JXRXNibzJES3V5SjdLVW42TVp2SWpXUGxobTdpVGVqREgwUzlwMXg3Vml4cVJORXdIYk5fdHlfdHcxM3NaWjRpNmg0S21xUWtRQWtTTHBOb1dWZVRGTV9GZ3JINnV6TkJmZGhrTmtLQ2JudFJ2XzhnbFhz?oc=5",
-      "published": "2026-12-10 16:51 UTC",
+      "title": "OSE Nikkei 225 Futures (MAR7) Price Trend Today | Quotes & News",
+      "source": "Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPUUlwZzhXSkZmWjY4QlNxeVIwQlJXRnhyWm95cWdmTGF4WGZDeVptamxORVFSSnFVbDFfOHRHYXJjUnEwcTZjNEMtUTczdzJrVzVaRndFOTRHUG1mQUFEdkRsRm5HbGI3bHp0VUl3X1cyMVVpcGw5LXp1TTNwWXJDMF9Bb3BvdW9yY3d3RTRYTzk2MHQydWtfSFM1LWpPVWJoU2JTTjRoZHRsWXJiNERFRmVNbXZMSU4zNXBSYUtfNjlFUW1LeDlMSkd0SGRJOEIxSzNVODhxbXdpYXpmcnhjdHVaQkVXU1pUc3ptN1A2VWZtX2lJTDNKWXNJdkdSMHBodlRxQ3ItWHdwX21nMHhZeW4zREsxS2xXTEZWYV8xYU5lQjgz?oc=5",
+      "published": "2026-12-11 14:52 UTC",
       "sector": "Market",
       "tone": 0.0,
-      "note": "Tech weakness offset by global demand, neutral."
+      "note": "Futures trend neutral, no clear direction."
     },
     {
-      "title": "Nikkei 225 Gains 0.77% to 59,814.04 as SoftBank and Chip Stocks Shrug Off the Fed Rate Hike",
-      "source": "BBN Times",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdnltRFhVRl9yeUd1NjY3UEF5X3VmVHNaX1l4bnN5c0t5VGJudDlxUUlyRkp4eG1KTHItcGd5RXAyTENOSUkwZHJqLVZaNWNMYVVaTk9vUDlzcld6MXZuRWJJQTBvOVJYb2ZqUlZ0Z2J3OVFxbElockhxcDNIR1JkcjBpQ3JEUjJNR05XdkhfbllxRTN2Y0E1NVJYd000Q25jN3FFUWVFb1pBVFFuUU9XNzhCalk2WHZnLU4xdTc2ME92dkprUGQwdndB?oc=5",
-      "published": "2026-12-10 16:05 UTC",
+      "title": "US markets point higher as oil prices tumble after power shift in Israel",
+      "source": "\u5df4\u58eb\u7684\u5831",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcjBuTHMyXzN1WXlKX2I0U3RTcmZpc1c2cWZKdmx6ZkFKSHlHaHJOTktYbDdzRDRQYzBMbjA4enpzbkd6MnpWaC1fd19sUG14UkhwNHNjbGFMd1FrTTdVbTNzdldWQXNPNElsQlNSdFAzakVCMEI0SmZMeWNpdUdfd2RJbDA0NWRzOWI4aW95bmNUSmNBVklLZ3BuZ2VfczRZaGF2d21zZ0ROZ2t0dUVTdzVfRjlIQWE2SXR1V2x0SlIzUQ?oc=5",
+      "published": "2026-12-11 13:28 UTC",
       "sector": "Market",
-      "tone": 3.0,
-      "note": "SoftBank and chip stocks resist Fed hike, positive."
+      "tone": 0.0,
+      "note": "US market move unrelated to Japan."
     },
     {
-      "title": "Asian stocks steady as Nikkei gains 1.4%, Hang Seng slips on Nvidia leadership fallout",
-      "source": "investingLive",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX0tIcWlLM1hfYTdQTmxhWFNaZEozV2lnRkxXTVFwY2c0Q3FwV3AwUS03cy1tMEZpN2FCWG5BYWZkVGU2VU9ZeFcyYU1Hd2lDWXdrRHI3Zm5MQXhybmRHR09adW9zaDJxQWtvNFVyT0V0XzBSdmlDMWlHRDh3dFoybFdVdFFLdjBhZ0g1aTI2TzVRN3JzakU3cHZaMUR4ZURYUEtrMktBWWY5aFlYTTJXbFR1Yk9DY2NZWU40dHFrTlY2a1ZfR09SLVpPYw?oc=5",
-      "published": "2026-12-10 14:36 UTC",
+      "title": "Altria, Japan Tobacco plan joint takeover bid for UK's Imperial Brands, Nikkei Asia reports",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcFNseGRmWnoyZjBIaWFnZkhUdG5BZVBXOHM5VnNRZlhRdVl5TUFjcF8tMDY5Q0JQbjhraDllR0xrbkt5LXNpVU5aSEZyTzF1VHVNUmVHMzBkZndFQjdibW9hbVBVQy1GekJPUVFDSzJwcjV4RU85ZU42dVVOYmZvUVBVOGppNWVLbkpRUzkwTnBFa1FtaVM1WExZSDBJbHhRSV9jVU5XSmp4TWM0N0ptRVUxTGhSbVpkRlo4eUFKYUltdjVNa1RWRG9Zcmc?oc=5",
+      "published": "2026-12-11 13:02 UTC",
       "sector": "Market",
       "tone": 2.0,
-      "note": "Nikkei gains 1.4% amid regional steadiness, modest optimism."
+      "note": "Takeover bid may boost Japanese companies, slight bullish."
     },
     {
-      "title": "Sony Group Corporation (SONY) stock price, news, quote and history",
-      "source": "Yahoo Finance Singapore",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQRERCZ2pHdGNBVjZCYkRjWWhoamJJd0hBMU1HOEhudWg0cHA1WTdSbGV0ajdpbzhtaFB6ckk0d1I5cHJHQ1JqVFNWdm1iakhWeGc?oc=5",
-      "published": "2026-12-10 12:03 UTC",
-      "sector": "Technology",
-      "tone": 0.0,
-      "note": "Sony stock price news, no clear sentiment."
-    },
-    {
-      "title": "Sony Group Corporation (SONY) Stock Price, News, Quote & History",
-      "source": "Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HMG5lRkJCZTFlREF0TGhyRDFxVjZueERTN052NDZJMGd1MTlPOEFzWFdGRlViU2pKSnhMUENYUnMzd0RqNDB5a1F1bV9KemdEQ2c?oc=5",
-      "published": "2026-12-10 08:35 UTC",
-      "sector": "Technology",
-      "tone": 0.0,
-      "note": "Sony stock price update, neutral impact."
+      "title": "Japan stocks lower at close of trade; Nikkei 225 down 3.81%",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdllWN3lYRVdGSzJXS1JJNHZWMWRzY2d1b0JtandfMDZYcktzdXp1VVRZMTBNSnRubU45Y25ZT3RXVmtNZ3R6Q1ZPckVLa0g2cmN1ci1nTjVpMTJ6R00wVWdRVmcyRGFQWHVBVHo3ME1qRUZKUHRGYTAxeFAtamxtSTJkazhSeGhkWnBVbWlPbXVNM3dsWlpwUll3QzhIWWIxMjdJZzVTdThWUEJSOXdPb19JWQ?oc=5",
+      "published": "2026-12-11 13:01 UTC",
+      "sector": "Market",
+      "tone": -4.0,
+      "note": "Closing lower, strong bearish signal."
     },
     {
       "title": "Asian Markets Today: Kospi Jumps 4%, Nikkei Gains 2% After Wall Street Erases Fed Rate-Hike Losses",
@@ -80,17 +62,44 @@
       "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOWTZ3aWllS3huOF9Kel9DRzQ5MFdwTGxmTGpXOFdnNXdmVERwZFpyTG95eWgzakpDVWR1RndVNXlJSFNncENpSE5yU0VjNkZSOXYtNHVGV1djS01JUUVsQ2RDV3ZwYVVoY3k4eUd6RnBuWmVKcVEydGk2aDBhSXNuRkk4cVlqUUpsOW9HTFQ3TEUzV0pSZ19Cdy1sTEpXNTFzX0d1MTluNzVNRWRiVzJGWmZOUTdGVVlvZDZOeHozWjgxLWhkZHUzR3JXbjhJdmtjR3M5WWtrSGphc0VzS3NYSlFTMjdyWFh1NmZvaDNWeWdqeFhpb2tRRjJVV1gya1VSVFJkWnJyU2o2SWV0T1B1MjBrd9IBmwJBVV95cUxNRVRNRXFGbVdmSm9HalpEUVg4WVRPLWhoS1JKY0E5TVYtb21NTHZaSFppV1gwdFBLd1JvVV9qeENSVGJ0ZWlKbWh5ZU9aTkdqUkZpQ09sZUg0OGVocXNHamgxU0R5V0hXWElQcXFnZjVEM29uV0JtVEhUOTV5UE4ydGFEMjBGczQ5V0hya1YwNzZIZ1Z6UnI3OU1OOHRSRm9CODlpT2dReTRhMlNnT2tQekZodFRiSjZoM3lkdDl0VXJGMlY2bllvbTVldzJoblBEMHk5NF9tVzk5cExDY3pxTFJNZU13Qm92VDIxSmMyVjNSb1NJTTJuV21vQUlqeEVYREl3WTVjRjRuX3dtQy1JWHA4cFFwUlVaVDZj?oc=5",
       "published": "2026-12-10 01:02 UTC",
       "sector": "Technology",
-      "tone": 3.0,
-      "note": "Nikkei gains 2% after Fed losses, positive market momentum."
+      "tone": 2.0,
+      "note": "Positive market momentum suggests favorable environment for tech stocks."
     },
     {
-      "title": "SoftBank Shares Rebound 7.1% as Traders Cover Shorts, Even as Credit Gauges Flare",
-      "source": "ad-hoc-news.de",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdzhLaW9qV0FyNUdXcGFLcXlsOW1RUWhFYjg0REwwRlB6c2ltd0ZobmpPYjVONFpvejBLUGdocDJBcFNOMU40N2xXalY0UDdnVldtOU9IcmR5UU1HNmlBcGhsVnBfcWMwU2tsbHJ1TXpfRkpqVXR3d0xuTjRtczdJdkF6VGExM3c4N2xuSU5oazF2NGVhcS1nOWZRaHNxMjcyVFRUS3pJS1YtYTRJQ1ZjWm9HazRJeGVzd2c0SWxUT2lMam5nTTk4VmZjN1BwcTBObHV3TTBaX0xBWHZGY09PenJ2QU5UOWc0bllmZnRhTUc?oc=5",
-      "published": "2026-12-09 05:05 UTC",
-      "sector": "Technology",
-      "tone": 4.0,
-      "note": "SoftBank shares rebound 7.1%, strong tech sector confidence."
+      "title": "Why Japanese Bank Stocks Could Benefit Most From Higher Interest Rates",
+      "source": "Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOczgwejY0cTZTcmUxR0cyeUhoSTVTNFBZUDMtRTVSNGRIX3NKMG4xb3A0WDlXcW9BdmhObkRLTm81cGl2YVc1ZjA0Smo2bmhDRW1ocE5Db1NGMWtiSVlmRlBXX0JQZjJiRmlwRHpGMWlZNjF1ek1wZ25KSFJmMkcxRFdMTXg3ak8xb2FENWNqSFVTaDRVT3hqdnVaSkFnN284aHlZRjU5WmpZSmQ3ZEU4QUdGcVVpRkNFb0w3YkgxeDFRenh1YnFuQk1yMEZCWGdv?oc=5",
+      "published": "2026-12-11 04:26 UTC",
+      "sector": "Financials",
+      "tone": 2.0,
+      "note": "Higher rates boost bank earnings, supporting stock performance."
+    },
+    {
+      "title": "Toyota And Nissan Admit Their American-Made Vehicles Aren't Up To Japanese Standards",
+      "source": "Motor1.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdEVFcVlPcmRSSlJnRVkzMnJxUTBhNlVUTV9ZRUV3Z3dTX1pGaVExMGRUcHVBVXV1RWoxbnBiclA2Y3NBYlF2MkNTUnM0SHQ1S0hnQnBBM1JqMTc2WU9UYzU0VXZsamJEYnpfR050UWpoSjVrbWJVVTAzcWoyU0JZYVlYMDFvUQ?oc=5",
+      "published": "2026-12-11 17:10 UTC",
+      "sector": "Consumer Discretionary",
+      "tone": -3.0,
+      "note": "Toyota and Nissan admit quality issues, hurting brand perception."
+    },
+    {
+      "title": "The Mitsubishi Outlander completes the electrification picture of Japanese automobiles in Vietnam.",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLWluTkRvQmIyUk0zMkhYZWZHU2t4ZmlJVTQyVmZpN1FBVlprNDhnTGgwRmtSWVZNUUJzMFJpWnREQzBzeVlyc1QzbDQzQnZQU3lpNlZneTRibmpFZnJOLTdRcjhIeHJaZUNNTVlrQ0t1bVZ3RV8ya0ZyRmszeGpqbTJEQXBHNXhRQWEzUkJLX3BmaW9JdTdtb05LTkNvdnlPeFkyNjJIRkIzeTg?oc=5",
+      "published": "2026-12-11 05:36 UTC",
+      "sector": "Consumer Discretionary",
+      "tone": 0.0,
+      "note": "Mitsubishi Outlander electrification in Vietnam is neutral for Japan."
+    },
+    {
+      "title": "Honda names 49-year-old Mahito Shikama president as Mibe becomes chair",
+      "source": "MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdHFpUWt1X1hsNnhXTEVFOUxhTTlFSF96R1Z4U1pWYlJpMFdJOFhTcy1STkx6cHpLZzlUOEQyVkpqX3d4NjVJd2NDM1VFUFZUZHFZQXRyY1g2aXRhUWs5V1ptWlpzZk5ZdmhUUlFFdm1HQzllbEZrQVBPTzU0UkJKZzJ2UnNWSWg1Ym05NnY5WHZOeERmeGpJ?oc=5",
+      "published": "2026-12-10 12:26 UTC",
+      "sector": "Consumer Discretionary",
+      "tone": 2.0,
+      "note": "Honda appoints new president, signals fresh direction."
     },
     {
       "title": "Honda\u2019s new boss wants to restore \u2018youthfulness\u2019 at struggling automaker",
@@ -98,8 +107,8 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUVpZbmdPRndfZDM1ZFN1alBYVnMxMUtSTDVIZXRXMloxNFVBclFaY2RTSTBVRFB2LXozRmlRQ1B4UXNZTk1tZ0sxdG10c3E3TkNZNzFYQy1xWDh4WDJzZ3pXWF8wdV9VQWZ2N2hvck5wTUcxNm9wUHhCZUxQX2VaTFB1cDhPSFBkY0lPNG9CSkt1R1VHQy1TemlPUDZNbzA?oc=5",
       "published": "2026-12-10 06:15 UTC",
       "sector": "Consumer Discretionary",
-      "tone": 3.0,
-      "note": "New leadership signals fresh strategy and potential growth."
+      "tone": 2.0,
+      "note": "New boss aims to restore youthfulness, boosting innovation."
     },
     {
       "title": "Honda names veteran engineer Mahito Shikama as President",
@@ -108,7 +117,7 @@
       "published": "2026-12-10 03:42 UTC",
       "sector": "Consumer Discretionary",
       "tone": 2.0,
-      "note": "Veteran president may stabilize operations and boost confidence."
+      "note": "Veteran engineer as president suggests stability."
     },
     {
       "title": "Honda Names 49-Year-Old Shikama as CEO to Lead Software Push, China Turnaround",
@@ -117,88 +126,79 @@
       "published": "2026-12-10 02:05 UTC",
       "sector": "Consumer Discretionary",
       "tone": 3.0,
-      "note": "Young CEO focuses on software, aligning with future mobility trends."
+      "note": "CEO focuses on software push and China turnaround, strong growth prospects."
     },
     {
-      "title": "Honda names younger engineer as Mibe\u2019s successor",
-      "source": "Free Malaysia Today",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZExPaUtWRV9DUWZJZHNJUTdraFRLbW9EUVIzUi1LTV91QWwxejczSk5XZkZYVldJVXlBbjhxSkplbTJCNHgxbE9ncnBya3lqTU5wS0FfdWdCVkFmeGdDRXhoNXZ4THZGdmpEQkxEOU5qNk5FRWdYNFhhNGJuNlIyWjJ5c1JRSEhtWkxNdzRLV2VobGMwMV9hNzZWamZWODFWcU05ZkNLX0lBQkI3eFRtUExrVHZidDBRT1hBdUJPUm81LU5QMGRLdmRHQ0lGckQwdVNz?oc=5",
-      "published": "2026-12-10 01:31 UTC",
-      "sector": "Consumer Discretionary",
-      "tone": 2.0,
-      "note": "Succession plan shows continuity and internal talent development."
-    },
-    {
-      "title": "Ather & Other Indian Electric Two-Wheeler Makers Can Beat Japanese Automakers Globally!",
-      "source": "Cartoq",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMEtOWVJVNFliR2JmVi1BN1Q3bjZTRkRzRk1aT0NrbFRvcERxNS02VzRENmVCMHY4UnotX1BuWkJpSmFoSFgyY2pWYkp3QmFiSGx5LXlobXZUZFdJRjdiTk5lT3kyQWRIdXlrWUI5SUhIR0JqenEwenpuSGlZaUk3OWVEUndROTFtUmt0aTd6Q3lUeXVNUWRNeHln?oc=5",
-      "published": "2026-12-09 01:24 UTC",
-      "sector": "Consumer Discretionary",
-      "tone": -4.0,
-      "note": "Indian EVs threaten Japanese market share, indicating competitive pressure."
-    },
-    {
-      "title": "EU New Automotive Policy: Targeting China and Impacting Japan - Key Details & Implications",
-      "source": "36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02R1Q1UHBvekEwQllKcm05eUZTcTN5UEwySDczRnlNMC1EQUdaTmlfaXdvbHJ6NWNVQ2ZzcHNMR2x1bzYxaktCY0N3ZUxqMHZjeldZ?oc=5",
-      "published": "2026-12-09 01:12 UTC",
-      "sector": "Consumer Discretionary",
-      "tone": -3.0,
-      "note": "EU policy targeting China could restrict Japanese exports, dampening prospects."
-    },
-    {
-      "title": "Can GIFT Nifty become India's answer to Wall Street's round-the-clock trading revolution? Analysts weigh in",
-      "source": "Bing News",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b204e5191480bb1839a578c019743&url=https%3a%2f%2fwww.msn.com%2fen-in%2fmoney%2finvestment%2fcan-gift-nifty-become-india-s-answer-to-wall-street-s-round-the-clock-trading-revolution-analysts-weigh-in%2far-AA2jcNYj&c=10904041755492559623&mkt=en-us",
-      "published": "2026-12-09 03:58 UTC",
+      "title": "Japan Pharma Shares Seen Rallying on New Drugs, Pricing Hopes",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeF9hYTZLYmszb1E2eEVaanVOVXBSOF92SnlYaXVrMHlpSjZuQUxod01iVHQ0OG9SMGFud0J5UGtQeTJIejJxOFp4VmtDa3JPYmVBSVVVRFVzOXZyRHJVTzZYYlQzQWR1dzZkcXk3LUk4OThmYkxEcG56UE9vRXc2SGFrMDFraDl3clF4TnBfSkRndXpTYVVYbFp3OTBQZHNJcTNUZzJ1cDRyR3RFSHJ2cQ?oc=5",
+      "published": "2026-12-11 00:00 UTC",
       "sector": "Healthcare",
-      "tone": 0.0,
-      "note": "Headline unrelated to Healthcare sector."
+      "tone": 3.0,
+      "note": "New drugs and pricing optimism drive rally."
     },
     {
       "title": "Mitsubishi Heavy Industries, Ltd. (MHVYF) stock price, news, quote and history",
       "source": "Yahoo Finance UK",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2bG1mQmRyUUlZcVlYdVRvWXVGMW1WSU9QNloteVNiakdiNmlVMjV1dzFxNl9xWlVnOUVVc1dOSHRHQ1hWY2lZUzZtZEw0MXlpUWtr?oc=5",
-      "published": "2026-12-09 21:54 UTC",
+      "published": "2026-12-10 18:58 UTC",
       "sector": "Industrials",
       "tone": 0.0,
-      "note": "Stock price info, no bias."
+      "note": "Stock price info only, no sector impact."
+    },
+    {
+      "title": "Inpex (TSE:1605) Stock May Be Reasonable Despite Modest Dividend Growth",
+      "source": "Bing News",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c7e55b26e4653ae27bebddae91ffa&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2finpex-tse-1605-stock-may-161733924.html&c=18298205361629343311&mkt=en-us",
+      "published": "2026-12-11 08:17 UTC",
+      "sector": "Energy",
+      "tone": 3.0,
+      "note": "Inpex shows reasonable valuation with dividend growth."
+    },
+    {
+      "title": "Mitsubishi Gas Chemical Company (TSE:4182) Stock Looks Above Fair Value As 100% Five Year Run Continues",
+      "source": "Bing News",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c7e5443b147a2b58a8f86574170ef&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fmitsubishi-gas-chemical-company-tse-181650086.html&c=17480085182135664620&mkt=en-us",
+      "published": "2026-12-08 10:16 UTC",
+      "sector": "Energy",
+      "tone": 0.0,
+      "note": "Mitsubishi Gas Chemical not directly energy."
     },
     {
       "title": "Nikkei falls 1.1%, dragged by electronics makers, trading houses",
       "source": "Bing News",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b20559bf34a058b1838cfc4f002a3&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fnikkei-falls-11-dragged-by-electronics-makers-trading-houses%2far-AA2j4yko&c=5514026370929006365&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c7e543fcd4feaa495564af93300d4&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fnikkei-falls-11-dragged-by-electronics-makers-trading-houses%2far-AA2j4yko&c=5514026370929006365&mkt=en-us",
       "published": "2026-12-08 00:24 UTC",
       "sector": "Energy",
-      "tone": 0.0,
-      "note": "Not related to Energy sector."
+      "tone": -2.0,
+      "note": "Nikkei decline signals broader market weakness."
     },
     {
       "title": "Japanese trading house buys Gen Z wellness brand Kitsch",
       "source": "Bing News",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b20559bf34a058b1838cfc4f002a3&url=https%3a%2f%2fwww.ft.com%2fcontent%2fb4581536-da25-4b4d-aef3-615679100f40%3fsyn-25a6b1a6%3d1&c=9085540684497820764&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c7e543fcd4feaa495564af93300d4&url=https%3a%2f%2fwww.ft.com%2fcontent%2fb4581536-da25-4b4d-aef3-615679100f40%3fsyn-25a6b1a6%3d1&c=9085540684497820764&mkt=en-us",
       "published": "2026-12-07 06:01 UTC",
       "sector": "Energy",
       "tone": 0.0,
-      "note": "Not related to Energy sector."
+      "note": "Trading house wellness brand unrelated to energy."
     },
     {
       "title": "Japanese trading houses expand business for SDVs",
       "source": "Bing News",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b20559bf34a058b1838cfc4f002a3&url=https%3a%2f%2fwww3.nhk.or.jp%2fnhkworld%2fnews%2f20261207de87977%2f&c=15189141618928269583&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c7e543fcd4feaa495564af93300d4&url=https%3a%2f%2fwww3.nhk.or.jp%2fnhkworld%2fnews%2f20261207de87977%2f&c=15189141618928269583&mkt=en-us",
       "published": "2026-12-06 16:00 UTC",
       "sector": "Energy",
       "tone": 0.0,
-      "note": "Not related to Energy sector."
+      "note": "SDV expansion not energy\u2011specific."
     },
     {
       "title": "Mitsubishi Corporation (8058) | 11 Consecutive Years of Dividend Increases and a 1 Trillion Yen Share Buyback: Why It Can Be Called a \"Growing Dividend Stock\" Even with a 2.34% ...",
       "source": "Bing News",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b2054a1954601a961fc2e0d99d909&url=https%3a%2f%2fnote.com%2frich_ixia867%2fn%2fn571c785ef495%3fhl%3den&c=8450560519859510742&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c7e5443b147a2b58a8f86574170ef&url=https%3a%2f%2fnote.com%2frich_ixia867%2fn%2fn571c785ef495%3fhl%3den&c=8450560519859510742&mkt=en-us",
       "published": "2026-12-05 23:35 UTC",
       "sector": "Energy",
       "tone": 0.0,
-      "note": "Not related to Energy sector."
+      "note": "Mitsubishi Corp dividend focus not energy."
     }
   ]
 }
