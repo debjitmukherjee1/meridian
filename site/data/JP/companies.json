@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 22:47 UTC",
+  "updated_at": "2026-12-12 21:29 UTC",
   "market": "JP",
   "currency": "\u00a5",
   "companies": [
@@ -8,54 +8,54 @@
       "name": "Toyota Motor",
       "sector": "Consumer Discretionary",
       "price": 3365.0,
-      "eps": 344.33,
-      "pe": 9.772602,
-      "fcf_per_share": -259.2223803279385,
-      "ebitda_per_share": 507.4109918375712,
-      "net_debt_per_share": 2468.745866201704,
-      "sentiment_index": 51.4,
+      "eps": 345.15,
+      "pe": 9.749385,
+      "fcf_per_share": -259.2920054457848,
+      "ebitda_per_share": 507.54727848866406,
+      "net_debt_per_share": 2469.4089521653827,
+      "sentiment_index": 52.0,
       "sentiment_breakdown": {
-        "news": 59,
-        "macro": 40
+        "news": 50,
+        "macro": 55
       },
       "base_fair_value": 3365.0,
-      "sentiment_adjusted_fair_value": 3379.13
+      "sentiment_adjusted_fair_value": 3385.19
     },
     {
       "ticker": "6758",
       "name": "Sony Group",
       "sector": "Technology",
       "price": 4091.0,
-      "eps": 209.67,
-      "pe": 19.511614,
+      "eps": 211.05,
+      "pe": 19.384031,
       "fcf_per_share": 395.98910308099266,
       "ebitda_per_share": 395.57553950964785,
       "net_debt_per_share": 13.330144762008196,
-      "sentiment_index": 50.2,
+      "sentiment_index": 56.2,
       "sentiment_breakdown": {
         "news": 57,
-        "macro": 40
+        "macro": 55
       },
-      "base_fair_value": 4517.39,
-      "sentiment_adjusted_fair_value": 4520.1
+      "base_fair_value": 4521.84,
+      "sentiment_adjusted_fair_value": 4605.95
     },
     {
       "ticker": "9984",
       "name": "SoftBank Group",
       "sector": "Technology",
       "price": 3318.0,
-      "eps": 216.27,
-      "pe": 15.341933,
+      "eps": 225.4,
+      "pe": 14.720497,
       "fcf_per_share": -180.72352184709945,
       "ebitda_per_share": 79.88655771267804,
       "net_debt_per_share": 4612.336070224197,
-      "sentiment_index": 50.2,
+      "sentiment_index": 56.2,
       "sentiment_breakdown": {
         "news": 57,
-        "macro": 40
+        "macro": 55
       },
-      "base_fair_value": 3318.0,
-      "sentiment_adjusted_fair_value": 3319.99
+      "base_fair_value": 3449.72,
+      "sentiment_adjusted_fair_value": 3513.88
     },
     {
       "ticker": "8306",
@@ -66,14 +66,14 @@
       "pe": 12.706126,
       "fcf_per_share": null,
       "ebitda_per_share": null,
-      "net_debt_per_share": -3500.55951597099,
-      "sentiment_index": 50.2,
+      "net_debt_per_share": -3500.5606506081526,
+      "sentiment_index": 56.2,
       "sentiment_breakdown": {
         "news": 57,
-        "macro": 40
+        "macro": 55
       },
       "base_fair_value": 3059.0,
-      "sentiment_adjusted_fair_value": 3060.84
+      "sentiment_adjusted_fair_value": 3115.9
     },
     {
       "ticker": "9432",
@@ -85,31 +85,31 @@
       "fcf_per_share": 104.51727685120665,
       "ebitda_per_share": 42.351839171544626,
       "net_debt_per_share": 205.12579829059783,
-      "sentiment_index": 50.2,
+      "sentiment_index": 56.2,
       "sentiment_breakdown": {
         "news": 57,
-        "macro": 40
+        "macro": 55
       },
-      "base_fair_value": 686.19,
-      "sentiment_adjusted_fair_value": 686.6
+      "base_fair_value": 686.05,
+      "sentiment_adjusted_fair_value": 698.81
     },
     {
       "ticker": "4502",
       "name": "Takeda Pharma",
       "sector": "Healthcare",
       "price": 7102.0,
-      "eps": 21.99,
-      "pe": 322.965,
+      "eps": 22.32,
+      "pe": 318.18997,
       "fcf_per_share": 426.5408038527069,
       "ebitda_per_share": 855.3776359432424,
       "net_debt_per_share": 3091.7320727938127,
-      "sentiment_index": 52.0,
+      "sentiment_index": 56.2,
       "sentiment_breakdown": {
-        "news": 60,
-        "macro": 40
+        "news": 57,
+        "macro": 55
       },
       "base_fair_value": 6726.22,
-      "sentiment_adjusted_fair_value": 6766.58
+      "sentiment_adjusted_fair_value": 6851.33
     },
     {
       "ticker": "6501",
@@ -118,16 +118,16 @@
       "price": 5306.0,
       "eps": 166.18,
       "pe": 31.929235,
-      "fcf_per_share": 236.43976999761895,
-      "ebitda_per_share": 414.5906716009604,
-      "net_debt_per_share": -211.65481585056745,
-      "sentiment_index": 46.0,
+      "fcf_per_share": 236.86413376843686,
+      "ebitda_per_share": 415.33478186950055,
+      "net_debt_per_share": -212.0346954104529,
+      "sentiment_index": 56.8,
       "sentiment_breakdown": {
-        "news": 50,
-        "macro": 40
+        "news": 58,
+        "macro": 55
       },
-      "base_fair_value": 3728.47,
-      "sentiment_adjusted_fair_value": 3683.73
+      "base_fair_value": 3735.17,
+      "sentiment_adjusted_fair_value": 3811.37
     },
     {
       "ticker": "8058",
@@ -139,13 +139,13 @@
       "fcf_per_share": 167.87656731100418,
       "ebitda_per_share": 268.8372227863573,
       "net_debt_per_share": 1380.457182121788,
-      "sentiment_index": 47.2,
+      "sentiment_index": 53.2,
       "sentiment_breakdown": {
         "news": 52,
-        "macro": 40
+        "macro": 55
       },
       "base_fair_value": 2647.28,
-      "sentiment_adjusted_fair_value": 2625.04
+      "sentiment_adjusted_fair_value": 2672.69
     }
   ]
 }

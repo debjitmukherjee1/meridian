@@ -1,100 +1,90 @@
 {
-  "updated_at": "2026-12-11 22:47 UTC",
+  "updated_at": "2026-12-12 21:29 UTC",
   "market": "IN",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
       "read": "Bullish",
-      "score": 70,
+      "score": 67,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Consumer discretionary stocks in India are rising, led by a strong rally in auto shares.",
+          "text": "The Consumer Discretionary sector is buoyed by a rates event that has lifted sentiment.",
           "forecast": {
-            "low": 2.8,
-            "high": 6.3,
+            "low": 2.7,
+            "high": 6.0,
             "direction": "+",
-            "text": "+2.8% to +6.3%"
+            "text": "+2.7% to +6.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Auto stocks are the primary driver of the sector\u2019s gains.",
+          "text": "Indian stocks trade flat as US rate concerns offset relief from lower oil prices",
           "forecast": {
-            "low": 2.8,
-            "high": 6.3,
+            "low": 2.7,
+            "high": 6.0,
             "direction": "+",
-            "text": "+2.8% to +6.3%"
+            "text": "+2.7% to +6.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Falling crude prices and a stronger rupee are boosting investor sentiment.",
+          "text": "Delhi Electric Truck Policy: 3 auto stocks in focus as government announces 10\u2011year no\u2011entry exemption",
           "forecast": {
-            "low": 2.8,
-            "high": 6.3,
+            "low": 2.7,
+            "high": 6.0,
             "direction": "+",
-            "text": "+2.8% to +6.3%"
+            "text": "+2.7% to +6.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "The rally is supported by broader market recovery across IT and banking shares.",
+          "text": "Tata Motors share price movements reflect broader auto sector dynamics",
           "forecast": {
-            "low": 2.8,
-            "high": 6.3,
+            "low": 2.7,
+            "high": 6.0,
             "direction": "+",
-            "text": "+2.8% to +6.3%"
+            "text": "+2.7% to +6.0%"
           }
         }
       ]
     },
     {
       "sector": "Consumer Staples",
-      "read": "Bullish",
-      "score": 61,
+      "read": "Neutral",
+      "score": 57,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Staples sector is benefiting from the broader Indian market rally, which has lifted sentiment and driven a bullish outlook.",
+          "text": "The Consumer Staples sector is benefiting from a bullish sentiment driven by expectations of a rates event.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.4,
+            "low": 1.1,
+            "high": 2.3,
             "direction": "+",
-            "text": "+1.2% to +2.4%"
+            "text": "+1.1% to +2.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "The Sensex and Nifty have surged, indicating strong overall market momentum that lifts all sectors, including Consumer Staples.",
+          "text": "Inflation data is in focus next week, which could influence rate expectations.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.4,
+            "low": 1.1,
+            "high": 2.3,
             "direction": "+",
-            "text": "+1.2% to +2.4%"
+            "text": "+1.1% to +2.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "The rally is supported by gains in auto and banking stocks, which tend to boost related consumer spending and confidence.",
+          "text": "US rate concerns are offsetting relief from lower oil prices, supporting domestic buying in India.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.4,
+            "low": 1.1,
+            "high": 2.3,
             "direction": "+",
-            "text": "+1.2% to +2.4%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The recent recovery in the Indian stock market has improved investor sentiment, creating a favorable environment for defensive sectors like Consumer Staples.",
-          "forecast": {
-            "low": 1.2,
-            "high": 2.4,
-            "direction": "+",
-            "text": "+1.2% to +2.4%"
+            "text": "+1.1% to +2.3%"
           }
         }
       ]
@@ -102,161 +92,151 @@
     {
       "sector": "Energy",
       "read": "Neutral",
-      "score": 49,
+      "score": 58,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Energy sector sentiment remains mixed as interest rate expectations weigh on demand outlook, while a recent gas migration dispute settlement by Reliance adds uncertainty to supply dynamics.",
+          "text": "The Energy sector\u2019s bullish sentiment is primarily driven by the recent rates event.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.5,
-            "direction": "-",
-            "text": "-1.0% to -2.5%"
+            "low": 1.2,
+            "high": 2.9,
+            "direction": "+",
+            "text": "+1.2% to +2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Reliance\u2019s settlement of the KG\u2011D6 gas migration dispute may influence future gas supply and pricing in the sector.",
+          "text": "US rate concerns are offsetting the relief from lower oil prices, keeping energy demand stable.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.5,
-            "direction": "-",
-            "text": "-1.0% to -2.5%"
+            "low": 1.2,
+            "high": 2.9,
+            "direction": "+",
+            "text": "+1.2% to +2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Expectations of rising interest rates dampen industrial demand for energy, contributing to sector volatility.",
+          "text": "Global equity markets are under pressure, yet Indian markets remain firm, supporting domestic energy investment.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.5,
-            "direction": "-",
-            "text": "-1.0% to -2.5%"
+            "low": 1.2,
+            "high": 2.9,
+            "direction": "+",
+            "text": "+1.2% to +2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Geopolitical developments highlighted in broader market news add to overall uncertainty affecting energy stocks.",
+          "text": "Large\u2011cap stocks are outperforming, which includes key energy players, reinforcing the sector\u2019s positive outlook.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.5,
-            "direction": "-",
-            "text": "-1.0% to -2.5%"
+            "low": 1.2,
+            "high": 2.9,
+            "direction": "+",
+            "text": "+1.2% to +2.9%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Bullish",
-      "score": 67,
+      "read": "Neutral",
+      "score": 55,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Financials sector is buoyed by a strong market recovery, with banking shares driving significant gains.",
+          "text": "The Financials sector is buoyed by a rates event, lifting sentiment to 55/100.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.7,
+            "low": 2.2,
+            "high": 5.5,
             "direction": "+",
-            "text": "+2.7% to +6.7%"
+            "text": "+2.2% to +5.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Auto stocks are leading the Sensex rally, contributing to the overall market upturn.",
+          "text": "US rate concerns offset relief from lower oil prices, supporting bank earnings outlook.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.7,
+            "low": 2.2,
+            "high": 5.5,
             "direction": "+",
-            "text": "+2.7% to +6.7%"
+            "text": "+2.2% to +5.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Buying in banking shares has helped the sector rally, reinforcing the bullish sentiment.",
+          "text": "Global equity markets under pressure but India holds firm on domestic buying, reinforcing sector resilience.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.7,
+            "low": 2.2,
+            "high": 5.5,
             "direction": "+",
-            "text": "+2.7% to +6.7%"
+            "text": "+2.2% to +5.5%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Large\u2011cap stocks outperform, indicating strength in key financial names.",
+          "forecast": {
+            "low": 2.2,
+            "high": 5.5,
+            "direction": "+",
+            "text": "+2.2% to +5.5%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Bullish",
-      "score": 61,
+      "read": "Neutral",
+      "score": 54,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "EU drug recommendations this month lift the Healthcare sector.",
+          "text": "No clear impact on the Healthcare sector is evident from the provided headlines.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.0,
+            "low": 1.1,
+            "high": 2.7,
             "direction": "+",
-            "text": "+1.2% to +3.0%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Regeneron, Moderna, and Merck are among the winners of the EU drug recommendations.",
-          "forecast": {
-            "low": 1.2,
-            "high": 3.0,
-            "direction": "+",
-            "text": "+1.2% to +3.0%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The positive outlook from these approvals is expected to strengthen earnings outlook for the sector.",
-          "forecast": {
-            "low": 1.2,
-            "high": 3.0,
-            "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "text": "+1.1% to +2.7%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Neutral",
-      "score": 60,
+      "read": "Bullish",
+      "score": 66,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Technology sector is buoyed by robust buying in IT stocks, driving a strong rally in the Indian market.",
+          "text": "IT stocks are driving the Technology sector\u2019s bullish momentum.",
           "forecast": {
-            "low": 3.0,
-            "high": 7.2,
+            "low": 3.3,
+            "high": 7.9,
             "direction": "+",
-            "text": "+3.0% to +7.2%"
+            "text": "+3.3% to +7.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Banking shares are also experiencing significant buying pressure, adding to the sector\u2019s momentum.",
+          "text": "Indian markets opened nearly 1% higher with IT stocks leading the rally.",
           "forecast": {
-            "low": 3.0,
-            "high": 7.2,
+            "low": 3.3,
+            "high": 7.9,
             "direction": "+",
-            "text": "+3.0% to +7.2%"
+            "text": "+3.3% to +7.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "The overall market recovery, reflected in the Sensex\u2019s multi\u2011hundred point gains, underscores a favorable environment for technology equities.",
+          "text": "Global equity markets are under pressure, but India\u2019s domestic buying remains firm, supporting tech exposure.",
           "forecast": {
-            "low": 3.0,
-            "high": 7.2,
+            "low": 3.3,
+            "high": 7.9,
             "direction": "+",
-            "text": "+3.0% to +7.2%"
+            "text": "+3.3% to +7.9%"
           }
         }
       ]
