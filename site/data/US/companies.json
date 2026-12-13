@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 21:29 UTC",
+  "updated_at": "2026-12-13 20:50 UTC",
   "market": "US",
   "currency": "$",
   "companies": [
@@ -13,13 +13,13 @@
       "fcf_per_share": 4.097401173333333,
       "ebitda_per_share": 10.136666794666667,
       "net_debt_per_share": -2.459083434666667,
-      "sentiment_index": 61.6,
+      "sentiment_index": 52.8,
       "sentiment_breakdown": {
-        "news": 64,
-        "macro": 58
+        "news": 44,
+        "macro": 66
       },
       "base_fair_value": 148.41,
-      "sentiment_adjusted_fair_value": 153.57
+      "sentiment_adjusted_fair_value": 149.66
     },
     {
       "ticker": "AAPL",
@@ -31,13 +31,13 @@
       "fcf_per_share": 7.270647738378173,
       "ebitda_per_share": 11.8004304652942,
       "net_debt_per_share": 2.598164379719439,
-      "sentiment_index": 61.6,
+      "sentiment_index": 52.8,
       "sentiment_breakdown": {
-        "news": 64,
-        "macro": 58
+        "news": 44,
+        "macro": 66
       },
       "base_fair_value": 169.88,
-      "sentiment_adjusted_fair_value": 175.79
+      "sentiment_adjusted_fair_value": 171.31
     },
     {
       "ticker": "MSFT",
@@ -49,13 +49,13 @@
       "fcf_per_share": 0.4031843005235611,
       "ebitda_per_share": 27.69803474009497,
       "net_debt_per_share": 9.348260080434262,
-      "sentiment_index": 61.6,
+      "sentiment_index": 52.8,
       "sentiment_breakdown": {
-        "news": 64,
-        "macro": 58
+        "news": 44,
+        "macro": 66
       },
       "base_fair_value": 295.39,
-      "sentiment_adjusted_fair_value": 305.67
+      "sentiment_adjusted_fair_value": 297.87
     },
     {
       "ticker": "JPM",
@@ -67,13 +67,13 @@
       "fcf_per_share": null,
       "ebitda_per_share": null,
       "net_debt_per_share": -96.49724381673013,
-      "sentiment_index": 37.0,
+      "sentiment_index": 52.2,
       "sentiment_breakdown": {
-        "news": 23,
-        "macro": 58
+        "news": 43,
+        "macro": 66
       },
       "base_fair_value": 566.91,
-      "sentiment_adjusted_fair_value": 544.8
+      "sentiment_adjusted_fair_value": 570.65
     },
     {
       "ticker": "V",
@@ -85,13 +85,13 @@
       "fcf_per_share": 12.178591148666456,
       "ebitda_per_share": 18.47969290255966,
       "net_debt_per_share": 5.149240765386511,
-      "sentiment_index": 37.0,
+      "sentiment_index": 52.2,
       "sentiment_breakdown": {
-        "news": 23,
-        "macro": 58
+        "news": 43,
+        "macro": 66
       },
       "base_fair_value": 242.51,
-      "sentiment_adjusted_fair_value": 233.05
+      "sentiment_adjusted_fair_value": 244.11
     },
     {
       "ticker": "XOM",
@@ -103,13 +103,13 @@
       "fcf_per_share": 6.942193300013134,
       "ebitda_per_share": 19.112466248236792,
       "net_debt_per_share": 5.416963833512385,
-      "sentiment_index": 53.2,
+      "sentiment_index": 65.4,
       "sentiment_breakdown": {
-        "news": 50,
-        "macro": 58
+        "news": 65,
+        "macro": 66
       },
       "base_fair_value": 109.47,
-      "sentiment_adjusted_fair_value": 110.52
+      "sentiment_adjusted_fair_value": 114.53
     },
     {
       "ticker": "AMZN",
@@ -121,13 +121,13 @@
       "fcf_per_share": -3.2119952961970375,
       "ebitda_per_share": 16.990349786801293,
       "net_debt_per_share": 17.628091822170763,
-      "sentiment_index": 57.4,
+      "sentiment_index": 56.4,
       "sentiment_breakdown": {
-        "news": 57,
-        "macro": 58
+        "news": 50,
+        "macro": 66
       },
       "base_fair_value": 252.39,
-      "sentiment_adjusted_fair_value": 257.99
+      "sentiment_adjusted_fair_value": 257.24
     },
     {
       "ticker": "KO",
@@ -139,13 +139,13 @@
       "fcf_per_share": 1.0109481465017964,
       "ebitda_per_share": 4.054950202396912,
       "net_debt_per_share": 6.016640022117099,
-      "sentiment_index": 67.0,
+      "sentiment_index": 68.4,
       "sentiment_breakdown": {
-        "news": 73,
-        "macro": 58
+        "news": 70,
+        "macro": 66
       },
       "base_fair_value": 15.94,
-      "sentiment_adjusted_fair_value": 16.75
+      "sentiment_adjusted_fair_value": 16.82
     },
     {
       "ticker": "PFE",
@@ -157,13 +157,13 @@
       "fcf_per_share": 2.2819883037865316,
       "ebitda_per_share": 4.375024716094763,
       "net_debt_per_share": 8.61934415537045,
-      "sentiment_index": 65.8,
+      "sentiment_index": 69.0,
       "sentiment_breakdown": {
         "news": 71,
-        "macro": 58
+        "macro": 66
       },
       "base_fair_value": 35.99,
-      "sentiment_adjusted_fair_value": 37.7
+      "sentiment_adjusted_fair_value": 38.04
     }
   ]
 }

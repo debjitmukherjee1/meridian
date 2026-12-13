@@ -1,52 +1,52 @@
 {
-  "updated_at": "2026-12-12 21:29 UTC",
+  "updated_at": "2026-12-13 20:50 UTC",
   "market": "UK",
-  "macro_theme": "Consumer demand signals dominate headlines",
+  "macro_theme": "Geopolitical conflict raises energy-sector risk",
   "signals": [
     {
       "sector": "Consumer Staples",
       "read": "Neutral",
-      "score": 54,
-      "event_type": "demand_shock",
+      "score": 52,
+      "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "Demand shock has led to mixed sentiment in the Consumer Staples sector, reflected in fluctuating performance across key stocks.",
+          "text": "Energy price declines are pulling the FTSE 100 lower, which in turn dampens the Consumer Staples sector\u2019s performance through index exposure.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.7,
+            "low": 1.0,
+            "high": 2.6,
             "direction": "+",
-            "text": "+1.1% to +2.7%"
+            "text": "+1.0% to +2.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Associated British Foods (ABF) is highlighted as a potential hidden opportunity amid FTSE 100 gains, suggesting selective upside within the sector.",
+          "text": "Oil price plummets are eroding energy stock valuations, dragging the broader market down",
           "forecast": {
-            "low": 1.1,
-            "high": 2.7,
+            "low": 1.0,
+            "high": 2.6,
             "direction": "+",
-            "text": "+1.1% to +2.7%"
+            "text": "+1.0% to +2.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Tesco\u2019s recent profit guidance raise indicates a possible shift in investor perception, potentially offsetting broader sector weakness.",
+          "text": "The FTSE 100\u2019s recent two\u2011week rally has snapped as energy and bank stocks fall, creating a negative backdrop for consumer staples",
           "forecast": {
-            "low": 1.1,
-            "high": 2.7,
+            "low": 1.0,
+            "high": 2.6,
             "direction": "+",
-            "text": "+1.1% to +2.7%"
+            "text": "+1.0% to +2.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Unilever reports profit growth while free cash flow falls, underscoring a complex earnings dynamic that may influence sector sentiment.",
+          "text": "Unilever\u2019s valuation remains fairly stable despite its 41% run, indicating limited upside for the sector in the current environment",
           "forecast": {
-            "low": 1.1,
-            "high": 2.7,
+            "low": 1.0,
+            "high": 2.6,
             "direction": "+",
-            "text": "+1.1% to +2.7%"
+            "text": "+1.0% to +2.6%"
           }
         }
       ]
@@ -54,27 +54,37 @@
     {
       "sector": "Energy",
       "read": "Bearish",
-      "score": 36,
-      "event_type": "demand_shock",
+      "score": 34,
+      "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "Oil prices falling to their lowest level since August is the primary driver of the Energy sector's bearish sentiment.",
+          "text": "Oil price collapse due to geopolitical tensions in Iran is dragging down energy stocks and pulling the FTSE 100 lower.",
           "forecast": {
-            "low": 3.2,
-            "high": 7.7,
+            "low": 5.3,
+            "high": 11.9,
             "direction": "-",
-            "text": "-3.2% to -7.7%"
+            "text": "-5.3% to -11.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Oil prices sink to lowest level since August",
+          "text": "Energy stocks are the main contributor to the recent FTSE 100 decline, as oil prices have fallen to their lowest level since August.",
           "forecast": {
-            "low": 3.2,
-            "high": 7.7,
+            "low": 5.3,
+            "high": 11.9,
             "direction": "-",
-            "text": "-3.2% to -7.7%"
+            "text": "-5.3% to -11.9%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The drop in oil prices is linked to hopes of de\u2011escalation in the Iran war, creating uncertainty for energy earnings.",
+          "forecast": {
+            "low": 5.3,
+            "high": 11.9,
+            "direction": "-",
+            "text": "-5.3% to -11.9%"
           }
         }
       ]
@@ -82,37 +92,27 @@
     {
       "sector": "Financials",
       "read": "Neutral",
-      "score": 55,
-      "event_type": "demand_shock",
+      "score": 54,
+      "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "FTSE 100\u2019s record milestone has lifted the Financials sector, boosting investor confidence and supporting higher valuations.",
+          "text": "The Financials sector is being weighed down by a sharp decline in energy stocks, which has dragged down the FTSE 100 and dampened bank shares.",
           "forecast": {
-            "low": 1.7,
-            "high": 3.9,
+            "low": 1.1,
+            "high": 3.2,
             "direction": "+",
-            "text": "+1.7% to +3.9%"
+            "text": "+1.1% to +3.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Share buybacks at Barclays (LSE:BARC) have improved its investment narrative, adding upside to the sector",
+          "text": "Energy stocks have fallen as oil prices plummet, pulling the FTSE 100 lower and affecting bank valuations.",
           "forecast": {
-            "low": 1.7,
-            "high": 3.9,
+            "low": 1.1,
+            "high": 3.2,
             "direction": "+",
-            "text": "+1.7% to +3.9%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The debate between Lion Finance and Prudential highlights growth opportunities within financial services, attracting capital",
-          "forecast": {
-            "low": 1.7,
-            "high": 3.9,
-            "direction": "+",
-            "text": "+1.7% to +3.9%"
+            "text": "+1.1% to +3.2%"
           }
         }
       ]
@@ -120,37 +120,37 @@
     {
       "sector": "Healthcare",
       "read": "Neutral",
-      "score": 57,
-      "event_type": "demand_shock",
+      "score": 59,
+      "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "Positive clinical trial data for AstraZeneca has lifted the Healthcare sector.",
+          "text": "AstraZeneca\u2019s near $10bn pharma swoop is the key driver behind the Healthcare sector\u2019s bullish sentiment.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.9,
+            "low": 0.6,
+            "high": 2.4,
             "direction": "+",
-            "text": "+1.1% to +2.9%"
+            "text": "+0.6% to +2.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Strong trial results for AstraZeneca are boosting investor confidence in the sector",
+          "text": "GSK senior executives\u2019 share acquisitions signal confidence in the sector\u2019s prospects.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.9,
+            "low": 0.6,
+            "high": 2.4,
             "direction": "+",
-            "text": "+1.1% to +2.9%"
+            "text": "+0.6% to +2.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "GSK\u2019s ongoing momentum challenges suggest a mixed outlook within the sector",
+          "text": "The FTSE 100\u2019s recent rally reflects broader market optimism that benefits Healthcare stocks.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.9,
+            "low": 0.6,
+            "high": 2.4,
             "direction": "+",
-            "text": "+1.1% to +2.9%"
+            "text": "+0.6% to +2.4%"
           }
         }
       ]
@@ -158,95 +158,55 @@
     {
       "sector": "Materials",
       "read": "Neutral",
-      "score": 52,
-      "event_type": "demand_shock",
+      "score": 46,
+      "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "Demand shock event has led to mixed sentiment in the Materials sector.",
+          "text": "The Materials sector is weighed down by a supply disruption at the New Caledonia nickel plant, while a significant investment in Rio\u202fTinto\u2019s Utah silver stream adds a contrasting upside.",
           "forecast": {
-            "low": 2.6,
-            "high": 5.7,
-            "direction": "+",
-            "text": "+2.6% to +5.7%"
+            "low": 3.2,
+            "high": 7.6,
+            "direction": "-",
+            "text": "-3.2% to -7.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Volatility in commodity prices is contributing to uncertainty.",
+          "text": "Glencore\u2019s ceding of its stake in the idled New Caledonia nickel plant signals a supply shortfall for nickel, a key material for the sector.",
           "forecast": {
-            "low": 2.6,
-            "high": 5.7,
-            "direction": "+",
-            "text": "+2.6% to +5.7%"
+            "low": 3.2,
+            "high": 7.6,
+            "direction": "-",
+            "text": "-3.2% to -7.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Bank of England rate hike expectations are weighing on investor confidence.",
+          "text": "Franco\u2011Nevada\u2019s $2.75\u202fbillion bet on Rio\u202fTinto\u2019s Utah silver stream injects bullish sentiment for silver, offsetting some of the negative impact.",
           "forecast": {
-            "low": 2.6,
-            "high": 5.7,
-            "direction": "+",
-            "text": "+2.6% to +5.7%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Overall market volatility is dampening demand outlook for materials.",
-          "forecast": {
-            "low": 2.6,
-            "high": 5.7,
-            "direction": "+",
-            "text": "+2.6% to +5.7%"
+            "low": 3.2,
+            "high": 7.6,
+            "direction": "-",
+            "text": "-3.2% to -7.6%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Bullish",
-      "score": 66,
-      "event_type": "demand_shock",
+      "read": "Neutral",
+      "score": 57,
+      "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "The Technology sector is buoyed by heightened investor interest in telecom stocks following a significant stake increase in Vodafone.",
+          "text": "The Technology sector is bullish due to a geopolitical supply event.",
           "forecast": {
-            "low": 2.6,
-            "high": 5.9,
+            "low": 1.1,
+            "high": 3.4,
             "direction": "+",
-            "text": "+2.6% to +5.9%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Vodafone\u2019s stake rise to over 20% of voting rights signals potential strategic shifts and investor confidence in the telecom space.",
-          "forecast": {
-            "low": 2.6,
-            "high": 5.9,
-            "direction": "+",
-            "text": "+2.6% to +5.9%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "FTSE 100\u2019s record milestone and positive market sentiment are reinforcing broader technology exposure.",
-          "forecast": {
-            "low": 2.6,
-            "high": 5.9,
-            "direction": "+",
-            "text": "+2.6% to +5.9%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Market expectations of a Bank of England rate hike are keeping investors cautious yet optimistic about technology valuations.",
-          "forecast": {
-            "low": 2.6,
-            "high": 5.9,
-            "direction": "+",
-            "text": "+2.6% to +5.9%"
+            "text": "+1.1% to +3.4%"
           }
         }
       ]

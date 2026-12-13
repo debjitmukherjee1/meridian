@@ -1,60 +1,70 @@
 {
-  "updated_at": "2026-12-12 21:29 UTC",
+  "updated_at": "2026-12-13 20:50 UTC",
   "market": "JP",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
       "read": "Neutral",
-      "score": 52,
+      "score": 49,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Uncertainty in the Consumer Discretionary sector is driven by a combination of regulatory scrutiny over battery imports and a sharp decline in AI\u2011related stocks, which dampen investor confidence.",
+          "text": "Uncertainty surrounding upcoming Asian policy rate decisions and the G20 meeting is weighing on the Consumer Discretionary sector.",
           "forecast": {
-            "low": 2.1,
-            "high": 4.7,
-            "direction": "+",
-            "text": "+2.1% to +4.7%"
+            "low": 2.0,
+            "high": 4.6,
+            "direction": "-",
+            "text": "-2.0% to -4.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "The U.S. probe into battery imports raises concerns about supply chain disruptions for electric vehicle and electronics manufacturers.",
+          "text": "Japan\u2019s policy rate decisions could tighten credit and dampen consumer spending.",
           "forecast": {
-            "low": 2.1,
-            "high": 4.7,
-            "direction": "+",
-            "text": "+2.1% to +4.7%"
+            "low": 2.0,
+            "high": 4.6,
+            "direction": "-",
+            "text": "-2.0% to -4.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "The nearly 4% drop in the Nikkei, largely due to a rout in AI stocks, signals broader market volatility that can spill over into consumer discretionary equities.",
+          "text": "The G20 meeting may set the tone for global interest\u2011rate policy, influencing investment and discretionary spending.",
           "forecast": {
-            "low": 2.1,
-            "high": 4.7,
-            "direction": "+",
-            "text": "+2.1% to +4.7%"
+            "low": 2.0,
+            "high": 4.6,
+            "direction": "-",
+            "text": "-2.0% to -4.6%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Japan automakers\u2019 capacity constraints could limit supply and affect automotive sales, a key component of the sector.",
+          "forecast": {
+            "low": 2.0,
+            "high": 4.6,
+            "direction": "-",
+            "text": "-2.0% to -4.6%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Neutral",
-      "score": 53,
+      "read": "Bullish",
+      "score": 65,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Regulatory scrutiny over battery imports and a broader global AI rout are adding uncertainty to the energy sector, contributing to its mixed sentiment amid rising rates.",
+          "text": "The Energy sector\u2019s bullish sentiment is primarily driven by the recent rates event.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.7,
+            "low": 1.3,
+            "high": 3.2,
             "direction": "+",
-            "text": "+1.1% to +2.7%"
+            "text": "+1.3% to +3.2%"
           }
         }
       ]
@@ -62,55 +72,75 @@
     {
       "sector": "Financials",
       "read": "Neutral",
-      "score": 56,
+      "score": 49,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Higher interest rates are expected to lift Japanese bank stocks, boosting the Financials sector.",
+          "text": "Rising policy rates are pressuring Japanese financials, leading to a sector-wide reset and mixed sentiment.",
           "forecast": {
-            "low": 2.2,
-            "high": 5.6,
-            "direction": "+",
-            "text": "+2.2% to +5.6%"
+            "low": 2.0,
+            "high": 5.1,
+            "direction": "-",
+            "text": "-2.0% to -5.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japanese bank stocks could benefit most from higher interest rates",
+          "text": "Japan Post Bank and other Japanese financials are adjusting to higher rates, impacting earnings and loan demand.",
           "forecast": {
-            "low": 2.2,
-            "high": 5.6,
-            "direction": "+",
-            "text": "+2.2% to +5.6%"
+            "low": 2.0,
+            "high": 5.1,
+            "direction": "-",
+            "text": "-2.0% to -5.1%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Japan\u2019s top financial regulator is deploying an AI inspector for oversight, adding regulatory scrutiny to the sector.",
+          "forecast": {
+            "low": 2.0,
+            "high": 5.1,
+            "direction": "-",
+            "text": "-2.0% to -5.1%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The sector\u2019s exposure to digital twin cyberdefense services and AI-driven oversight introduces additional operational complexity.",
+          "forecast": {
+            "low": 2.0,
+            "high": 5.1,
+            "direction": "-",
+            "text": "-2.0% to -5.1%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Neutral",
-      "score": 56,
+      "read": "Bullish",
+      "score": 60,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Japan pharmaceutical shares are rallying on expectations of new drugs and pricing prospects, boosting the Healthcare sector.",
+          "text": "Takeda\u2019s renewed focus on core therapeutic areas and its 2032 growth target is likely to lift the Healthcare sector.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
+            "low": 1.2,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.1% to +2.8%"
+            "text": "+1.2% to +3.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Nikkei\u2019s near 4% decline amid a global AI stock rout adds volatility to the broader market, potentially dampening investor sentiment toward healthcare equities.",
+          "text": "Takeda\u2019s strategic push for top-tier growth in key therapeutic segments signals increased investment and innovation within the sector.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
+            "low": 1.2,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.1% to +2.8%"
+            "text": "+1.2% to +3.0%"
           }
         }
       ]
@@ -118,37 +148,37 @@
     {
       "sector": "Industrials",
       "read": "Neutral",
-      "score": 57,
+      "score": 59,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Japan Machine Tool Orders Surge, boosting Industrial Stocks",
+          "text": "Japan\u2019s surge in machine\u2011tool orders is propelling industrial stocks higher.",
           "forecast": {
-            "low": 1.7,
-            "high": 4.0,
+            "low": 1.8,
+            "high": 4.1,
             "direction": "+",
-            "text": "+1.7% to +4.0%"
+            "text": "+1.8% to +4.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Hitachi Energy India shares fall over 4%: What triggered the sudden decline?",
+          "text": "Hitachi\u2019s digital\u2011twin cyber\u2011defense service is boosting confidence in manufacturing resilience.",
           "forecast": {
-            "low": 1.7,
-            "high": 4.0,
+            "low": 1.8,
+            "high": 4.1,
             "direction": "+",
-            "text": "+1.7% to +4.0%"
+            "text": "+1.8% to +4.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "US probes battery imports on national security grounds, Bloomberg reports",
+          "text": "Japan\u2019s top regulator\u2019s AI inspector initiative signals stronger oversight and potential operational efficiencies for industrial firms.",
           "forecast": {
-            "low": 1.7,
-            "high": 4.0,
+            "low": 1.8,
+            "high": 4.1,
             "direction": "+",
-            "text": "+1.7% to +4.0%"
+            "text": "+1.8% to +4.1%"
           }
         }
       ]
@@ -156,47 +186,47 @@
     {
       "sector": "Technology",
       "read": "Neutral",
-      "score": 56,
+      "score": 42,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Technology sector\u2019s bullish sentiment is primarily driven by the anticipation of a favorable rates event, which is expected to lower borrowing costs and support capital spending on tech infrastruc",
+          "text": "The Technology sector\u2019s bearish sentiment is primarily driven by the upcoming policy rate decisions that could tighten financing conditions.",
           "forecast": {
-            "low": 2.8,
-            "high": 6.7,
-            "direction": "+",
-            "text": "+2.8% to +6.7%"
+            "low": 2.9,
+            "high": 7.0,
+            "direction": "-",
+            "text": "-2.9% to -7.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "The mixed performance of Asian markets\u2014steady Nikkei gains offset by Hang Seng slips\u2014suggests regional volatility that could temper the sector\u2019s upside.",
+          "text": "Hitachi\u2019s launch of a digital\u2011twin cyber\u2011defense service signals heightened security spending but also higher capital costs for tech firms.",
           "forecast": {
-            "low": 2.8,
-            "high": 6.7,
-            "direction": "+",
-            "text": "+2.8% to +6.7%"
+            "low": 2.9,
+            "high": 7.0,
+            "direction": "-",
+            "text": "-2.9% to -7.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "SoftBank\u2019s record high\u2011yield bond sale indicates a broader appetite for tech\u2011related debt, potentially easing funding conditions for technology firms.",
+          "text": "Japan\u2019s regulator\u2019s use of an AI inspector indicates increased regulatory scrutiny, potentially raising compliance expenses for technology companies.",
           "forecast": {
-            "low": 2.8,
-            "high": 6.7,
-            "direction": "+",
-            "text": "+2.8% to +6.7%"
+            "low": 2.9,
+            "high": 7.0,
+            "direction": "-",
+            "text": "-2.9% to -7.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "The US probe into battery imports on national security grounds could spur domestic investment in battery technology, boosting demand for tech components.",
+          "text": "The G20 meeting in Miami and related policy rate announcements suggest a broader tightening cycle that could dampen growth prospects for the sector.",
           "forecast": {
-            "low": 2.8,
-            "high": 6.7,
-            "direction": "+",
-            "text": "+2.8% to +6.7%"
+            "low": 2.9,
+            "high": 7.0,
+            "direction": "-",
+            "text": "-2.9% to -7.0%"
           }
         }
       ]

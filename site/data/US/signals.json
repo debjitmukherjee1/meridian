@@ -1,42 +1,52 @@
 {
-  "updated_at": "2026-12-12 21:29 UTC",
+  "updated_at": "2026-12-13 20:50 UTC",
   "market": "US",
   "macro_theme": "Consumer demand signals dominate headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
       "read": "Neutral",
-      "score": 57,
+      "score": 56,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Discretionary sector is benefiting from a surge in holiday\u2011season retail demand.",
+          "text": "The Consumer Discretionary sector is benefiting from a significant demand shock driven by the 2026 Black Friday/Cyber Monday (BFCM) consumer spending surge.",
           "forecast": {
-            "low": 2.9,
-            "high": 6.3,
+            "low": 2.8,
+            "high": 6.2,
             "direction": "+",
-            "text": "+2.9% to +6.3%"
+            "text": "+2.8% to +6.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Inflation and retail sales in focus this week as the holiday shopping season heats up",
+          "text": "Retail giants such as Home Depot and Walmart are positioned to capture increased foot traffic and online sales during the BFCM period, amplifying revenue growth for the sector.",
           "forecast": {
-            "low": 2.9,
-            "high": 6.3,
+            "low": 2.8,
+            "high": 6.2,
             "direction": "+",
-            "text": "+2.9% to +6.3%"
+            "text": "+2.8% to +6.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Top Retail Stocks To Add to Your Watchlist - December 12th",
+          "text": "Amazon\u2019s strong performance and continued investment in logistics and fulfillment infrastructure are expected to sustain high e\u2011commerce sales, further boosting discretionary consumer spending.",
           "forecast": {
-            "low": 2.9,
-            "high": 6.3,
+            "low": 2.8,
+            "high": 6.2,
             "direction": "+",
-            "text": "+2.9% to +6.3%"
+            "text": "+2.8% to +6.2%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The broader retail environment, highlighted by competitive dynamics and consumer confidence, supports a bullish outlook for discretionary goods during the holiday shopping season.",
+          "forecast": {
+            "low": 2.8,
+            "high": 6.2,
+            "direction": "+",
+            "text": "+2.8% to +6.2%"
           }
         }
       ]
@@ -44,113 +54,123 @@
     {
       "sector": "Consumer Staples",
       "read": "Bullish",
-      "score": 67,
+      "score": 68,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Coca\u2011Cola\u2019s robust dividend payouts and significant share price appreciation are driving the Consumer Staples sector\u2019s bullish sentiment.",
+          "text": "Consumer Staples sector is buoyed by a demand shock driven by heightened consumer spending on staple goods, particularly beverages.",
           "forecast": {
-            "low": 1.3,
+            "low": 1.4,
             "high": 3.4,
             "direction": "+",
-            "text": "+1.3% to +3.4%"
+            "text": "+1.4% to +3.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Warren Buffett\u2019s $1.3\u202fbillion purchase of Coca\u2011Cola shares underscores institutional confidence in the company\u2019s dividend stability.",
+          "text": "Coca\u2011Cola\u2019s recent stock dip and Howard Buffett\u2019s board return signal investor confidence in the brand\u2019s enduring demand.",
           "forecast": {
-            "low": 1.3,
+            "low": 1.4,
             "high": 3.4,
             "direction": "+",
-            "text": "+1.3% to +3.4%"
+            "text": "+1.4% to +3.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Coca\u2011Cola\u2019s 35% share price rise this year reflects heightened investor demand for defensive staples amid broader market volatility.",
+          "text": "Warren Buffett\u2019s $1.3\u202fbillion purchase of Coca\u2011Cola shares and the $848\u202fmillion annual dividend underscore long\u2011term cash\u2011flow stability.",
           "forecast": {
-            "low": 1.3,
+            "low": 1.4,
             "high": 3.4,
             "direction": "+",
-            "text": "+1.3% to +3.4%"
+            "text": "+1.4% to +3.4%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The sector\u2019s dividend payouts reflect robust, resilient consumer demand for essential products.",
+          "forecast": {
+            "low": 1.4,
+            "high": 3.4,
+            "direction": "+",
+            "text": "+1.4% to +3.4%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Neutral",
-      "score": 53,
+      "read": "Bullish",
+      "score": 65,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "The Energy sector is being impacted primarily by a supply shock stemming from the decline in Libyan oil production, which has reduced OPEC supplies.",
+          "text": "Iraq\u2019s decision to remain an OPEC member and its ongoing talks to raise oil output are driving a bullish sentiment in the Energy sector.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.4,
+            "low": 3.2,
+            "high": 7.8,
             "direction": "+",
-            "text": "+2.7% to +6.4%"
+            "text": "+3.2% to +7.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "The drop in OPEC supplies is tightening global oil supply, supporting higher prices.",
+          "text": "Iraq continues discussions with OPEC to raise oil output",
           "forecast": {
-            "low": 2.7,
-            "high": 6.4,
+            "low": 3.2,
+            "high": 7.8,
             "direction": "+",
-            "text": "+2.7% to +6.4%"
+            "text": "+3.2% to +7.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "Falling oil prices have prompted a risky buy upgrade for Alaska Air, indicating market sensitivity to price swings.",
+          "text": "Iraq says it will remain an OPEC member despite oil quotas deadlock",
           "forecast": {
-            "low": 2.7,
-            "high": 6.4,
+            "low": 3.2,
+            "high": 7.8,
             "direction": "+",
-            "text": "+2.7% to +6.4%"
+            "text": "+3.2% to +7.8%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Bearish",
-      "score": 37,
+      "read": "Neutral",
+      "score": 52,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "US bank stocks are entering bear markets amid growing economic fears and risks, dragging the Financials sector into a bearish stance.",
+          "text": "A demand shock from heightened consumer spending is lifting the Financials sector.",
           "forecast": {
-            "low": 1.9,
-            "high": 4.4,
-            "direction": "-",
-            "text": "-1.9% to -4.4%"
+            "low": 1.6,
+            "high": 3.6,
+            "direction": "+",
+            "text": "+1.6% to +3.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Liquidity flows are weighing on the S&P 500 and the broader stock market, adding pressure to financial equities.",
+          "text": "Visa\u2019s 16% dividend increase following a $20.5\u202fbillion stock buyback signals robust cash flow and confidence in future earnings.",
           "forecast": {
-            "low": 1.9,
-            "high": 4.4,
-            "direction": "-",
-            "text": "-1.9% to -4.4%"
+            "low": 1.6,
+            "high": 3.6,
+            "direction": "+",
+            "text": "+1.6% to +3.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Economic fears and risks are cited as key reasons for the downturn in US bank stocks, reflecting a broader demand shock in the sector.",
+          "text": "The sector\u2019s positive sentiment (52/100) reflects market optimism about the impact of this spending surge on financial services revenues.",
           "forecast": {
-            "low": 1.9,
-            "high": 4.4,
-            "direction": "-",
-            "text": "-1.9% to -4.4%"
+            "low": 1.6,
+            "high": 3.6,
+            "direction": "+",
+            "text": "+1.6% to +3.6%"
           }
         }
       ]
@@ -158,85 +178,85 @@
     {
       "sector": "Healthcare",
       "read": "Bullish",
-      "score": 66,
+      "score": 69,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "A surge in AI\u2011driven data center demand and biotech innovation is driving the Healthcare sector\u2019s bullish sentiment.",
+          "text": "Rising demand for pharmaceuticals is driving the Healthcare sector\u2019s bullish outlook.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.3,
+            "low": 1.4,
+            "high": 3.4,
             "direction": "+",
-            "text": "+1.3% to +3.3%"
+            "text": "+1.4% to +3.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Strong AI data center demand is boosting related healthcare technology companies.",
+          "text": "Schott Pharma reported 6.2% fiscal 2026 growth and provided 2027 guidance, indicating strong earnings momentum.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.3,
+            "low": 1.4,
+            "high": 3.4,
             "direction": "+",
-            "text": "+1.3% to +3.3%"
+            "text": "+1.4% to +3.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Upcoming cancer trial readouts are positioning biotech firms as attractive investment targets.",
+          "text": "An investor\u2019s decision to allocate $1,000 into a pharma ETF reflects growing confidence in the sector\u2019s prospects.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.3,
+            "low": 1.4,
+            "high": 3.4,
             "direction": "+",
-            "text": "+1.3% to +3.3%"
+            "text": "+1.4% to +3.4%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Bullish",
-      "score": 62,
+      "read": "Neutral",
+      "score": 53,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "AI data\u2011center demand is driving a bullish outlook for the Technology sector.",
+          "text": "A demand shock in the semiconductor memory market is driving volatility and mixed sentiment in the Technology sector.",
           "forecast": {
-            "low": 2.5,
-            "high": 5.6,
+            "low": 2.1,
+            "high": 4.8,
             "direction": "+",
-            "text": "+2.5% to +5.6%"
+            "text": "+2.1% to +4.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "Sandisk reports strong AI data\u2011center demand as the consumer market softens.",
+          "text": "Micron\u2019s potential to surpass Nvidia as the S&P 500\u2019s top profit grower signals a shift in memory demand dynamics.",
           "forecast": {
-            "low": 2.5,
-            "high": 5.6,
+            "low": 2.1,
+            "high": 4.8,
             "direction": "+",
-            "text": "+2.5% to +5.6%"
+            "text": "+2.1% to +4.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "Projected Neocloud spending cuts have made AI\u2011related stocks among the biggest winners.",
+          "text": "Apple\u2019s projected stock performance by 2027 reflects heightened expectations for consumer electronics demand.",
           "forecast": {
-            "low": 2.5,
-            "high": 5.6,
+            "low": 2.1,
+            "high": 4.8,
             "direction": "+",
-            "text": "+2.5% to +5.6%"
+            "text": "+2.1% to +4.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "Nvidia\u2019s prominence in AI hardware continues to underpin sector optimism.",
+          "text": "The competition between Microsoft and Amazon for cloud computing dominance adds further complexity to sector outlook.",
           "forecast": {
-            "low": 2.5,
-            "high": 5.6,
+            "low": 2.1,
+            "high": 4.8,
             "direction": "+",
-            "text": "+2.5% to +5.6%"
+            "text": "+2.1% to +4.8%"
           }
         }
       ]
