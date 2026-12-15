@@ -1,52 +1,42 @@
 {
-  "updated_at": "2026-12-13 20:50 UTC",
+  "updated_at": "2026-12-15 00:20 UTC",
   "market": "JP",
-  "macro_theme": "Rate-policy commentary dominates headlines",
+  "macro_theme": "Consumer demand signals dominate headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
-      "read": "Neutral",
-      "score": 49,
-      "event_type": "rates",
+      "read": "Bullish",
+      "score": 61,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Uncertainty surrounding upcoming Asian policy rate decisions and the G20 meeting is weighing on the Consumer Discretionary sector.",
+          "text": "SK\u202fHynix\u2019s new semiconductor plant in Miyagi Prefecture is driving a demand shock that lifts the Consumer Discretionary sector.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.6,
-            "direction": "-",
-            "text": "-2.0% to -4.6%"
+            "low": 3.0,
+            "high": 6.7,
+            "direction": "+",
+            "text": "+3.0% to +6.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japan\u2019s policy rate decisions could tighten credit and dampen consumer spending.",
+          "text": "The EU\u2019s EV incentive plan excludes Japanese\u2011built vehicles, potentially limiting Japanese EV exports to Europe.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.6,
-            "direction": "-",
-            "text": "-2.0% to -4.6%"
+            "low": 3.0,
+            "high": 6.7,
+            "direction": "+",
+            "text": "+3.0% to +6.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "The G20 meeting may set the tone for global interest\u2011rate policy, influencing investment and discretionary spending.",
+          "text": "EU and Japan are negotiating talks on Japanese EV access to the European market, which could open new sales channels for Japanese automakers.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.6,
-            "direction": "-",
-            "text": "-2.0% to -4.6%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Japan automakers\u2019 capacity constraints could limit supply and affect automotive sales, a key component of the sector.",
-          "forecast": {
-            "low": 2.0,
-            "high": 4.6,
-            "direction": "-",
-            "text": "-2.0% to -4.6%"
+            "low": 3.0,
+            "high": 6.7,
+            "direction": "+",
+            "text": "+3.0% to +6.7%"
           }
         }
       ]
@@ -54,65 +44,65 @@
     {
       "sector": "Energy",
       "read": "Bullish",
-      "score": 65,
-      "event_type": "rates",
+      "score": 61,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "The Energy sector\u2019s bullish sentiment is primarily driven by the recent rates event.",
+          "text": "No clear impact on the Energy sector can be inferred from the provided headlines.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.2,
+            "low": 3.0,
+            "high": 7.3,
             "direction": "+",
-            "text": "+1.3% to +3.2%"
+            "text": "+3.0% to +7.3%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Neutral",
-      "score": 49,
-      "event_type": "rates",
+      "read": "Bullish",
+      "score": 62,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Rising policy rates are pressuring Japanese financials, leading to a sector-wide reset and mixed sentiment.",
+          "text": "The surge in semiconductor manufacturing investment, driven by SK\u202fHynix\u2019s new plant in Japan and a rebound in chip stocks, is boosting the Financials sector\u2019s earnings outlook.",
           "forecast": {
-            "low": 2.0,
-            "high": 5.1,
-            "direction": "-",
-            "text": "-2.0% to -5.1%"
+            "low": 1.9,
+            "high": 4.3,
+            "direction": "+",
+            "text": "+1.9% to +4.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japan Post Bank and other Japanese financials are adjusting to higher rates, impacting earnings and loan demand.",
+          "text": "SK\u202fHynix\u2019s announcement of a new back\u2011end factory in Miyagi Prefecture signals strong demand for chips, supporting financing and equipment lending.",
           "forecast": {
-            "low": 2.0,
-            "high": 5.1,
-            "direction": "-",
-            "text": "-2.0% to -5.1%"
+            "low": 1.9,
+            "high": 4.3,
+            "direction": "+",
+            "text": "+1.9% to +4.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japan\u2019s top financial regulator is deploying an AI inspector for oversight, adding regulatory scrutiny to the sector.",
+          "text": "The rebound in chip stocks lifts overall market sentiment, benefiting financial institutions that hold significant semiconductor exposure.",
           "forecast": {
-            "low": 2.0,
-            "high": 5.1,
-            "direction": "-",
-            "text": "-2.0% to -5.1%"
+            "low": 1.9,
+            "high": 4.3,
+            "direction": "+",
+            "text": "+1.9% to +4.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "The sector\u2019s exposure to digital twin cyberdefense services and AI-driven oversight introduces additional operational complexity.",
+          "text": "Bank of Japan hike bets, reflected in the Nikkei\u2019s rise, suggest higher interest rates that can improve bank profitability.",
           "forecast": {
-            "low": 2.0,
-            "high": 5.1,
-            "direction": "-",
-            "text": "-2.0% to -5.1%"
+            "low": 1.9,
+            "high": 4.3,
+            "direction": "+",
+            "text": "+1.9% to +4.3%"
           }
         }
       ]
@@ -120,27 +110,17 @@
     {
       "sector": "Healthcare",
       "read": "Bullish",
-      "score": 60,
-      "event_type": "rates",
+      "score": 63,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Takeda\u2019s renewed focus on core therapeutic areas and its 2032 growth target is likely to lift the Healthcare sector.",
+          "text": "Takeda\u2019s renewed focus on core therapeutic areas is expected to drive its growth trajectory.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.0,
+            "low": 1.3,
+            "high": 3.1,
             "direction": "+",
-            "text": "+1.2% to +3.0%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Takeda\u2019s strategic push for top-tier growth in key therapeutic segments signals increased investment and innovation within the sector.",
-          "forecast": {
-            "low": 1.2,
-            "high": 3.0,
-            "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "text": "+1.3% to +3.1%"
           }
         }
       ]
@@ -148,37 +128,47 @@
     {
       "sector": "Industrials",
       "read": "Neutral",
-      "score": 59,
-      "event_type": "rates",
+      "score": 58,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Japan\u2019s surge in machine\u2011tool orders is propelling industrial stocks higher.",
+          "text": "The Industrials sector is being driven by a surge in semiconductor manufacturing capacity and demand, as evidenced by SK\u202fHynix\u2019s new back\u2011end plant and AI research hub in Japan.",
           "forecast": {
-            "low": 1.8,
-            "high": 4.1,
+            "low": 2.3,
+            "high": 5.2,
             "direction": "+",
-            "text": "+1.8% to +4.1%"
+            "text": "+2.3% to +5.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Hitachi\u2019s digital\u2011twin cyber\u2011defense service is boosting confidence in manufacturing resilience.",
+          "text": "SK\u202fHynix\u2019s back\u2011end factory in Miyagi Prefecture expands local chip production, supporting industrial growth.",
           "forecast": {
-            "low": 1.8,
-            "high": 4.1,
+            "low": 2.3,
+            "high": 5.2,
             "direction": "+",
-            "text": "+1.8% to +4.1%"
+            "text": "+2.3% to +5.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japan\u2019s top regulator\u2019s AI inspector initiative signals stronger oversight and potential operational efficiencies for industrial firms.",
+          "text": "The planned AI research hub signals increasing demand for advanced semiconductor technology.",
           "forecast": {
-            "low": 1.8,
-            "high": 4.1,
+            "low": 2.3,
+            "high": 5.2,
             "direction": "+",
-            "text": "+1.8% to +4.1%"
+            "text": "+2.3% to +5.2%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The 1.94% jump in the Nikkei 225, largely led by chip stocks, reflects a broader industrial rally.",
+          "forecast": {
+            "low": 2.3,
+            "high": 5.2,
+            "direction": "+",
+            "text": "+2.3% to +5.2%"
           }
         }
       ]
@@ -186,47 +176,47 @@
     {
       "sector": "Technology",
       "read": "Neutral",
-      "score": 42,
-      "event_type": "rates",
+      "score": 55,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "The Technology sector\u2019s bearish sentiment is primarily driven by the upcoming policy rate decisions that could tighten financing conditions.",
+          "text": "Chip stocks rebound on SK\u202fHynix\u2019s announced back\u2011end factory and AI research hub in Japan, boosting the Technology sector.",
           "forecast": {
-            "low": 2.9,
-            "high": 7.0,
-            "direction": "-",
-            "text": "-2.9% to -7.0%"
+            "low": 2.2,
+            "high": 5.0,
+            "direction": "+",
+            "text": "+2.2% to +5.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Hitachi\u2019s launch of a digital\u2011twin cyber\u2011defense service signals heightened security spending but also higher capital costs for tech firms.",
+          "text": "SK\u202fHynix plans a new back\u2011end semiconductor plant in Miyagi Prefecture, signalling increased local chip production capacity.",
           "forecast": {
-            "low": 2.9,
-            "high": 7.0,
-            "direction": "-",
-            "text": "-2.9% to -7.0%"
+            "low": 2.2,
+            "high": 5.0,
+            "direction": "+",
+            "text": "+2.2% to +5.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japan\u2019s regulator\u2019s use of an AI inspector indicates increased regulatory scrutiny, potentially raising compliance expenses for technology companies.",
+          "text": "SK\u202fHynix\u2019s AI research hub in Japan highlights a shift toward advanced semiconductor applications.",
           "forecast": {
-            "low": 2.9,
-            "high": 7.0,
-            "direction": "-",
-            "text": "-2.9% to -7.0%"
+            "low": 2.2,
+            "high": 5.0,
+            "direction": "+",
+            "text": "+2.2% to +5.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "The G20 meeting in Miami and related policy rate announcements suggest a broader tightening cycle that could dampen growth prospects for the sector.",
+          "text": "Tankan data lifts expectations of a BOJ rate hike",
           "forecast": {
-            "low": 2.9,
-            "high": 7.0,
-            "direction": "-",
-            "text": "-2.9% to -7.0%"
+            "low": 2.2,
+            "high": 5.0,
+            "direction": "+",
+            "text": "+2.2% to +5.0%"
           }
         }
       ]

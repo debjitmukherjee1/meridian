@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 20:50 UTC",
+  "updated_at": "2026-12-15 00:20 UTC",
   "market": "UK",
   "currency": "\u00a3",
   "companies": [
@@ -7,106 +7,106 @@
       "ticker": "SHEL",
       "name": "Shell",
       "sector": "Energy",
-      "price": 35.915,
-      "eps": 4.28,
-      "pe": 8.391355,
+      "price": 35.945,
+      "eps": 4.3,
+      "pe": 8.359302,
       "fcf_per_share": 5.174900665072241,
       "ebitda_per_share": 12.036243429857471,
       "net_debt_per_share": 7.063586047607883,
-      "sentiment_index": 33.8,
+      "sentiment_index": 49.4,
       "sentiment_breakdown": {
-        "news": 25,
-        "macro": 47
+        "news": 63,
+        "macro": 29
       },
-      "base_fair_value": 58.13,
-      "sentiment_adjusted_fair_value": 55.3
+      "base_fair_value": 58.36,
+      "sentiment_adjusted_fair_value": 58.25
     },
     {
       "ticker": "BP",
       "name": "BP",
       "sector": "Energy",
-      "price": 5.412999999999999,
+      "price": 5.452999999999999,
       "eps": 0.25,
-      "pe": 21.652,
+      "pe": 21.812,
       "fcf_per_share": 1.1015721757800705,
       "ebitda_per_share": 3.047570819424552,
       "net_debt_per_share": 1.7188125184309755,
-      "sentiment_index": 33.8,
+      "sentiment_index": 49.4,
       "sentiment_breakdown": {
-        "news": 25,
-        "macro": 47
+        "news": 63,
+        "macro": 29
       },
-      "base_fair_value": 9.47,
-      "sentiment_adjusted_fair_value": 9.01
+      "base_fair_value": 9.48,
+      "sentiment_adjusted_fair_value": 9.46
     },
     {
       "ticker": "HSBA",
       "name": "HSBC",
       "sector": "Financials",
-      "price": 12.184000000000001,
+      "price": 12.152000000000001,
       "eps": 1.14,
-      "pe": 10.687719,
+      "pe": 10.659649,
       "fcf_per_share": null,
       "ebitda_per_share": null,
       "net_debt_per_share": -19.699468451059126,
-      "sentiment_index": 54.2,
+      "sentiment_index": 36.8,
       "sentiment_breakdown": {
-        "news": 59,
-        "macro": 47
+        "news": 42,
+        "macro": 29
       },
-      "base_fair_value": 11.33,
-      "sentiment_adjusted_fair_value": 11.47
+      "base_fair_value": 11.32,
+      "sentiment_adjusted_fair_value": 10.87
     },
     {
       "ticker": "LLOY",
       "name": "Lloyds Banking",
       "sector": "Financials",
-      "price": 0.9186,
+      "price": 0.9204000000000001,
       "eps": 0.1,
-      "pe": 9.186,
+      "pe": 9.204,
       "fcf_per_share": null,
       "ebitda_per_share": null,
       "net_debt_per_share": -2.93409213442127,
-      "sentiment_index": 54.2,
+      "sentiment_index": 36.8,
       "sentiment_breakdown": {
-        "news": 59,
-        "macro": 47
+        "news": 42,
+        "macro": 29
       },
       "base_fair_value": 0.99,
-      "sentiment_adjusted_fair_value": 1.0
+      "sentiment_adjusted_fair_value": 0.95
     },
     {
       "ticker": "AZN",
       "name": "AstraZeneca",
       "sector": "Healthcare",
-      "price": 143.88,
+      "price": 141.74,
       "eps": 5.27,
-      "pe": 27.301708,
+      "pe": 26.895638,
       "fcf_per_share": 3.6288032112642505,
       "ebitda_per_share": 13.72084733887106,
       "net_debt_per_share": 16.866712707502927,
-      "sentiment_index": 59.0,
+      "sentiment_index": 45.2,
       "sentiment_breakdown": {
-        "news": 67,
-        "macro": 47
+        "news": 56,
+        "macro": 29
       },
       "base_fair_value": 57.22,
-      "sentiment_adjusted_fair_value": 58.76
+      "sentiment_adjusted_fair_value": 56.4
     },
     {
       "ticker": "ULVR",
       "name": "Unilever",
       "sector": "Consumer Staples",
-      "price": 50.98,
+      "price": 51.32,
       "eps": 3.69,
-      "pe": 13.815718,
+      "pe": 13.907859,
       "fcf_per_share": 3.1265560883417374,
       "ebitda_per_share": 5.0506935025306205,
       "net_debt_per_share": 12.151663671674994,
       "sentiment_index": 52.4,
       "sentiment_breakdown": {
-        "news": 56,
-        "macro": 47
+        "news": 68,
+        "macro": 29
       },
       "base_fair_value": 49.3,
       "sentiment_adjusted_fair_value": 49.65
@@ -115,37 +115,37 @@
       "ticker": "RIO",
       "name": "Rio Tinto",
       "sector": "Materials",
-      "price": 61.21,
+      "price": 59.15,
       "eps": 5.5,
-      "pe": 11.12909,
+      "pe": 10.754546,
       "fcf_per_share": 2.8655169138590804,
       "ebitda_per_share": 18.25945183692412,
       "net_debt_per_share": 10.63560595871848,
-      "sentiment_index": 46.4,
+      "sentiment_index": 43.4,
       "sentiment_breakdown": {
-        "news": 46,
-        "macro": 47
+        "news": 53,
+        "macro": 29
       },
       "base_fair_value": 45.19,
-      "sentiment_adjusted_fair_value": 44.7
+      "sentiment_adjusted_fair_value": 44.3
     },
     {
       "ticker": "VOD",
       "name": "Vodafone",
       "sector": "Technology",
-      "price": 1.155,
+      "price": 1.1975,
       "eps": -0.22,
       "pe": null,
       "fcf_per_share": 0.2760116032826053,
       "ebitda_per_share": 0.40654837774174013,
       "net_debt_per_share": 2.066448273453073,
-      "sentiment_index": 57.2,
+      "sentiment_index": 52.4,
       "sentiment_breakdown": {
-        "news": 64,
-        "macro": 47
+        "news": 68,
+        "macro": 29
       },
       "base_fair_value": 4.35,
-      "sentiment_adjusted_fair_value": 4.44
+      "sentiment_adjusted_fair_value": 4.38
     }
   ]
 }
