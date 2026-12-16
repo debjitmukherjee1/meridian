@@ -1,52 +1,42 @@
 {
-  "updated_at": "2026-12-16 01:51 UTC",
+  "updated_at": "2026-12-16 16:38 UTC",
   "market": "US",
-  "macro_theme": "Rate-policy commentary dominates headlines",
+  "macro_theme": "Consumer demand signals dominate headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
       "read": "Neutral",
-      "score": 53,
-      "event_type": "rates",
+      "score": 55,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Discretionary sector is being weighed down by a recent rates event, dampening investor sentiment.",
+          "text": "Resilient consumer spending amid a sharp slowdown in overall economic activity supports the Consumer Discretionary sector.",
           "forecast": {
-            "low": 2.1,
-            "high": 4.8,
+            "low": 2.8,
+            "high": 6.1,
             "direction": "+",
-            "text": "+2.1% to +4.8%"
+            "text": "+2.8% to +6.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "US PPI and Retail Sales preview 15-16 December 2026: Two Inflation Tests After the Fed Hike",
+          "text": "Nvidia\u2019s strong performance lifts broader market sentiment, benefiting discretionary stocks.",
           "forecast": {
-            "low": 2.1,
-            "high": 4.8,
+            "low": 2.8,
+            "high": 6.1,
             "direction": "+",
-            "text": "+2.1% to +4.8%"
+            "text": "+2.8% to +6.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Black Friday fails to Boost retail sales in the UK",
+          "text": "The Santa Claus Rally\u2019s potential to break a three\u2011year losing streak could boost short\u2011term demand for discretionary goods.",
           "forecast": {
-            "low": 2.1,
-            "high": 4.8,
+            "low": 2.8,
+            "high": 6.1,
             "direction": "+",
-            "text": "+2.1% to +4.8%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Dow Jones Futures Fall After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
-          "forecast": {
-            "low": 2.1,
-            "high": 4.8,
-            "direction": "+",
-            "text": "+2.1% to +4.8%"
+            "text": "+2.8% to +6.1%"
           }
         }
       ]
@@ -55,180 +45,150 @@
       "sector": "Consumer Staples",
       "read": "Neutral",
       "score": 59,
-      "event_type": "rates",
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Coca\u2011Cola\u2019s technical rebound signals and consolidation near support are driving the Consumer Staples sector\u2019s bullish sentiment.",
+          "text": "A demand shock in the coffee segment is driving the Consumer Staples sector higher.",
           "forecast": {
             "low": 1.2,
-            "high": 2.4,
+            "high": 2.9,
             "direction": "+",
-            "text": "+1.2% to +2.4%"
+            "text": "+1.2% to +2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Coca\u2011Cola shares are consolidating near key support levels, indicating potential upside momentum.",
+          "text": "Westrock Coffee tops small\u2011cap consumer staples stocks by momentum, up 96% YTD (HLF).",
           "forecast": {
             "low": 1.2,
-            "high": 2.4,
+            "high": 2.9,
             "direction": "+",
-            "text": "+1.2% to +2.4%"
+            "text": "+1.2% to +2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Technical analysis suggests a rebound is forming, reinforcing positive market expectations for the sector.",
+          "text": "Two consumer staples stocks are newly highlighted as top picks by Citi, indicating broader sector enthusiasm.",
           "forecast": {
             "low": 1.2,
-            "high": 2.4,
+            "high": 2.9,
             "direction": "+",
-            "text": "+1.2% to +2.4%"
+            "text": "+1.2% to +2.9%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Bearish",
-      "score": 37,
-      "event_type": "rates",
+      "read": "Bullish",
+      "score": 62,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Oil prices fell below $84, weakening the Energy sector.",
+          "text": "OPEC\u2019s resilience test and Qatar\u2019s pivotal role in boosting global energy security are driving the Energy sector\u2019s bullish sentiment.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.1,
-            "direction": "-",
-            "text": "-1.3% to -3.1%"
+            "low": 3.1,
+            "high": 7.4,
+            "direction": "+",
+            "text": "+3.1% to +7.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Supply glut continues to outweigh Middle East shipping attacks\u2019 impact on demand.",
+          "text": "Pembina Pipeline\u2019s 2027 guidance and business update signal continued investment in pipeline infrastructure.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.1,
-            "direction": "-",
-            "text": "-1.3% to -3.1%"
+            "low": 3.1,
+            "high": 7.4,
+            "direction": "+",
+            "text": "+3.1% to +7.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "The decline in Brent Crude undermines earnings expectations for energy companies.",
+          "text": "OPEC\u2019s resilience test highlights the sector\u2019s ability to withstand oil price volatility, reinforcing confidence in supply stability.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.1,
-            "direction": "-",
-            "text": "-1.3% to -3.1%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The market\u2019s reaction to falling oil prices reflects broader concerns about commodity pricing dynamics.",
-          "forecast": {
-            "low": 1.3,
-            "high": 3.1,
-            "direction": "-",
-            "text": "-1.3% to -3.1%"
+            "low": 3.1,
+            "high": 7.4,
+            "direction": "+",
+            "text": "+3.1% to +7.4%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Bearish",
-      "score": 35,
-      "event_type": "rates",
+      "read": "Neutral",
+      "score": 45,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "The Financials sector is under pressure from a rates event, leading to a bearish sentiment of 35/100.",
+          "text": "Demand shock has pushed the Financials sector into a bearish stance.",
           "forecast": {
-            "low": 2.6,
-            "high": 6.5,
+            "low": 1.7,
+            "high": 3.9,
             "direction": "-",
-            "text": "-2.6% to -6.5%"
+            "text": "-1.7% to -3.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "South Korean investors are selling bank stocks as the won falls 1%, adding to sector weakness.",
+          "text": "Bank stocks in India fell amid Maharashtra farm relief and rising pension costs.",
           "forecast": {
-            "low": 2.6,
-            "high": 6.5,
+            "low": 1.7,
+            "high": 3.9,
             "direction": "-",
-            "text": "-2.6% to -6.5%"
+            "text": "-1.7% to -3.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Canadian bank stocks are being scrutinized for late 2026 performance, potentially dampening investor confidence.",
+          "text": "European bank stocks are poised for growth, adding complexity to the sector\u2019s outlook.",
           "forecast": {
-            "low": 2.6,
-            "high": 6.5,
+            "low": 1.7,
+            "high": 3.9,
             "direction": "-",
-            "text": "-2.6% to -6.5%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Continued consolidation in the China stock market may reduce liquidity and earnings for financial firms.",
-          "forecast": {
-            "low": 2.6,
-            "high": 6.5,
-            "direction": "-",
-            "text": "-2.6% to -6.5%"
+            "text": "-1.7% to -3.9%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Bearish",
-      "score": 39,
-      "event_type": "rates",
+      "read": "Neutral",
+      "score": 46,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Rates event dampens Healthcare sector sentiment",
+          "text": "Pfizer shares fell as a 2027 revenue outlook and a Wall Street price target adjustment dampened investor sentiment.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.0,
+            "low": 1.1,
+            "high": 2.7,
             "direction": "-",
-            "text": "-1.2% to -3.0%"
+            "text": "-1.1% to -2.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "Continued consolidation predicted for China stock market may pressure global healthcare valuations",
+          "text": "Pfizer shares slid 3.2% after the company\u2019s 2027 revenue outlook was seen as weaker than expected, offsetting the impact of a European cancer approval.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.0,
+            "low": 1.1,
+            "high": 2.7,
             "direction": "-",
-            "text": "-1.2% to -3.0%"
+            "text": "-1.1% to -2.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "Genomictree\u2019s licensing hopes lift biotech stocks, adding volatility to the sector",
+          "text": "The decline was further amplified by a downward revision of the price target by analysts, reflecting concerns over future earnings growth.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.0,
+            "low": 1.1,
+            "high": 2.7,
             "direction": "-",
-            "text": "-1.2% to -3.0%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "ASX healthcare stocks\u2019 movements reflect broader market uncertainty",
-          "forecast": {
-            "low": 1.2,
-            "high": 3.0,
-            "direction": "-",
-            "text": "-1.2% to -3.0%"
+            "text": "-1.1% to -2.7%"
           }
         }
       ]
@@ -236,47 +196,37 @@
     {
       "sector": "Technology",
       "read": "Neutral",
-      "score": 41,
-      "event_type": "rates",
+      "score": 50,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Technology sector bearish due to chip\u2011stock losses amid rate\u2011sensitive market sentiment.",
+          "text": "Strong performance of leading chipmakers, notably Nvidia and Arm, is driving the Technology sector higher amid a demand shock.",
           "forecast": {
-            "low": 2.9,
-            "high": 7.1,
-            "direction": "-",
-            "text": "-2.9% to -7.1%"
+            "low": 2.0,
+            "high": 4.5,
+            "direction": "+",
+            "text": "+2.0% to +4.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Dow and Nvidia hit new lows, dragging broader tech indices down.",
+          "text": "Nvidia leads Wall Street higher, even as most of the US stock market falls",
           "forecast": {
-            "low": 2.9,
-            "high": 7.1,
-            "direction": "-",
-            "text": "-2.9% to -7.1%"
+            "low": 2.0,
+            "high": 4.5,
+            "direction": "+",
+            "text": "+2.0% to +4.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Asian markets fell as chip stocks extended losses, signaling regional weakness.",
+          "text": "Arm Holdings climbs 7% amid a broad advance in chip stocks",
           "forecast": {
-            "low": 2.9,
-            "high": 7.1,
-            "direction": "-",
-            "text": "-2.9% to -7.1%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Consolidation pressure in China\u2019s tech market adds to downward momentum.",
-          "forecast": {
-            "low": 2.9,
-            "high": 7.1,
-            "direction": "-",
-            "text": "-2.9% to -7.1%"
+            "low": 2.0,
+            "high": 4.5,
+            "direction": "+",
+            "text": "+2.0% to +4.5%"
           }
         }
       ]

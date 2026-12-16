@@ -1,52 +1,52 @@
 {
-  "updated_at": "2026-12-16 01:51 UTC",
+  "updated_at": "2026-12-16 16:38 UTC",
   "market": "UK",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Staples",
       "read": "Neutral",
-      "score": 58,
+      "score": 50,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Consumer Staples sector remains bullish amid broader market volatility.",
+          "text": "Consumer Staples sentiment is mixed as the sector is weighed down by expectations of a BoE rate hike and broader FTSE 100 weakness.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.3,
+            "low": 1.0,
+            "high": 2.0,
             "direction": "+",
-            "text": "+1.2% to +2.3%"
+            "text": "+1.0% to +2.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "FTSE 100 drops as banks and oil stocks slide, indicating sector resilience to commodity and financial swings.",
+          "text": "FTSE 100 falls amid rate hike caution, reflecting sector-wide pressure",
           "forecast": {
-            "low": 1.2,
-            "high": 2.3,
+            "low": 1.0,
+            "high": 2.0,
             "direction": "+",
-            "text": "+1.2% to +2.3%"
+            "text": "+1.0% to +2.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "London\u2019s FTSE 100 falls amid muddy wage data, suggesting a cautious but stable environment for staples.",
+          "text": "UK business growth slowdown signals broader economic uncertainty",
           "forecast": {
-            "low": 1.2,
-            "high": 2.3,
+            "low": 1.0,
+            "high": 2.0,
             "direction": "+",
-            "text": "+1.2% to +2.3%"
+            "text": "+1.0% to +2.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Tesco\u2019s drone grocery delivery trial signals innovation and potential cost efficiencies within the sector.",
+          "text": "Unilever\u2019s focus on digital transformation highlights strategic shifts within the sector",
           "forecast": {
-            "low": 1.2,
-            "high": 2.3,
+            "low": 1.0,
+            "high": 2.0,
             "direction": "+",
-            "text": "+1.2% to +2.3%"
+            "text": "+1.0% to +2.0%"
           }
         }
       ]
@@ -54,47 +54,37 @@
     {
       "sector": "Energy",
       "read": "Bearish",
-      "score": 37,
+      "score": 40,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Oil stocks slide, dragging the Energy sector into a bearish stance.",
+          "text": "The Energy sector is being pressured by expectations of a Bank of England rate hike, which is dragging the broader market down.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.1,
+            "low": 1.2,
+            "high": 3.0,
             "direction": "-",
-            "text": "-1.3% to -3.1%"
+            "text": "-1.2% to -3.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Banks and oil stocks slide together, amplifying pressure on Energy shares.",
+          "text": "FTSE 100 falls as UK business growth slows, reflecting broader market weakness that impacts Energy stocks.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.1,
+            "low": 1.2,
+            "high": 3.0,
             "direction": "-",
-            "text": "-1.3% to -3.1%"
+            "text": "-1.2% to -3.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Muddy UK wage data has weighed on market sentiment, indirectly affecting Energy valuations.",
+          "text": "Sector weakness is highlighted by the FTSE 100 retreating 0.77% on rate hike caution, signalling a negative sentiment for Energy companies.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.1,
+            "low": 1.2,
+            "high": 3.0,
             "direction": "-",
-            "text": "-1.3% to -3.1%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "BP\u2019s fresh cost\u2011cutting overhaul has signaled potential earnings pressure for the sector.",
-          "forecast": {
-            "low": 1.3,
-            "high": 3.1,
-            "direction": "-",
-            "text": "-1.3% to -3.1%"
+            "text": "-1.2% to -3.0%"
           }
         }
       ]
@@ -102,37 +92,47 @@
     {
       "sector": "Financials",
       "read": "Neutral",
-      "score": 41,
+      "score": 44,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Financials sector is under pressure mainly because of the recent rate decision and related regulatory moves.",
+          "text": "The Financials sector is pressured by expectations of a Bank of England rate hike, leading to a decline in major financial stocks.",
           "forecast": {
-            "low": 2.4,
-            "high": 5.9,
+            "low": 2.2,
+            "high": 5.6,
             "direction": "-",
-            "text": "-2.4% to -5.9%"
+            "text": "-2.2% to -5.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Bank stocks have slid following the FCA\u2019s decision to drop its motor finance scheme, adding to sector weakness.",
+          "text": "FTSE 100 falls as HSBC shares slide and inflation eases",
           "forecast": {
-            "low": 2.4,
-            "high": 5.9,
+            "low": 2.2,
+            "high": 5.6,
             "direction": "-",
-            "text": "-2.4% to -5.9%"
+            "text": "-2.2% to -5.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "The FCA\u2019s motor finance U\u2011turn has further dented confidence in UK banks, amplifying the bearish sentiment.",
+          "text": "FTSE 100 Retreats 0.77% On Rate Hike Caution, Sector Weakness",
           "forecast": {
-            "low": 2.4,
-            "high": 5.9,
+            "low": 2.2,
+            "high": 5.6,
             "direction": "-",
-            "text": "-2.4% to -5.9%"
+            "text": "-2.2% to -5.6%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "London\u2019s FTSE 100 slides to near 3-week low ahead expected BoE hike",
+          "forecast": {
+            "low": 2.2,
+            "high": 5.6,
+            "direction": "-",
+            "text": "-2.2% to -5.6%"
           }
         }
       ]
@@ -140,12 +140,12 @@
     {
       "sector": "Healthcare",
       "read": "Neutral",
-      "score": 50,
+      "score": 51,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Healthcare sector remains flat as mixed earnings and macro data offset each other.",
+          "text": "The Healthcare sector is being weighed down by a broader market sell\u2011off driven by expectations of a Bank of England rate hike.",
           "forecast": {
             "low": 1.0,
             "high": 2.5,
@@ -155,7 +155,7 @@
         },
         {
           "role": "supporting",
-          "text": "AstraZeneca\u2019s announcement of new approaches to sustainable drug discovery signals potential upside for the sector.",
+          "text": "FTSE 100 falls as UK business growth slows, adding to sector pressure.",
           "forecast": {
             "low": 1.0,
             "high": 2.5,
@@ -165,7 +165,7 @@
         },
         {
           "role": "supporting",
-          "text": "GSK shares fell nearly 2% on a weak open and mixed technicals, indicating short\u2011term downside pressure.",
+          "text": "Sector weakness is evident as the FTSE 100 retreats on rate\u2011hike caution.",
           "forecast": {
             "low": 1.0,
             "high": 2.5,
@@ -175,7 +175,7 @@
         },
         {
           "role": "supporting",
-          "text": "London\u2019s FTSE 100 drop amid muddy UK wage data reflects broader market uncertainty that also impacts healthcare stocks.",
+          "text": "GSK shares fall nearly 2% amid weak open and mixed technicals, reflecting broader sentiment.",
           "forecast": {
             "low": 1.0,
             "high": 2.5,
@@ -188,47 +188,37 @@
     {
       "sector": "Materials",
       "read": "Neutral",
-      "score": 52,
+      "score": 48,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Materials sector remains mixed, largely due to the recent rates event.",
+          "text": "The Materials sector is being weighed down by expectations of a Bank of England rate hike, which has led to a broader FTSE 100 sell\u2011off.",
           "forecast": {
             "low": 1.6,
             "high": 3.6,
-            "direction": "+",
-            "text": "+1.6% to +3.6%"
+            "direction": "-",
+            "text": "-1.6% to -3.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "FTSE 100 fell 153 points as banks and oil stocks slid, weighing on the broader market including materials stocks.",
+          "text": "UK business growth is slowing, adding to pressure on the market.",
           "forecast": {
             "low": 1.6,
             "high": 3.6,
-            "direction": "+",
-            "text": "+1.6% to +3.6%"
+            "direction": "-",
+            "text": "-1.6% to -3.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "UK wage data was muddy, contributing to uncertainty and a broader sell\u2011off in the FTSE 100.",
+          "text": "The FTSE 100 fell as investors caution against a potential rate hike, weakening sector sentiment.",
           "forecast": {
             "low": 1.6,
             "high": 3.6,
-            "direction": "+",
-            "text": "+1.6% to +3.6%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Lucky Minerals Inc. signed a deal for the Gerido Project, indicating continued activity in the mining sub\u2011sector.",
-          "forecast": {
-            "low": 1.6,
-            "high": 3.6,
-            "direction": "+",
-            "text": "+1.6% to +3.6%"
+            "direction": "-",
+            "text": "-1.6% to -3.6%"
           }
         }
       ]
@@ -236,37 +226,37 @@
     {
       "sector": "Technology",
       "read": "Neutral",
-      "score": 53,
+      "score": 42,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Technology sector remains mixed as a rates event dominates market sentiment.",
+          "text": "The Technology sector is bearish mainly due to expectations of a Bank of England rate hike.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.4,
-            "direction": "+",
-            "text": "+2.7% to +6.4%"
+            "low": 2.9,
+            "high": 7.0,
+            "direction": "-",
+            "text": "-2.9% to -7.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Banks and oil stocks slide, exerting downward pressure on the broader index.",
+          "text": "FTSE 100 falls as UK business growth slows, putting pressure on tech stocks.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.4,
-            "direction": "+",
-            "text": "+2.7% to +6.4%"
+            "low": 2.9,
+            "high": 7.0,
+            "direction": "-",
+            "text": "-2.9% to -7.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "UK wage data has been muddy, adding uncertainty to the market outlook.",
+          "text": "Sector weakness is highlighted by the FTSE 100 retreating 0.77% amid rate hike caution.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.4,
-            "direction": "+",
-            "text": "+2.7% to +6.4%"
+            "low": 2.9,
+            "high": 7.0,
+            "direction": "-",
+            "text": "-2.9% to -7.0%"
           }
         }
       ]

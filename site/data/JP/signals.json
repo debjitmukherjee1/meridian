@@ -1,126 +1,176 @@
 {
-  "updated_at": "2026-12-16 01:51 UTC",
+  "updated_at": "2026-12-16 16:38 UTC",
   "market": "JP",
   "macro_theme": "Geopolitical conflict raises energy-sector risk",
   "signals": [
     {
       "sector": "Consumer Discretionary",
-      "read": "Bearish",
-      "score": 37,
+      "read": "Neutral",
+      "score": 55,
       "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "The EU proposal to exclude South Korean and Japanese electric\u2011vehicle exports threatens the consumer\u2011discretionary sector\u2019s supply chain, driving a bearish outlook.",
+          "text": "US\u2011China semiconductor cooperation is strengthening supply chains for consumer\u2011discretionary companies, lifting the sector\u2019s outlook.",
           "forecast": {
-            "low": 1.9,
-            "high": 4.4,
-            "direction": "-",
-            "text": "-1.9% to -4.4%"
+            "low": 1.7,
+            "high": 3.9,
+            "direction": "+",
+            "text": "+1.7% to +3.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japan\u2019s Nikkei falls as hawkish Fed outlook weighs on sentiment, dampening market confidence.",
+          "text": "SoftBank\u2019s 7.2% surge and Nikkei\u2019s rebound signal investor confidence in tech\u2011driven consumer firms.",
           "forecast": {
-            "low": 1.9,
-            "high": 4.4,
-            "direction": "-",
-            "text": "-1.9% to -4.4%"
+            "low": 1.7,
+            "high": 3.9,
+            "direction": "+",
+            "text": "+1.7% to +3.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Asian chip stocks extend losses, with SK\u202fHynix and Kioxia dropping over 4% and 3% respectively, underscoring supply\u2011chain pressure.",
+          "text": "Japanese automakers\u2019 shift to aluminium wiring to cut costs amid Chinese competition is likely to boost component sales for the sector.",
           "forecast": {
-            "low": 1.9,
-            "high": 4.4,
-            "direction": "-",
-            "text": "-1.9% to -4.4%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Wall Street losses and unsteady big\u2011tech stocks further erode sentiment, compounding the sector\u2019s downturn.",
-          "forecast": {
-            "low": 1.9,
-            "high": 4.4,
-            "direction": "-",
-            "text": "-1.9% to -4.4%"
+            "low": 1.7,
+            "high": 3.9,
+            "direction": "+",
+            "text": "+1.7% to +3.9%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Neutral",
-      "score": 43,
+      "read": "Bullish",
+      "score": 60,
       "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "No direct impact on the Energy sector can be inferred from the provided headlines.",
+          "text": "Interest from major trading houses in a potential TEPCO acquisition signals a boost for Japan\u2019s energy sector.",
           "forecast": {
-            "low": 4.6,
-            "high": 10.3,
-            "direction": "-",
-            "text": "-4.6% to -10.3%"
+            "low": 4.8,
+            "high": 10.8,
+            "direction": "+",
+            "text": "+4.8% to +10.8%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The involvement of Itochu and Mitsubishi suggests a strategic move to strengthen Japan\u2019s energy infrastructure and diversify its energy portfolio.",
+          "forecast": {
+            "low": 4.8,
+            "high": 10.8,
+            "direction": "+",
+            "text": "+4.8% to +10.8%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "A TEPCO deal could unlock opportunities for investment in renewable energy projects and grid modernization, aligning with global decarbonization trends.",
+          "forecast": {
+            "low": 4.8,
+            "high": 10.8,
+            "direction": "+",
+            "text": "+4.8% to +10.8%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Bearish",
-      "score": 31,
+      "read": "Neutral",
+      "score": 48,
       "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "The Financials sector is under pressure mainly because hawkish Fed expectations and broader tech\u2011sector sell\u2011offs are dragging down Asian markets, including key banking stocks.",
+          "text": "U.S.-China semiconductor cooperation and related geopolitical supply event is the primary driver behind the mixed sentiment in the Financials sector.",
           "forecast": {
-            "low": 1.4,
-            "high": 4.1,
+            "low": 1.0,
+            "high": 3.1,
             "direction": "-",
-            "text": "-1.4% to -4.1%"
+            "text": "-1.0% to -3.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Chip\u2011related stocks such as SK Hynix and Kioxia are falling over 4% and 3% respectively, pulling the Nikkei down.",
+          "text": "SoftBank Group\u2019s 7.2% surge on the day of the chip cooperation announcement helped lift the Nikkei and buoyed financials.",
           "forecast": {
-            "low": 1.4,
-            "high": 4.1,
+            "low": 1.0,
+            "high": 3.1,
             "direction": "-",
-            "text": "-1.4% to -4.1%"
+            "text": "-1.0% to -3.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Bank stocks in South Korea, Japan and the U.S. are declining in tandem, adding to the sector\u2019s weakness.",
+          "text": "Bank stocks in South Korea, the U.S. and Japan fell together, indicating a broader market uncertainty that offsets the positive chip news.",
           "forecast": {
-            "low": 1.4,
-            "high": 4.1,
+            "low": 1.0,
+            "high": 3.1,
             "direction": "-",
-            "text": "-1.4% to -4.1%"
+            "text": "-1.0% to -3.1%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The Nikkei\u2019s rebound after a 1,394\u2011point plunge shows that the chip cooperation has provided a short\u2011term support for financials, but the overall picture remains complex.",
+          "forecast": {
+            "low": 1.0,
+            "high": 3.1,
+            "direction": "-",
+            "text": "-1.0% to -3.1%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Neutral",
-      "score": 43,
+      "read": "Bullish",
+      "score": 60,
       "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "No clear impact on the Healthcare sector can be inferred from the provided headlines.",
+          "text": "The US\u2011China semiconductor cooperation is boosting the supply of advanced chips that power next\u2011generation medical devices, lifting the Healthcare sector.",
           "forecast": {
             "low": 0.6,
-            "high": 2.3,
-            "direction": "-",
-            "text": "-0.6% to -2.3%"
+            "high": 2.4,
+            "direction": "+",
+            "text": "+0.6% to +2.4%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The Nikkei rebound and SoftBank\u2019s 7.2% surge reflect broader market confidence that supports healthcare investment.",
+          "forecast": {
+            "low": 0.6,
+            "high": 2.4,
+            "direction": "+",
+            "text": "+0.6% to +2.4%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The U.S.\u2011China chip cooperation report signals a more reliable semiconductor supply chain for medical technology.",
+          "forecast": {
+            "low": 0.6,
+            "high": 2.4,
+            "direction": "+",
+            "text": "+0.6% to +2.4%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The positive sentiment in the Nikkei and related Asian stocks suggests a favorable environment for healthcare companies reliant on advanced electronics.",
+          "forecast": {
+            "low": 0.6,
+            "high": 2.4,
+            "direction": "+",
+            "text": "+0.6% to +2.4%"
           }
         }
       ]
@@ -128,47 +178,47 @@
     {
       "sector": "Industrials",
       "read": "Neutral",
-      "score": 42,
+      "score": 55,
       "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "The Industrials sector is under pressure mainly because a hawkish Fed outlook is dampening sentiment across Asian markets, including Japan and South Korea.",
+          "text": "U.S.-China semiconductor cooperation is boosting the Industrials sector.",
           "forecast": {
             "low": 1.7,
-            "high": 4.6,
-            "direction": "-",
-            "text": "-1.7% to -4.6%"
+            "high": 4.4,
+            "direction": "+",
+            "text": "+1.7% to +4.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Chip stocks in Japan and South Korea are extending losses, dragging down industrial shares.",
+          "text": "SoftBank Group\u2019s 7.2% surge reflects broader industrial gains linked to chip collaboration.",
           "forecast": {
             "low": 1.7,
-            "high": 4.6,
-            "direction": "-",
-            "text": "-1.7% to -4.6%"
+            "high": 4.4,
+            "direction": "+",
+            "text": "+1.7% to +4.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "The Nikkei and Kospi are falling nearly 2%, reflecting broader market weakness that impacts industrials.",
+          "text": "The Nikkei\u2019s rebound after a 1,394-point plunge signals renewed confidence in industrial stocks.",
           "forecast": {
             "low": 1.7,
-            "high": 4.6,
-            "direction": "-",
-            "text": "-1.7% to -4.6%"
+            "high": 4.4,
+            "direction": "+",
+            "text": "+1.7% to +4.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Global equity declines, with Wall Street losses echoing in Asian markets, add to the bearish sentiment.",
+          "text": "Hitachi Construction Machinery\u2019s stretched valuation suggests a nuanced, mixed outlook within the sector.",
           "forecast": {
             "low": 1.7,
-            "high": 4.6,
-            "direction": "-",
-            "text": "-1.7% to -4.6%"
+            "high": 4.4,
+            "direction": "+",
+            "text": "+1.7% to +4.4%"
           }
         }
       ]
@@ -176,47 +226,47 @@
     {
       "sector": "Technology",
       "read": "Bearish",
-      "score": 36,
+      "score": 39,
       "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "The Technology sector is bearish mainly because chip stocks in Japan and South Korea are falling sharply amid a hawkish Fed outlook.",
+          "text": "Geopolitical tensions over U.S.-China semiconductor cooperation are dampening the Technology sector.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.8,
+            "low": 1.2,
+            "high": 3.7,
             "direction": "-",
-            "text": "-1.3% to -3.8%"
+            "text": "-1.2% to -3.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "Nikkei and Kospi drops are driven by significant declines in SK Hynix and Kioxia, key chip makers.",
+          "text": "SoftBank Group\u2019s 7.2% surge is offset by broader sector weakness amid the supply\u2011chain uncertainty.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.8,
+            "low": 1.2,
+            "high": 3.7,
             "direction": "-",
-            "text": "-1.3% to -3.8%"
+            "text": "-1.2% to -3.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "The Fed\u2019s hawkish stance is weighing on sentiment, contributing to broader market sell\u2011offs.",
+          "text": "U.S. trade curbs expose Japan chip\u2011gear stocks to risk, adding to sector volatility.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.8,
+            "low": 1.2,
+            "high": 3.7,
             "direction": "-",
-            "text": "-1.3% to -3.8%"
+            "text": "-1.2% to -3.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "SoftBank\u2019s widening CDS spread signals heightened credit risk, adding to negative sentiment in the sector.",
+          "text": "The recent U.S.-China chip cooperation announcement has not translated into sustained market confidence, keeping sentiment bearish.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.8,
+            "low": 1.2,
+            "high": 3.7,
             "direction": "-",
-            "text": "-1.3% to -3.8%"
+            "text": "-1.2% to -3.7%"
           }
         }
       ]
