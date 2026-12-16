@@ -1,100 +1,90 @@
 {
-  "updated_at": "2026-12-15 00:20 UTC",
+  "updated_at": "2026-12-16 01:51 UTC",
   "market": "IN",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
       "read": "Neutral",
-      "score": 51,
+      "score": 48,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Discretionary sector is experiencing mixed sentiment largely due to the impact of a recent rates event, which has heightened market volatility.",
+          "text": "Mixed sentiment in the Consumer Discretionary sector is largely driven by the impact of the upcoming rates event.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.6,
-            "direction": "+",
-            "text": "+2.0% to +4.6%"
+            "low": 2.1,
+            "high": 4.7,
+            "direction": "-",
+            "text": "-2.1% to -4.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "Profit-taking in IT and FMCG shares has kept overall market activity flat, dampening sector momentum.",
+          "text": "Inflation concerns are dampening market enthusiasm, as seen in the Sensex decline linked to inflation fears.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.6,
-            "direction": "+",
-            "text": "+2.0% to +4.6%"
+            "low": 2.1,
+            "high": 4.7,
+            "direction": "-",
+            "text": "-2.1% to -4.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "Awaiting inflation data has led investors to adopt a cautious stance, contributing to the sector\u2019s indecision.",
+          "text": "The interim US\u2011India trade deal has provided a short\u2011term lift but its effect is limited, leaving the sector largely flat.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.6,
-            "direction": "+",
-            "text": "+2.0% to +4.6%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "A breakthrough in India\u2011US trade deal negotiations has spurred a brief rally in the GIFT Nifty, adding to the sector\u2019s mixed outlook.",
-          "forecast": {
-            "low": 2.0,
-            "high": 4.6,
-            "direction": "+",
-            "text": "+2.0% to +4.6%"
+            "low": 2.1,
+            "high": 4.7,
+            "direction": "-",
+            "text": "-2.1% to -4.7%"
           }
         }
       ]
     },
     {
       "sector": "Consumer Staples",
-      "read": "Neutral",
-      "score": 52,
+      "read": "Bullish",
+      "score": 65,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Consumer Staples sector remains flat as market volatility offsets rate\u2011sensitive upside.",
+          "text": "The Consumer Staples sector is experiencing a bullish sentiment driven by expectations of favorable interest rate movements.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.1,
+            "low": 1.3,
+            "high": 2.6,
             "direction": "+",
-            "text": "+1.0% to +2.1%"
+            "text": "+1.3% to +2.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Profit\u2011taking in FMCG shares keeps the sector\u2019s upside muted",
+          "text": "Indian stock markets reacted positively to an interim US trade deal, indicating broader market optimism that benefits defensive sectors.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.1,
+            "low": 1.3,
+            "high": 2.6,
             "direction": "+",
-            "text": "+1.0% to +2.1%"
+            "text": "+1.3% to +2.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Inflation data releases have not yet clarified the impact of rising rates",
+          "text": "The anticipation of US inflation data influencing gold and rates suggests a potential easing of borrowing costs, which can support consumer staples earnings.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.1,
+            "low": 1.3,
+            "high": 2.6,
             "direction": "+",
-            "text": "+1.0% to +2.1%"
+            "text": "+1.3% to +2.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Positive trade\u2011deal news has not translated into significant sector momentum",
+          "text": "The overall market rally, reflected in the Sensex and Nifty 50 gains, supports the sector\u2019s positive outlook by boosting investor confidence.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.1,
+            "low": 1.3,
+            "high": 2.6,
             "direction": "+",
-            "text": "+1.0% to +2.1%"
+            "text": "+1.3% to +2.6%"
           }
         }
       ]
@@ -102,113 +92,113 @@
     {
       "sector": "Energy",
       "read": "Neutral",
-      "score": 55,
+      "score": 52,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Energy sector is benefiting from a recent rates event that has lifted investor sentiment and supported commodity prices.",
+          "text": "The Energy sector\u2019s mixed sentiment (52/100) is primarily driven by the upcoming rates event.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
+            "low": 1.0,
+            "high": 2.6,
             "direction": "+",
-            "text": "+1.1% to +2.8%"
+            "text": "+1.0% to +2.6%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Neutral",
-      "score": 48,
-      "event_type": "rates",
-      "drivers": [
-        {
-          "role": "main",
-          "text": "Mixed sentiment in the Financials sector is driven by inflation data expectations and pressure on bank stocks.",
-          "forecast": {
-            "low": 2.1,
-            "high": 5.2,
-            "direction": "-",
-            "text": "-2.1% to -5.2%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Inflation data is awaited, influencing market sentiment.",
-          "forecast": {
-            "low": 2.1,
-            "high": 5.2,
-            "direction": "-",
-            "text": "-2.1% to -5.2%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Bank stocks are trading lower, raising concerns for the sector.",
-          "forecast": {
-            "low": 2.1,
-            "high": 5.2,
-            "direction": "-",
-            "text": "-2.1% to -5.2%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "A Supreme Court judgment on pension updation is affecting some private bank stocks.",
-          "forecast": {
-            "low": 2.1,
-            "high": 5.2,
-            "direction": "-",
-            "text": "-2.1% to -5.2%"
-          }
-        }
-      ]
-    },
-    {
-      "sector": "Healthcare",
       "read": "Bullish",
       "score": 61,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Healthcare sector\u2019s bullish sentiment is primarily driven by the recent rates event.",
+          "text": "The Financials sector is currently bullish, driven primarily by expectations of a favorable rates event.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.0,
+            "low": 2.4,
+            "high": 6.1,
             "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "text": "+2.4% to +6.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "GIFT Nifty\u2019s rise on reports of a breakthrough in India\u2011US trade deal negotiations",
+          "text": "Indian stock markets reacted positively to an interim US trade deal, boosting sentiment for financials.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.0,
+            "low": 2.4,
+            "high": 6.1,
             "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "text": "+2.4% to +6.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "BE Semiconductor\u2019s rating upgrade following an improved thesis",
+          "text": "Inflation concerns are influencing market dynamics, with recent data suggesting a potential easing of rate pressures.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.0,
+            "low": 2.4,
+            "high": 6.1,
             "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "text": "+2.4% to +6.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "BGT\u2019s rating upgrade highlighting potential benefits from higher rates",
+          "text": "The Nifty\u2019s movement around the 26,000 level indicates sensitivity to broader macroeconomic signals that could impact financial sector earnings.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.0,
+            "low": 2.4,
+            "high": 6.1,
             "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "text": "+2.4% to +6.1%"
+          }
+        }
+      ]
+    },
+    {
+      "sector": "Healthcare",
+      "read": "Neutral",
+      "score": 50,
+      "event_type": "rates",
+      "drivers": [
+        {
+          "role": "main",
+          "text": "Regulatory updates and mixed study outcomes create a mixed outlook for the Healthcare sector.",
+          "forecast": {
+            "low": 1.0,
+            "high": 2.5,
+            "direction": "+",
+            "text": "+1.0% to +2.5%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Pharma stocks split after a stroke study stumble and an FDA letter, dampening investor sentiment.",
+          "forecast": {
+            "low": 1.0,
+            "high": 2.5,
+            "direction": "+",
+            "text": "+1.0% to +2.5%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "A new rhythm deal report adds uncertainty to earnings expectations for healthcare companies.",
+          "forecast": {
+            "low": 1.0,
+            "high": 2.5,
+            "direction": "+",
+            "text": "+1.0% to +2.5%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "SEBI\u2019s easing of executive pay disclosure norms for asset management firms may influence capital allocation to healthcare assets.",
+          "forecast": {
+            "low": 1.0,
+            "high": 2.5,
+            "direction": "+",
+            "text": "+1.0% to +2.5%"
           }
         }
       ]
@@ -216,37 +206,47 @@
     {
       "sector": "Technology",
       "read": "Neutral",
-      "score": 47,
+      "score": 56,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Mixed sentiment in the Technology sector is driven by profit\u2011taking and inflation data, with IT stocks showing limited upside.",
+          "text": "Technology sector bullish due to a rates event.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.4,
-            "direction": "-",
-            "text": "-2.7% to -6.4%"
+            "low": 2.8,
+            "high": 6.7,
+            "direction": "+",
+            "text": "+2.8% to +6.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "Profit\u2011taking in IT shares has kept gains muted, keeping the sector\u2019s performance flat.",
+          "text": "AI demand potentially priced in for Infosys",
           "forecast": {
-            "low": 2.7,
-            "high": 6.4,
-            "direction": "-",
-            "text": "-2.7% to -6.4%"
+            "low": 2.8,
+            "high": 6.7,
+            "direction": "+",
+            "text": "+2.8% to +6.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "Inflation data releases are weighing on investor sentiment, dampening enthusiasm for technology stocks.",
+          "text": "Earnings outlook influencing next market rally",
           "forecast": {
-            "low": 2.7,
-            "high": 6.4,
-            "direction": "-",
-            "text": "-2.7% to -6.4%"
+            "low": 2.8,
+            "high": 6.7,
+            "direction": "+",
+            "text": "+2.8% to +6.7%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Positive reaction to interim US trade deal boosting market sentiment",
+          "forecast": {
+            "low": 2.8,
+            "high": 6.7,
+            "direction": "+",
+            "text": "+2.8% to +6.7%"
           }
         }
       ]

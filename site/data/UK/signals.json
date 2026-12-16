@@ -1,128 +1,138 @@
 {
-  "updated_at": "2026-12-15 00:20 UTC",
+  "updated_at": "2026-12-16 01:51 UTC",
   "market": "UK",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Staples",
       "read": "Neutral",
-      "score": 52,
+      "score": 58,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Staples sector remains mixed, with rate-sensitive sentiment tempered by broader market weakness while a positive upgrade to Tesco offers a counterbalancing lift.",
+          "text": "Consumer Staples sector remains bullish amid broader market volatility.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.1,
+            "low": 1.2,
+            "high": 2.3,
             "direction": "+",
-            "text": "+1.0% to +2.1%"
+            "text": "+1.2% to +2.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Miners drag the FTSE 100 lower and the pound slides, weighing on the sector\u2019s overall sentiment.",
+          "text": "FTSE 100 drops as banks and oil stocks slide, indicating sector resilience to commodity and financial swings.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.1,
+            "low": 1.2,
+            "high": 2.3,
             "direction": "+",
-            "text": "+1.0% to +2.1%"
+            "text": "+1.2% to +2.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Tesco\u2019s upgrade by Jefferies highlights potential growth from grocery consolidation, providing a supportive catalyst for the sector.",
+          "text": "London\u2019s FTSE 100 falls amid muddy wage data, suggesting a cautious but stable environment for staples.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.1,
+            "low": 1.2,
+            "high": 2.3,
             "direction": "+",
-            "text": "+1.0% to +2.1%"
+            "text": "+1.2% to +2.3%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Tesco\u2019s drone grocery delivery trial signals innovation and potential cost efficiencies within the sector.",
+          "forecast": {
+            "low": 1.2,
+            "high": 2.3,
+            "direction": "+",
+            "text": "+1.2% to +2.3%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Neutral",
-      "score": 49,
-      "event_type": "rates",
-      "drivers": [
-        {
-          "role": "main",
-          "text": "Energy sector sentiment remains mixed, largely due to uncertainty around oil prices and currency movements.",
-          "forecast": {
-            "low": 1.0,
-            "high": 2.5,
-            "direction": "-",
-            "text": "-1.0% to -2.5%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "BP shares are sensitive to oil price swings, which are currently volatile.",
-          "forecast": {
-            "low": 1.0,
-            "high": 2.5,
-            "direction": "-",
-            "text": "-1.0% to -2.5%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The pound\u2019s depreciation raises import costs for energy companies, adding pressure.",
-          "forecast": {
-            "low": 1.0,
-            "high": 2.5,
-            "direction": "-",
-            "text": "-1.0% to -2.5%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "A broader miner slump in the FTSE 100 has reduced the sector\u2019s weighting in the index, dampening overall performance.",
-          "forecast": {
-            "low": 1.0,
-            "high": 2.5,
-            "direction": "-",
-            "text": "-1.0% to -2.5%"
-          }
-        }
-      ]
-    },
-    {
-      "sector": "Financials",
       "read": "Bearish",
       "score": 37,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Financials sector is being weighed down by a weaker sterling and a slump in mining shares, which are dragging the FTSE 100 lower.",
+          "text": "Oil stocks slide, dragging the Energy sector into a bearish stance.",
           "forecast": {
-            "low": 2.5,
-            "high": 6.3,
+            "low": 1.3,
+            "high": 3.1,
             "direction": "-",
-            "text": "-2.5% to -6.3%"
+            "text": "-1.3% to -3.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Mining shares have slumped, contributing to the broader market decline.",
+          "text": "Banks and oil stocks slide together, amplifying pressure on Energy shares.",
           "forecast": {
-            "low": 2.5,
-            "high": 6.3,
+            "low": 1.3,
+            "high": 3.1,
             "direction": "-",
-            "text": "-2.5% to -6.3%"
+            "text": "-1.3% to -3.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "The pound has slid to a one\u2011year low, adding pressure on financial\u2011sector stocks.",
+          "text": "Muddy UK wage data has weighed on market sentiment, indirectly affecting Energy valuations.",
           "forecast": {
-            "low": 2.5,
-            "high": 6.3,
+            "low": 1.3,
+            "high": 3.1,
             "direction": "-",
-            "text": "-2.5% to -6.3%"
+            "text": "-1.3% to -3.1%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "BP\u2019s fresh cost\u2011cutting overhaul has signaled potential earnings pressure for the sector.",
+          "forecast": {
+            "low": 1.3,
+            "high": 3.1,
+            "direction": "-",
+            "text": "-1.3% to -3.1%"
+          }
+        }
+      ]
+    },
+    {
+      "sector": "Financials",
+      "read": "Neutral",
+      "score": 41,
+      "event_type": "rates",
+      "drivers": [
+        {
+          "role": "main",
+          "text": "The Financials sector is under pressure mainly because of the recent rate decision and related regulatory moves.",
+          "forecast": {
+            "low": 2.4,
+            "high": 5.9,
+            "direction": "-",
+            "text": "-2.4% to -5.9%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Bank stocks have slid following the FCA\u2019s decision to drop its motor finance scheme, adding to sector weakness.",
+          "forecast": {
+            "low": 2.4,
+            "high": 5.9,
+            "direction": "-",
+            "text": "-2.4% to -5.9%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The FCA\u2019s motor finance U\u2011turn has further dented confidence in UK banks, amplifying the bearish sentiment.",
+          "forecast": {
+            "low": 2.4,
+            "high": 5.9,
+            "direction": "-",
+            "text": "-2.4% to -5.9%"
           }
         }
       ]
@@ -130,37 +140,47 @@
     {
       "sector": "Healthcare",
       "read": "Neutral",
-      "score": 45,
+      "score": 50,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Healthcare sector is under pressure primarily due to weak GSK shares amid broader market sell\u2011off.",
+          "text": "The Healthcare sector remains flat as mixed earnings and macro data offset each other.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
-            "direction": "-",
-            "text": "-1.1% to -2.8%"
+            "low": 1.0,
+            "high": 2.5,
+            "direction": "+",
+            "text": "+1.0% to +2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Miners slump and sterling slide are dragging the FTSE 100 lower, contributing to a negative market backdrop.",
+          "text": "AstraZeneca\u2019s announcement of new approaches to sustainable drug discovery signals potential upside for the sector.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
-            "direction": "-",
-            "text": "-1.1% to -2.8%"
+            "low": 1.0,
+            "high": 2.5,
+            "direction": "+",
+            "text": "+1.0% to +2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "GSK shares fell around 1.5% as sellers extended pressure after a weak opening, reflecting sector\u2011specific weakness.",
+          "text": "GSK shares fell nearly 2% on a weak open and mixed technicals, indicating short\u2011term downside pressure.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
-            "direction": "-",
-            "text": "-1.1% to -2.8%"
+            "low": 1.0,
+            "high": 2.5,
+            "direction": "+",
+            "text": "+1.0% to +2.5%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "London\u2019s FTSE 100 drop amid muddy UK wage data reflects broader market uncertainty that also impacts healthcare stocks.",
+          "forecast": {
+            "low": 1.0,
+            "high": 2.5,
+            "direction": "+",
+            "text": "+1.0% to +2.5%"
           }
         }
       ]
@@ -168,37 +188,47 @@
     {
       "sector": "Materials",
       "read": "Neutral",
-      "score": 43,
+      "score": 52,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Rate\u2011driven sterling weakness is dragging miners and the broader Materials sector lower.",
+          "text": "The Materials sector remains mixed, largely due to the recent rates event.",
           "forecast": {
-            "low": 1.7,
-            "high": 4.0,
-            "direction": "-",
-            "text": "-1.7% to -4.0%"
+            "low": 1.6,
+            "high": 3.6,
+            "direction": "+",
+            "text": "+1.6% to +3.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Miners slump as the pound hits a one\u2011year low, weakening commodity\u2011heavy stocks.",
+          "text": "FTSE 100 fell 153 points as banks and oil stocks slid, weighing on the broader market including materials stocks.",
           "forecast": {
-            "low": 1.7,
-            "high": 4.0,
-            "direction": "-",
-            "text": "-1.7% to -4.0%"
+            "low": 1.6,
+            "high": 3.6,
+            "direction": "+",
+            "text": "+1.6% to +3.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "FTSE 100 falls as mining shares slide, reflecting broader sector pressure.",
+          "text": "UK wage data was muddy, contributing to uncertainty and a broader sell\u2011off in the FTSE 100.",
           "forecast": {
-            "low": 1.7,
-            "high": 4.0,
-            "direction": "-",
-            "text": "-1.7% to -4.0%"
+            "low": 1.6,
+            "high": 3.6,
+            "direction": "+",
+            "text": "+1.6% to +3.6%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Lucky Minerals Inc. signed a deal for the Gerido Project, indicating continued activity in the mining sub\u2011sector.",
+          "forecast": {
+            "low": 1.6,
+            "high": 3.6,
+            "direction": "+",
+            "text": "+1.6% to +3.6%"
           }
         }
       ]
@@ -206,37 +236,37 @@
     {
       "sector": "Technology",
       "read": "Neutral",
-      "score": 52,
+      "score": 53,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Technology sector remains mixed as broader market volatility and currency weakness outweigh sector\u2011specific catalysts.",
+          "text": "Technology sector remains mixed as a rates event dominates market sentiment.",
           "forecast": {
-            "low": 2.6,
-            "high": 6.2,
+            "low": 2.7,
+            "high": 6.4,
             "direction": "+",
-            "text": "+2.6% to +6.2%"
+            "text": "+2.7% to +6.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Market\u2011wide sell\u2011off in the FTSE 100 driven by mining shares and a weaker pound.",
+          "text": "Banks and oil stocks slide, exerting downward pressure on the broader index.",
           "forecast": {
-            "low": 2.6,
-            "high": 6.2,
+            "low": 2.7,
+            "high": 6.4,
             "direction": "+",
-            "text": "+2.6% to +6.2%"
+            "text": "+2.7% to +6.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Rate\u2011sensitive sentiment continues to weigh on tech valuations.",
+          "text": "UK wage data has been muddy, adding uncertainty to the market outlook.",
           "forecast": {
-            "low": 2.6,
-            "high": 6.2,
+            "low": 2.7,
+            "high": 6.4,
             "direction": "+",
-            "text": "+2.6% to +6.2%"
+            "text": "+2.7% to +6.4%"
           }
         }
       ]

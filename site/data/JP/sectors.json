@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-15 00:20 UTC",
+  "updated_at": "2026-12-16 01:51 UTC",
   "market": "JP",
   "index": "Nikkei 225",
-  "macro_theme": "Consumer demand signals dominate headlines",
-  "macro_score": 62,
-  "macro_explanation": "Broad-market headlines scored 62/100 by the model (bullish); this is the macro overlay.",
+  "macro_theme": "Geopolitical conflict raises energy-sector risk",
+  "macro_score": 17,
+  "macro_explanation": "Broad-market headlines scored 17/100 by the model (bearish); this is the macro overlay.",
   "sectors": [
     {
       "name": "Consumer Discretionary",
-      "score": 61,
-      "label": "Bullish"
+      "score": 37,
+      "label": "Bearish"
     },
     {
       "name": "Energy",
-      "score": 61,
-      "label": "Bullish"
+      "score": 43,
+      "label": "Neutral"
     },
     {
       "name": "Financials",
-      "score": 62,
-      "label": "Bullish"
+      "score": 31,
+      "label": "Bearish"
     },
     {
       "name": "Healthcare",
-      "score": 63,
-      "label": "Bullish"
+      "score": 43,
+      "label": "Neutral"
     },
     {
       "name": "Industrials",
-      "score": 58,
+      "score": 42,
       "label": "Neutral"
     },
     {
       "name": "Technology",
-      "score": 55,
-      "label": "Neutral"
+      "score": 36,
+      "label": "Bearish"
     }
   ]
 }
