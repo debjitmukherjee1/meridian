@@ -1,100 +1,80 @@
 {
-  "updated_at": "2026-12-16 16:38 UTC",
+  "updated_at": "2026-12-17 12:16 UTC",
   "market": "IN",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
       "read": "Neutral",
-      "score": 51,
+      "score": 50,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Discretionary sector is being weighed down by a rates event, dampening overall sentiment.",
+          "text": "Consumer Discretionary sentiment remains mixed as gains in healthcare, banking and pharma stocks are offset by declines in IT and auto shares.",
           "forecast": {
             "low": 2.0,
-            "high": 4.6,
+            "high": 4.5,
             "direction": "+",
-            "text": "+2.0% to +4.6%"
+            "text": "+2.0% to +4.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "FII inflows of Rs\u202f1,984\u202fcrore on Dec\u202f16 signal continued foreign interest, but DIIs sold Rs\u202f426\u202fcrore, adding pressure.",
+          "text": "Healthcare and banking stocks buoy the sector, while pharma gains add to the positive tailwinds.",
           "forecast": {
             "low": 2.0,
-            "high": 4.6,
+            "high": 4.5,
             "direction": "+",
-            "text": "+2.0% to +4.6%"
+            "text": "+2.0% to +4.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Tata Motors\u2019 Rs\u202f4,000\u202fcrore investment in a new manufacturing unit in Gujarat highlights sector\u2011specific growth initiatives.",
+          "text": "IT and auto shares fall, pulling the overall sector down and creating a complex picture.",
           "forecast": {
             "low": 2.0,
-            "high": 4.6,
+            "high": 4.5,
             "direction": "+",
-            "text": "+2.0% to +4.6%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Kotak\u2019s downgrade of TVS Motor reflects concerns over the auto segment, contributing to mixed sentiment within the broader discretionary space.",
-          "forecast": {
-            "low": 2.0,
-            "high": 4.6,
-            "direction": "+",
-            "text": "+2.0% to +4.6%"
+            "text": "+2.0% to +4.5%"
           }
         }
       ]
     },
     {
       "sector": "Consumer Staples",
-      "read": "Neutral",
-      "score": 43,
+      "read": "Bullish",
+      "score": 63,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Consumer Staples are bearish as the broader market selloff, driven by inflation and drought concerns, has pressured the sector.",
+          "text": "Consumer staples remain bullish as the decline in Patanjali Foods is offset by broader market gains.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.3,
-            "direction": "-",
-            "text": "-1.1% to -2.3%"
+            "low": 1.3,
+            "high": 2.5,
+            "direction": "+",
+            "text": "+1.3% to +2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Sensex crashed 929 points, reflecting a risk\u2011off sentiment that has weighed on consumer staples stocks.",
+          "text": "Buying in healthcare and bank stocks boosts overall market sentiment",
           "forecast": {
-            "low": 1.1,
-            "high": 2.3,
-            "direction": "-",
-            "text": "-1.1% to -2.3%"
+            "low": 1.3,
+            "high": 2.5,
+            "direction": "+",
+            "text": "+1.3% to +2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Drought and inflation worries spread across the market, increasing uncertainty for staples businesses.",
+          "text": "Optimism over the EU trade deal supports positive market momentum",
           "forecast": {
-            "low": 1.1,
-            "high": 2.3,
-            "direction": "-",
-            "text": "-1.1% to -2.3%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Despite FII inflows, DIIs sold Rs\u202f426\u202fcr, indicating mixed investor confidence in the sector.",
-          "forecast": {
-            "low": 1.1,
-            "high": 2.3,
-            "direction": "-",
-            "text": "-1.1% to -2.3%"
+            "low": 1.3,
+            "high": 2.5,
+            "direction": "+",
+            "text": "+1.3% to +2.5%"
           }
         }
       ]
@@ -102,181 +82,161 @@
     {
       "sector": "Energy",
       "read": "Neutral",
-      "score": 49,
+      "score": 57,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Energy sector is experiencing heightened volatility amid a sharp market downturn.",
+          "text": "Potential revival of investor interest in the Energy sector driven by the prospect of a new Venezuela oil deal.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.5,
-            "direction": "-",
-            "text": "-1.0% to -2.5%"
+            "low": 1.1,
+            "high": 2.9,
+            "direction": "+",
+            "text": "+1.1% to +2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Sensex crash and Nifty decline signal broad market weakness.",
+          "text": "Reliance Industries\u2019 recent 10% stock decline may prompt investors to seek alternative energy opportunities.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.5,
-            "direction": "-",
-            "text": "-1.0% to -2.5%"
+            "low": 1.1,
+            "high": 2.9,
+            "direction": "+",
+            "text": "+1.1% to +2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Foreign institutional investors are still buying, indicating selective support.",
+          "text": "The announced Venezuela oil deal could improve supply outlook and attract capital to energy stocks.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.5,
-            "direction": "-",
-            "text": "-1.0% to -2.5%"
+            "low": 1.1,
+            "high": 2.9,
+            "direction": "+",
+            "text": "+1.1% to +2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Domestic institutional investors are selling, adding to downward pressure.",
+          "text": "Overall market sentiment remains bullish, supporting a positive outlook for the sector.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.5,
-            "direction": "-",
-            "text": "-1.0% to -2.5%"
+            "low": 1.1,
+            "high": 2.9,
+            "direction": "+",
+            "text": "+1.1% to +2.9%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Bearish",
-      "score": 28,
+      "read": "Neutral",
+      "score": 58,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Financials sector is under pressure as a sharp market sell\u2011off, triggered by a rates event, has led to a significant decline in bank stocks.",
+          "text": "Recovery in bank and PSU bank stocks is the primary driver of the bullish sentiment in the Financials sector.",
           "forecast": {
-            "low": 2.9,
-            "high": 7.2,
-            "direction": "-",
-            "text": "-2.9% to -7.2%"
+            "low": 2.3,
+            "high": 5.8,
+            "direction": "+",
+            "text": "+2.3% to +5.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "FII inflow of \u20b91,984 crore amid a broader market crash shows mixed investor sentiment.",
+          "text": "Pharma and PSU bank stocks have recovered, lifting the broader market.",
           "forecast": {
-            "low": 2.9,
-            "high": 7.2,
-            "direction": "-",
-            "text": "-2.9% to -7.2%"
+            "low": 2.3,
+            "high": 5.8,
+            "direction": "+",
+            "text": "+2.3% to +5.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "PSU banks are sliding, with 78 stocks adding shorts in the F&O buildup report.",
+          "text": "The India VIX fell to 14.11, indicating reduced market volatility and supporting financial stocks.",
           "forecast": {
-            "low": 2.9,
-            "high": 7.2,
-            "direction": "-",
-            "text": "-2.9% to -7.2%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The market crash, with Sensex falling 929 points, has amplified selling pressure on financials.",
-          "forecast": {
-            "low": 2.9,
-            "high": 7.2,
-            "direction": "-",
-            "text": "-2.9% to -7.2%"
+            "low": 2.3,
+            "high": 5.8,
+            "direction": "+",
+            "text": "+2.3% to +5.8%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Neutral",
-      "score": 49,
+      "read": "Bullish",
+      "score": 65,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Mixed sentiment in the Healthcare sector is primarily driven by a rates event.",
+          "text": "Healthcare stocks are driving a bullish sentiment in the sector.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.5,
-            "direction": "-",
-            "text": "-1.0% to -2.5%"
+            "low": 1.3,
+            "high": 3.2,
+            "direction": "+",
+            "text": "+1.3% to +3.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "FII inflows of \u20b91,984 crore on December\u202f16 suggest continued foreign interest.",
+          "text": "Bank stocks are also contributing to the sector\u2019s positive momentum.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.5,
-            "direction": "-",
-            "text": "-1.0% to -2.5%"
+            "low": 1.3,
+            "high": 3.2,
+            "direction": "+",
+            "text": "+1.3% to +3.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "DIIs sold \u20b9426 crore, indicating domestic selling pressure.",
+          "text": "Optimism over the EU trade deal is boosting investor confidence in healthcare equities.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.5,
-            "direction": "-",
-            "text": "-1.0% to -2.5%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The broader market saw a Sensex crash of 929 points, reflecting overall volatility that can impact sector performance.",
-          "forecast": {
-            "low": 1.0,
-            "high": 2.5,
-            "direction": "-",
-            "text": "-1.0% to -2.5%"
+            "low": 1.3,
+            "high": 3.2,
+            "direction": "+",
+            "text": "+1.3% to +3.2%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Bearish",
-      "score": 27,
+      "read": "Neutral",
+      "score": 46,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "IT stocks tumbling nearly 3% has dragged the Technology sector into a bearish stance.",
+          "text": "IT shares decline weighed on the Technology sector, contributing to its mixed outlook.",
           "forecast": {
-            "low": 3.6,
-            "high": 8.8,
+            "low": 2.7,
+            "high": 6.5,
             "direction": "-",
-            "text": "-3.6% to -8.8%"
+            "text": "-2.7% to -6.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Sensex fell 1.10% and Nifty slipped 0.96% as IT stocks declined sharply.",
+          "text": "Healthcare and bank stocks buying provided some support to the broader market.",
           "forecast": {
-            "low": 3.6,
-            "high": 8.8,
+            "low": 2.7,
+            "high": 6.5,
             "direction": "-",
-            "text": "-3.6% to -8.8%"
+            "text": "-2.7% to -6.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "FII continued buying with a Rs 1,984 crore inflow, but DIIs sold Rs 426 crore, adding pressure on the sector.",
+          "text": "Optimism over the EU trade deal added a positive backdrop for the sector.",
           "forecast": {
-            "low": 3.6,
-            "high": 8.8,
+            "low": 2.7,
+            "high": 6.5,
             "direction": "-",
-            "text": "-3.6% to -8.8%"
+            "text": "-2.7% to -6.5%"
           }
         }
       ]

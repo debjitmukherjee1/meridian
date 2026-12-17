@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-16 16:38 UTC",
+  "updated_at": "2026-12-17 12:16 UTC",
   "market": "US",
   "macro_theme": "Consumer demand signals dominate headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
-      "read": "Neutral",
-      "score": 55,
+      "read": "Bullish",
+      "score": 60,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Resilient consumer spending amid a sharp slowdown in overall economic activity supports the Consumer Discretionary sector.",
+          "text": "A modest 0.2% rise in Mexican retail sales signals a demand shock that supports the Consumer Discretionary sector.",
           "forecast": {
-            "low": 2.8,
-            "high": 6.1,
+            "low": 3.0,
+            "high": 6.6,
             "direction": "+",
-            "text": "+2.8% to +6.1%"
+            "text": "+3.0% to +6.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Nvidia\u2019s strong performance lifts broader market sentiment, benefiting discretionary stocks.",
+          "text": "U.S. real retail sales remain below pre\u2011pandemic trend, highlighting the relative strength of Mexico\u2019s consumer activity.",
           "forecast": {
-            "low": 2.8,
-            "high": 6.1,
+            "low": 3.0,
+            "high": 6.6,
             "direction": "+",
-            "text": "+2.8% to +6.1%"
+            "text": "+3.0% to +6.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "The Santa Claus Rally\u2019s potential to break a three\u2011year losing streak could boost short\u2011term demand for discretionary goods.",
+          "text": "The sector\u2019s bullish sentiment is reinforced by the broader expectation of increased discretionary spending in emerging markets.",
           "forecast": {
-            "low": 2.8,
-            "high": 6.1,
+            "low": 3.0,
+            "high": 6.6,
             "direction": "+",
-            "text": "+2.8% to +6.1%"
+            "text": "+3.0% to +6.6%"
           }
         }
       ]
     },
     {
       "sector": "Consumer Staples",
-      "read": "Neutral",
-      "score": 59,
+      "read": "Bullish",
+      "score": 61,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "A demand shock in the coffee segment is driving the Consumer Staples sector higher.",
+          "text": "The Consumer Staples sector is bullish, driven by strong performance and sustained dividend growth.",
           "forecast": {
             "low": 1.2,
-            "high": 2.9,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.2% to +2.9%"
+            "text": "+1.2% to +3.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Westrock Coffee tops small\u2011cap consumer staples stocks by momentum, up 96% YTD (HLF).",
+          "text": "Hormel\u2019s 61st consecutive dividend increase signals robust earnings and shareholder confidence.",
           "forecast": {
             "low": 1.2,
-            "high": 2.9,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.2% to +2.9%"
+            "text": "+1.2% to +3.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Two consumer staples stocks are newly highlighted as top picks by Citi, indicating broader sector enthusiasm.",
+          "text": "The list of the sector\u2019s biggest winners heading into year\u2011end highlights widespread upside potential.",
           "forecast": {
             "low": 1.2,
-            "high": 2.9,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.2% to +2.9%"
+            "text": "+1.2% to +3.0%"
           }
         }
       ]
@@ -82,37 +82,37 @@
     {
       "sector": "Energy",
       "read": "Bullish",
-      "score": 62,
+      "score": 74,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "OPEC\u2019s resilience test and Qatar\u2019s pivotal role in boosting global energy security are driving the Energy sector\u2019s bullish sentiment.",
+          "text": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
           "forecast": {
-            "low": 3.1,
-            "high": 7.4,
+            "low": 3.7,
+            "high": 8.9,
             "direction": "+",
-            "text": "+3.1% to +7.4%"
+            "text": "+3.7% to +8.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Pembina Pipeline\u2019s 2027 guidance and business update signal continued investment in pipeline infrastructure.",
+          "text": "Indian rupee falls back as oil prices recover strongly",
           "forecast": {
-            "low": 3.1,
-            "high": 7.4,
+            "low": 3.7,
+            "high": 8.9,
             "direction": "+",
-            "text": "+3.1% to +7.4%"
+            "text": "+3.7% to +8.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "OPEC\u2019s resilience test highlights the sector\u2019s ability to withstand oil price volatility, reinforcing confidence in supply stability.",
+          "text": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
           "forecast": {
-            "low": 3.1,
-            "high": 7.4,
+            "low": 3.7,
+            "high": 8.9,
             "direction": "+",
-            "text": "+3.1% to +7.4%"
+            "text": "+3.7% to +8.9%"
           }
         }
       ]
@@ -120,75 +120,85 @@
     {
       "sector": "Financials",
       "read": "Neutral",
-      "score": 45,
+      "score": 57,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Demand shock has pushed the Financials sector into a bearish stance.",
+          "text": "Banking stocks buying has spurred a demand shock that is driving the Financials sector bullish.",
           "forecast": {
             "low": 1.7,
-            "high": 3.9,
-            "direction": "-",
-            "text": "-1.7% to -3.9%"
+            "high": 4.0,
+            "direction": "+",
+            "text": "+1.7% to +4.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Bank stocks in India fell amid Maharashtra farm relief and rising pension costs.",
+          "text": "Sensex snaps 3\u2011day slide on buying in bank stocks, offsetting IT losses",
           "forecast": {
             "low": 1.7,
-            "high": 3.9,
-            "direction": "-",
-            "text": "-1.7% to -3.9%"
+            "high": 4.0,
+            "direction": "+",
+            "text": "+1.7% to +4.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "European bank stocks are poised for growth, adding complexity to the sector\u2019s outlook.",
+          "text": "Sensex snaps slide as buying in bank stocks offsets IT losses",
           "forecast": {
             "low": 1.7,
-            "high": 3.9,
-            "direction": "-",
-            "text": "-1.7% to -3.9%"
+            "high": 4.0,
+            "direction": "+",
+            "text": "+1.7% to +4.0%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Optimism over the EU trade deal is boosting investor sentiment toward banks",
+          "forecast": {
+            "low": 1.7,
+            "high": 4.0,
+            "direction": "+",
+            "text": "+1.7% to +4.0%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Neutral",
-      "score": 46,
+      "read": "Bullish",
+      "score": 68,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Pfizer shares fell as a 2027 revenue outlook and a Wall Street price target adjustment dampened investor sentiment.",
+          "text": "Pharma stocks shine, driving a bullish sentiment in the Healthcare sector",
           "forecast": {
-            "low": 1.1,
-            "high": 2.7,
-            "direction": "-",
-            "text": "-1.1% to -2.7%"
+            "low": 1.4,
+            "high": 3.4,
+            "direction": "+",
+            "text": "+1.4% to +3.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Pfizer shares slid 3.2% after the company\u2019s 2027 revenue outlook was seen as weaker than expected, offsetting the impact of a European cancer approval.",
+          "text": "Sensex rises slightly as banking and pharma stocks offset each other\u2019s weakness",
           "forecast": {
-            "low": 1.1,
-            "high": 2.7,
-            "direction": "-",
-            "text": "-1.1% to -2.7%"
+            "low": 1.4,
+            "high": 3.4,
+            "direction": "+",
+            "text": "+1.4% to +3.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "The decline was further amplified by a downward revision of the price target by analysts, reflecting concerns over future earnings growth.",
+          "text": "Pharma stocks outperform IT and auto shares, indicating sector resilience",
           "forecast": {
-            "low": 1.1,
-            "high": 2.7,
-            "direction": "-",
-            "text": "-1.1% to -2.7%"
+            "low": 1.4,
+            "high": 3.4,
+            "direction": "+",
+            "text": "+1.4% to +3.4%"
           }
         }
       ]
@@ -196,37 +206,37 @@
     {
       "sector": "Technology",
       "read": "Neutral",
-      "score": 50,
+      "score": 42,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Strong performance of leading chipmakers, notably Nvidia and Arm, is driving the Technology sector higher amid a demand shock.",
+          "text": "Nvidia\u2019s leadership turmoil has triggered a sharp decline in AI demand, dragging the broader technology sector into a bearish stance.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.5,
-            "direction": "+",
-            "text": "+2.0% to +4.5%"
+            "low": 2.3,
+            "high": 5.2,
+            "direction": "-",
+            "text": "-2.3% to -5.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Nvidia leads Wall Street higher, even as most of the US stock market falls",
+          "text": "Nvidia shares fell 35% in 2026 amid leadership turmoil, signaling a broader AI demand shock.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.5,
-            "direction": "+",
-            "text": "+2.0% to +4.5%"
+            "low": 2.3,
+            "high": 5.2,
+            "direction": "-",
+            "text": "-2.3% to -5.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Arm Holdings climbs 7% amid a broad advance in chip stocks",
+          "text": "A strategist\u2019s warning of a 5\u2011year bear market for Nvidia underscores the sector\u2019s vulnerability to sustained demand weakness.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.5,
-            "direction": "+",
-            "text": "+2.0% to +4.5%"
+            "low": 2.3,
+            "high": 5.2,
+            "direction": "-",
+            "text": "-2.3% to -5.2%"
           }
         }
       ]

@@ -1,39 +1,39 @@
 {
-  "updated_at": "2026-12-16 16:38 UTC",
+  "updated_at": "2026-12-17 12:16 UTC",
   "market": "UK",
   "index": "FTSE 100",
   "macro_theme": "Rate-policy commentary dominates headlines",
-  "macro_score": 31,
-  "macro_explanation": "Broad-market headlines scored 31/100 by the model (bearish); this is the macro overlay.",
+  "macro_score": 59,
+  "macro_explanation": "Broad-market headlines scored 59/100 by the model (balanced); this is the macro overlay.",
   "sectors": [
     {
       "name": "Consumer Staples",
-      "score": 50,
+      "score": 58,
       "label": "Neutral"
     },
     {
       "name": "Energy",
-      "score": 40,
-      "label": "Bearish"
+      "score": 54,
+      "label": "Neutral"
     },
     {
       "name": "Financials",
-      "score": 44,
-      "label": "Neutral"
-    },
-    {
-      "name": "Healthcare",
-      "score": 51,
-      "label": "Neutral"
-    },
-    {
-      "name": "Materials",
       "score": 48,
       "label": "Neutral"
     },
     {
+      "name": "Healthcare",
+      "score": 64,
+      "label": "Bullish"
+    },
+    {
+      "name": "Materials",
+      "score": 60,
+      "label": "Bullish"
+    },
+    {
       "name": "Technology",
-      "score": 42,
+      "score": 54,
       "label": "Neutral"
     }
   ]
