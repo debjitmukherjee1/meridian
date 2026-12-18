@@ -1,80 +1,90 @@
 {
-  "updated_at": "2026-12-17 12:16 UTC",
+  "updated_at": "2026-12-18 11:55 UTC",
   "market": "IN",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
       "read": "Neutral",
-      "score": 50,
+      "score": 54,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Consumer Discretionary sentiment remains mixed as gains in healthcare, banking and pharma stocks are offset by declines in IT and auto shares.",
+          "text": "Consumer discretionary stocks saw modest gains, largely driven by the auto sector\u2019s performance offsetting a construction slide.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.5,
+            "low": 2.2,
+            "high": 4.9,
             "direction": "+",
-            "text": "+2.0% to +4.5%"
+            "text": "+2.2% to +4.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Healthcare and banking stocks buoy the sector, while pharma gains add to the positive tailwinds.",
+          "text": "PSU bank strength and FII inflows lifted overall market sentiment, supporting the sector\u2019s rise.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.5,
+            "low": 2.2,
+            "high": 4.9,
             "direction": "+",
-            "text": "+2.0% to +4.5%"
+            "text": "+2.2% to +4.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "IT and auto shares fall, pulling the overall sector down and creating a complex picture.",
+          "text": "The auto sector\u2019s gains helped cushion the impact of a construction decline on consumer discretionary exposure.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.5,
+            "low": 2.2,
+            "high": 4.9,
             "direction": "+",
-            "text": "+2.0% to +4.5%"
+            "text": "+2.2% to +4.9%"
           }
         }
       ]
     },
     {
       "sector": "Consumer Staples",
-      "read": "Bullish",
-      "score": 63,
+      "read": "Neutral",
+      "score": 55,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Consumer staples remain bullish as the decline in Patanjali Foods is offset by broader market gains.",
+          "text": "Consumer Staples gains are supported by a broader market rally driven by FII inflows into PSU banks, which lifts overall sentiment.",
           "forecast": {
-            "low": 1.3,
-            "high": 2.5,
+            "low": 1.1,
+            "high": 2.2,
             "direction": "+",
-            "text": "+1.3% to +2.5%"
+            "text": "+1.1% to +2.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Buying in healthcare and bank stocks boosts overall market sentiment",
+          "text": "FII inflows into PSU banks are boosting market sentiment, indirectly benefiting the sector.",
           "forecast": {
-            "low": 1.3,
-            "high": 2.5,
+            "low": 1.1,
+            "high": 2.2,
             "direction": "+",
-            "text": "+1.3% to +2.5%"
+            "text": "+1.1% to +2.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Optimism over the EU trade deal supports positive market momentum",
+          "text": "The strength of PSU banks lifts broader indices, creating a positive backdrop for Consumer Staples.",
           "forecast": {
-            "low": 1.3,
-            "high": 2.5,
+            "low": 1.1,
+            "high": 2.2,
             "direction": "+",
-            "text": "+1.3% to +2.5%"
+            "text": "+1.1% to +2.2%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Despite mixed global cues, domestic support from the PSU bank rally keeps the sector on an upward trajectory.",
+          "forecast": {
+            "low": 1.1,
+            "high": 2.2,
+            "direction": "+",
+            "text": "+1.1% to +2.2%"
           }
         }
       ]
@@ -82,85 +92,55 @@
     {
       "sector": "Energy",
       "read": "Neutral",
-      "score": 57,
+      "score": 55,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Potential revival of investor interest in the Energy sector driven by the prospect of a new Venezuela oil deal.",
+          "text": "The Energy sector remains bullish, buoyed by a rates event, despite a recent decline in Premier Energies shares.",
           "forecast": {
             "low": 1.1,
-            "high": 2.9,
+            "high": 2.8,
             "direction": "+",
-            "text": "+1.1% to +2.9%"
+            "text": "+1.1% to +2.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "Reliance Industries\u2019 recent 10% stock decline may prompt investors to seek alternative energy opportunities.",
+          "text": "Positive sentiment from the rates event supports the sector\u2019s outlook.",
           "forecast": {
             "low": 1.1,
-            "high": 2.9,
+            "high": 2.8,
             "direction": "+",
-            "text": "+1.1% to +2.9%"
+            "text": "+1.1% to +2.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "The announced Venezuela oil deal could improve supply outlook and attract capital to energy stocks.",
+          "text": "PSU bank activity and FII inflows are driving broader market gains, indirectly benefiting Energy stocks.",
           "forecast": {
             "low": 1.1,
-            "high": 2.9,
+            "high": 2.8,
             "direction": "+",
-            "text": "+1.1% to +2.9%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Overall market sentiment remains bullish, supporting a positive outlook for the sector.",
-          "forecast": {
-            "low": 1.1,
-            "high": 2.9,
-            "direction": "+",
-            "text": "+1.1% to +2.9%"
+            "text": "+1.1% to +2.8%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Neutral",
-      "score": 58,
+      "read": "Bullish",
+      "score": 70,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Recovery in bank and PSU bank stocks is the primary driver of the bullish sentiment in the Financials sector.",
+          "text": "PSU bank rally and FII inflows are the primary drivers behind the recent bullish sentiment in the Financials sector.",
           "forecast": {
-            "low": 2.3,
-            "high": 5.8,
+            "low": 2.8,
+            "high": 7.0,
             "direction": "+",
-            "text": "+2.3% to +5.8%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Pharma and PSU bank stocks have recovered, lifting the broader market.",
-          "forecast": {
-            "low": 2.3,
-            "high": 5.8,
-            "direction": "+",
-            "text": "+2.3% to +5.8%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The India VIX fell to 14.11, indicating reduced market volatility and supporting financial stocks.",
-          "forecast": {
-            "low": 2.3,
-            "high": 5.8,
-            "direction": "+",
-            "text": "+2.3% to +5.8%"
+            "text": "+2.8% to +7.0%"
           }
         }
       ]
@@ -168,75 +148,75 @@
     {
       "sector": "Healthcare",
       "read": "Bullish",
-      "score": 65,
+      "score": 69,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Healthcare stocks are driving a bullish sentiment in the sector.",
+          "text": "Positive sentiment in the Healthcare sector is primarily driven by buying activity in pharmaceutical stocks.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.2,
+            "low": 1.4,
+            "high": 3.4,
             "direction": "+",
-            "text": "+1.3% to +3.2%"
+            "text": "+1.4% to +3.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Bank stocks are also contributing to the sector\u2019s positive momentum.",
+          "text": "PSU bank strength has lifted broader market sentiment, indirectly benefiting healthcare shares.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.2,
+            "low": 1.4,
+            "high": 3.4,
             "direction": "+",
-            "text": "+1.3% to +3.2%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Optimism over the EU trade deal is boosting investor confidence in healthcare equities.",
-          "forecast": {
-            "low": 1.3,
-            "high": 3.2,
-            "direction": "+",
-            "text": "+1.3% to +3.2%"
+            "text": "+1.4% to +3.4%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Neutral",
-      "score": 46,
+      "read": "Bullish",
+      "score": 64,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "IT shares decline weighed on the Technology sector, contributing to its mixed outlook.",
+          "text": "PSU banks, healthcare and IT stocks are the primary drivers of the Technology sector\u2019s bullish sentiment.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.5,
-            "direction": "-",
-            "text": "-2.7% to -6.5%"
+            "low": 3.2,
+            "high": 7.7,
+            "direction": "+",
+            "text": "+3.2% to +7.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "Healthcare and bank stocks buying provided some support to the broader market.",
+          "text": "PSU banks are leading gains in the market, boosting investor confidence.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.5,
-            "direction": "-",
-            "text": "-2.7% to -6.5%"
+            "low": 3.2,
+            "high": 7.7,
+            "direction": "+",
+            "text": "+3.2% to +7.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "Optimism over the EU trade deal added a positive backdrop for the sector.",
+          "text": "Healthcare (pharma) stocks are contributing to the sector\u2019s upward momentum.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.5,
-            "direction": "-",
-            "text": "-2.7% to -6.5%"
+            "low": 3.2,
+            "high": 7.7,
+            "direction": "+",
+            "text": "+3.2% to +7.7%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "IT stocks are also driving the sector\u2019s positive performance.",
+          "forecast": {
+            "low": 3.2,
+            "high": 7.7,
+            "direction": "+",
+            "text": "+3.2% to +7.7%"
           }
         }
       ]

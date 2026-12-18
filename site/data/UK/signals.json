@@ -1,80 +1,60 @@
 {
-  "updated_at": "2026-12-17 12:16 UTC",
+  "updated_at": "2026-12-18 11:55 UTC",
   "market": "UK",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Staples",
       "read": "Neutral",
-      "score": 58,
+      "score": 56,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Staples sector is buoyed by the Bank of England holding interest rates steady at 4%, supporting a broader market rally.",
+          "text": "Consumer staples are bullish as strong UK retail sales lift sentiment.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.3,
+            "low": 1.1,
+            "high": 2.2,
             "direction": "+",
-            "text": "+1.2% to +2.3%"
+            "text": "+1.1% to +2.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "The FTSE 100\u2019s gains reflect a global market rally that lifts consumer staples stocks.",
+          "text": "Energy price gains support the sector\u2019s performance.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.3,
+            "low": 1.1,
+            "high": 2.2,
             "direction": "+",
-            "text": "+1.2% to +2.3%"
+            "text": "+1.1% to +2.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "The focus on the BoE rate decision keeps investor sentiment positive for the sector.",
+          "text": "Oil stocks offset broader market wobbles, helping keep the sector firm.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.3,
+            "low": 1.1,
+            "high": 2.2,
             "direction": "+",
-            "text": "+1.2% to +2.3%"
+            "text": "+1.1% to +2.2%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Neutral",
-      "score": 54,
+      "read": "Bullish",
+      "score": 66,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Energy sector\u2019s mixed sentiment is primarily driven by the Bank of England\u2019s interest\u2011rate decision, which has kept rates unchanged at 4%.",
+          "text": "Oil price gains lift the Energy sector, supporting a bullish stance amid a rates event.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.7,
+            "low": 1.3,
+            "high": 3.3,
             "direction": "+",
-            "text": "+1.1% to +2.7%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Global market rally has lifted energy stocks, but the focus remains on the BoE rate decision.",
-          "forecast": {
-            "low": 1.1,
-            "high": 2.7,
-            "direction": "+",
-            "text": "+1.1% to +2.7%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "UK growth doubts weighed on the FTSE 100, adding uncertainty to energy companies\u2019 outlook.",
-          "forecast": {
-            "low": 1.1,
-            "high": 2.7,
-            "direction": "+",
-            "text": "+1.1% to +2.7%"
+            "text": "+1.3% to +3.3%"
           }
         }
       ]
@@ -82,75 +62,55 @@
     {
       "sector": "Financials",
       "read": "Neutral",
-      "score": 48,
+      "score": 57,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Financials sector is being weighed by the Bank of England\u2019s decision to hold interest rates at 4%, which has tempered gains amid a broader market rally.",
+          "text": "Energy price gains lift the Financials sector.",
           "forecast": {
-            "low": 2.1,
-            "high": 5.2,
-            "direction": "-",
-            "text": "-2.1% to -5.2%"
+            "low": 2.3,
+            "high": 5.7,
+            "direction": "+",
+            "text": "+2.3% to +5.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "The FTSE 100\u2019s rise on a global rally has lifted financial stocks, but the BoE rate decision remains a key focus for investors.",
+          "text": "Retail sales beat forecasts, boosting investor sentiment.",
           "forecast": {
-            "low": 2.1,
-            "high": 5.2,
-            "direction": "-",
-            "text": "-2.1% to -5.2%"
+            "low": 2.3,
+            "high": 5.7,
+            "direction": "+",
+            "text": "+2.3% to +5.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "UK growth doubts, highlighted by BT Group\u2019s cautious stance, add uncertainty to the sector\u2019s outlook.",
+          "text": "Oil stocks offset UK market wobbles, supporting the sector's performance.",
           "forecast": {
-            "low": 2.1,
-            "high": 5.2,
-            "direction": "-",
-            "text": "-2.1% to -5.2%"
+            "low": 2.3,
+            "high": 5.7,
+            "direction": "+",
+            "text": "+2.3% to +5.7%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Bullish",
-      "score": 64,
+      "read": "Neutral",
+      "score": 56,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Healthcare sector\u2019s bullish sentiment is primarily driven by the Bank of England\u2019s decision to hold interest rates at 4%, supporting a broader market rally.",
+          "text": "GSK\u2019s launch of a shingles trial is the primary driver of the Healthcare sector\u2019s bullish sentiment.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.2,
+            "low": 1.1,
+            "high": 2.8,
             "direction": "+",
-            "text": "+1.3% to +3.2%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The FTSE 100\u2019s gains amid a global market rally reinforce positive sentiment for Healthcare stocks.",
-          "forecast": {
-            "low": 1.3,
-            "high": 3.2,
-            "direction": "+",
-            "text": "+1.3% to +3.2%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "AstraZeneca\u2019s $11\u202fbillion acquisition of Rhythm adds value and growth prospects to the sector.",
-          "forecast": {
-            "low": 1.3,
-            "high": 3.2,
-            "direction": "+",
-            "text": "+1.3% to +3.2%"
+            "text": "+1.1% to +2.8%"
           }
         }
       ]
@@ -158,47 +118,37 @@
     {
       "sector": "Materials",
       "read": "Bullish",
-      "score": 60,
+      "score": 65,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "UK interest rates held at 4% has buoyed the Materials sector.",
+          "text": "Copper price rebound drives gains in the Materials sector",
           "forecast": {
-            "low": 1.8,
-            "high": 4.2,
+            "low": 2.0,
+            "high": 4.5,
             "direction": "+",
-            "text": "+1.8% to +4.2%"
+            "text": "+2.0% to +4.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Global market rally has lifted the FTSE 100, supporting materials stocks.",
+          "text": "Energy price lift supports broader commodity demand",
           "forecast": {
-            "low": 1.8,
-            "high": 4.2,
+            "low": 2.0,
+            "high": 4.5,
             "direction": "+",
-            "text": "+1.8% to +4.2%"
+            "text": "+2.0% to +4.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "The Bank of England\u2019s rate decision remains a key focus, keeping rates expectations stable.",
+          "text": "Positive retail sales sentiment boosts overall market confidence",
           "forecast": {
-            "low": 1.8,
-            "high": 4.2,
+            "low": 2.0,
+            "high": 4.5,
             "direction": "+",
-            "text": "+1.8% to +4.2%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "South African stocks\u2019 rebound, driven by a recovery in precious\u2011metal prices, adds to sector momentum.",
-          "forecast": {
-            "low": 1.8,
-            "high": 4.2,
-            "direction": "+",
-            "text": "+1.8% to +4.2%"
+            "text": "+2.0% to +4.5%"
           }
         }
       ]
@@ -206,47 +156,47 @@
     {
       "sector": "Technology",
       "read": "Neutral",
-      "score": 54,
+      "score": 50,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Technology sector\u2019s mixed sentiment is primarily driven by the Bank of England\u2019s interest\u2011rate decision, which has kept rates steady at 4%.",
+          "text": "Tech sector remains flat as gains in oil stocks and a lift in retail sales offset the impact of the recent rates event.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.5,
+            "low": 2.5,
+            "high": 6.0,
             "direction": "+",
-            "text": "+2.7% to +6.5%"
+            "text": "+2.5% to +6.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Global market rally has buoyed the sector, providing a counterbalance to rate\u2011related concerns.",
+          "text": "Oil price increases helped lift the FTSE 100, providing a counterweight to tech stocks.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.5,
+            "low": 2.5,
+            "high": 6.0,
             "direction": "+",
-            "text": "+2.7% to +6.5%"
+            "text": "+2.5% to +6.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "The BoE\u2019s rate decision remains a focal point for investors, influencing short\u2011term volatility in technology stocks.",
+          "text": "Strong retail sales boosted overall market sentiment, supporting tech shares.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.5,
+            "low": 2.5,
+            "high": 6.0,
             "direction": "+",
-            "text": "+2.7% to +6.5%"
+            "text": "+2.5% to +6.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "UK growth doubts, highlighted by BT Group\u2019s performance, add uncertainty to the sector\u2019s outlook.",
+          "text": "The recent rates event has left tech investors cautious, keeping the sector in a neutral stance.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.5,
+            "low": 2.5,
+            "high": 6.0,
             "direction": "+",
-            "text": "+2.7% to +6.5%"
+            "text": "+2.5% to +6.0%"
           }
         }
       ]
