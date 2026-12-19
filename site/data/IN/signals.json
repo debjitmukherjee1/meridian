@@ -1,42 +1,42 @@
 {
-  "updated_at": "2026-12-18 11:55 UTC",
+  "updated_at": "2026-12-19 11:25 UTC",
   "market": "IN",
-  "macro_theme": "Rate-policy commentary dominates headlines",
+  "macro_theme": "Consumer demand signals dominate headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
       "read": "Neutral",
-      "score": 54,
-      "event_type": "rates",
+      "score": 58,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Consumer discretionary stocks saw modest gains, largely driven by the auto sector\u2019s performance offsetting a construction slide.",
+          "text": "Foreign investors are increasingly allocating capital to India\u2019s consumer discretionary sector, boosting demand and sentiment.",
           "forecast": {
-            "low": 2.2,
-            "high": 4.9,
+            "low": 2.9,
+            "high": 6.4,
             "direction": "+",
-            "text": "+2.2% to +4.9%"
+            "text": "+2.9% to +6.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "PSU bank strength and FII inflows lifted overall market sentiment, supporting the sector\u2019s rise.",
+          "text": "Rising oil prices and a stronger dollar are weighing on broader market sentiment, creating a contrast that highlights the sector\u2019s resilience.",
           "forecast": {
-            "low": 2.2,
-            "high": 4.9,
+            "low": 2.9,
+            "high": 6.4,
             "direction": "+",
-            "text": "+2.2% to +4.9%"
+            "text": "+2.9% to +6.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "The auto sector\u2019s gains helped cushion the impact of a construction decline on consumer discretionary exposure.",
+          "text": "Manufacturers\u2019 shift away from manual gearboxes in higher\u2011priced cars and SUVs signals a focus on premium, high\u2011margin products that can drive discretionary spending.",
           "forecast": {
-            "low": 2.2,
-            "high": 4.9,
+            "low": 2.9,
+            "high": 6.4,
             "direction": "+",
-            "text": "+2.2% to +4.9%"
+            "text": "+2.9% to +6.4%"
           }
         }
       ]
@@ -44,47 +44,37 @@
     {
       "sector": "Consumer Staples",
       "read": "Neutral",
-      "score": 55,
-      "event_type": "rates",
+      "score": 51,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Consumer Staples gains are supported by a broader market rally driven by FII inflows into PSU banks, which lifts overall sentiment.",
+          "text": "Rising oil prices are weighing on investor sentiment, dampening demand for consumer staples.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.2,
+            "low": 1.0,
+            "high": 2.5,
             "direction": "+",
-            "text": "+1.1% to +2.2%"
+            "text": "+1.0% to +2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "FII inflows into PSU banks are boosting market sentiment, indirectly benefiting the sector.",
+          "text": "Foreign investors are shifting their bets toward new-age Indian businesses, diverting capital away from traditional staples.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.2,
+            "low": 1.0,
+            "high": 2.5,
             "direction": "+",
-            "text": "+1.1% to +2.2%"
+            "text": "+1.0% to +2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "The strength of PSU banks lifts broader indices, creating a positive backdrop for Consumer Staples.",
+          "text": "FIIs have pumped significant equity capital, but the momentum is uncertain amid global market volatility.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.2,
+            "low": 1.0,
+            "high": 2.5,
             "direction": "+",
-            "text": "+1.1% to +2.2%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Despite mixed global cues, domestic support from the PSU bank rally keeps the sector on an upward trajectory.",
-          "forecast": {
-            "low": 1.1,
-            "high": 2.2,
-            "direction": "+",
-            "text": "+1.1% to +2.2%"
+            "text": "+1.0% to +2.5%"
           }
         }
       ]
@@ -92,55 +82,85 @@
     {
       "sector": "Energy",
       "read": "Neutral",
-      "score": 55,
-      "event_type": "rates",
+      "score": 59,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "The Energy sector remains bullish, buoyed by a rates event, despite a recent decline in Premier Energies shares.",
+          "text": "Rising global oil prices are driving a bullish outlook for the Energy sector.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
+            "low": 2.9,
+            "high": 7.1,
             "direction": "+",
-            "text": "+1.1% to +2.8%"
+            "text": "+2.9% to +7.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Positive sentiment from the rates event supports the sector\u2019s outlook.",
+          "text": "Oil prices approaching $90 per barrel are boosting demand for energy assets.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
+            "low": 2.9,
+            "high": 7.1,
             "direction": "+",
-            "text": "+1.1% to +2.8%"
+            "text": "+2.9% to +7.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "PSU bank activity and FII inflows are driving broader market gains, indirectly benefiting Energy stocks.",
+          "text": "Higher oil prices are lifting investor sentiment toward energy stocks, despite broader market volatility.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
+            "low": 2.9,
+            "high": 7.1,
             "direction": "+",
-            "text": "+1.1% to +2.8%"
+            "text": "+2.9% to +7.1%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Bullish",
-      "score": 70,
-      "event_type": "rates",
+      "read": "Neutral",
+      "score": 58,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "PSU bank rally and FII inflows are the primary drivers behind the recent bullish sentiment in the Financials sector.",
+          "text": "Foreign investors are increasingly allocating capital to India\u2019s emerging non\u2011IT, non\u2011banking sectors, boosting the Financials sector\u2019s demand shock.",
           "forecast": {
-            "low": 2.8,
-            "high": 7.0,
+            "low": 1.7,
+            "high": 4.1,
             "direction": "+",
-            "text": "+2.8% to +7.0%"
+            "text": "+1.7% to +4.1%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The shift is driven by a focus on new\u2011age businesses in India, as noted by multiple foreign investor reports.",
+          "forecast": {
+            "low": 1.7,
+            "high": 4.1,
+            "direction": "+",
+            "text": "+1.7% to +4.1%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "PSU banks are experiencing swings due to farm distress and FDI reform, adding volatility to the sector.",
+          "forecast": {
+            "low": 1.7,
+            "high": 4.1,
+            "direction": "+",
+            "text": "+1.7% to +4.1%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "NBFCs and FinTechs are trading mixed, reflecting broader market uncertainty amid rising oil prices.",
+          "forecast": {
+            "low": 1.7,
+            "high": 4.1,
+            "direction": "+",
+            "text": "+1.7% to +4.1%"
           }
         }
       ]
@@ -148,75 +168,75 @@
     {
       "sector": "Healthcare",
       "read": "Bullish",
-      "score": 69,
-      "event_type": "rates",
+      "score": 66,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Positive sentiment in the Healthcare sector is primarily driven by buying activity in pharmaceutical stocks.",
+          "text": "Weight\u2011loss drug boom is driving a bullish sentiment in the Healthcare sector.",
           "forecast": {
-            "low": 1.4,
-            "high": 3.4,
+            "low": 1.3,
+            "high": 3.3,
             "direction": "+",
-            "text": "+1.4% to +3.4%"
+            "text": "+1.3% to +3.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "PSU bank strength has lifted broader market sentiment, indirectly benefiting healthcare shares.",
+          "text": "Foreign investors are shifting bets toward India\u2019s new\u2011age businesses, increasing capital flow into healthcare stocks.",
           "forecast": {
-            "low": 1.4,
-            "high": 3.4,
+            "low": 1.3,
+            "high": 3.3,
             "direction": "+",
-            "text": "+1.4% to +3.4%"
+            "text": "+1.3% to +3.3%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The surge in weight\u2011loss drug sales is propelling several pharma stocks to record highs, reinforcing sector momentum.",
+          "forecast": {
+            "low": 1.3,
+            "high": 3.3,
+            "direction": "+",
+            "text": "+1.3% to +3.3%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Bullish",
-      "score": 64,
-      "event_type": "rates",
+      "read": "Neutral",
+      "score": 47,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "PSU banks, healthcare and IT stocks are the primary drivers of the Technology sector\u2019s bullish sentiment.",
+          "text": "Rising oil prices are weighing on investor sentiment, creating a demand shock that is dampening the Technology sector.",
           "forecast": {
-            "low": 3.2,
-            "high": 7.7,
-            "direction": "+",
-            "text": "+3.2% to +7.7%"
+            "low": 2.1,
+            "high": 4.8,
+            "direction": "-",
+            "text": "-2.1% to -4.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "PSU banks are leading gains in the market, boosting investor confidence.",
+          "text": "Foreign investors are shifting their bets toward India\u2019s new-age businesses, indicating a broader reallocation of capital away from traditional tech stocks.",
           "forecast": {
-            "low": 3.2,
-            "high": 7.7,
-            "direction": "+",
-            "text": "+3.2% to +7.7%"
+            "low": 2.1,
+            "high": 4.8,
+            "direction": "-",
+            "text": "-2.1% to -4.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "Healthcare (pharma) stocks are contributing to the sector\u2019s upward momentum.",
+          "text": "FIIs pumped significant equity capital, but the momentum is uncertain as market sentiment remains mixed due to external macro factors.",
           "forecast": {
-            "low": 3.2,
-            "high": 7.7,
-            "direction": "+",
-            "text": "+3.2% to +7.7%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "IT stocks are also driving the sector\u2019s positive performance.",
-          "forecast": {
-            "low": 3.2,
-            "high": 7.7,
-            "direction": "+",
-            "text": "+3.2% to +7.7%"
+            "low": 2.1,
+            "high": 4.8,
+            "direction": "-",
+            "text": "-2.1% to -4.8%"
           }
         }
       ]

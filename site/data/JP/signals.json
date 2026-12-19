@@ -1,100 +1,80 @@
 {
-  "updated_at": "2026-12-18 11:55 UTC",
+  "updated_at": "2026-12-19 11:25 UTC",
   "market": "JP",
-  "macro_theme": "Rate-policy commentary dominates headlines",
+  "macro_theme": "Regulatory scrutiny dominates today's headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
       "read": "Neutral",
       "score": 51,
-      "event_type": "rates",
+      "event_type": "regulatory",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Discretionary sector is being weighed down by the Bank of Japan\u2019s interest rate hike, which has dampened investor sentiment.",
+          "text": "Regulatory and operational disruptions across retail and automotive segments are weighing on the Consumer Discretionary sector.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.6,
+            "low": 1.0,
+            "high": 3.1,
             "direction": "+",
-            "text": "+2.0% to +4.6%"
+            "text": "+1.0% to +3.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japanese AI and semiconductor shares rally, providing some upside to technology\u2011heavy discretionary names.",
+          "text": "Japan\u2019s plan to install perovskite solar cells on shopping centers may alter retail energy costs and consumer traffic patterns.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.6,
+            "low": 1.0,
+            "high": 3.1,
             "direction": "+",
-            "text": "+2.0% to +4.6%"
+            "text": "+1.0% to +3.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Oil price gains are supporting energy\u2011related discretionary stocks.",
+          "text": "Toyota and Honda Atlas\u2019s announced production shutdown in Pakistan could constrain automotive supply chains and affect sales of discretionary vehicles.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.6,
+            "low": 1.0,
+            "high": 3.1,
             "direction": "+",
-            "text": "+2.0% to +4.6%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The defense strategy overhaul signals potential increased defense spending, offering a tailwind for defense\u2011related discretionary firms.",
-          "forecast": {
-            "low": 2.0,
-            "high": 4.6,
-            "direction": "+",
-            "text": "+2.0% to +4.6%"
+            "text": "+1.0% to +3.1%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Bullish",
-      "score": 63,
-      "event_type": "rates",
+      "read": "Neutral",
+      "score": 57,
+      "event_type": "regulatory",
       "drivers": [
         {
           "role": "main",
-          "text": "The Bank of Japan\u2019s rate hike has lifted energy sentiment by boosting oil prices and supporting broader equity gains in Japan.",
+          "text": "Interest from major trading houses in a TEPCO deal signals potential growth in Japan\u2019s nuclear energy sector.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.1,
+            "low": 1.7,
+            "high": 4.6,
             "direction": "+",
-            "text": "+1.3% to +3.1%"
+            "text": "+1.7% to +4.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "BOJ\u2019s interest rate increase has spurred a rally in oil shares, lifting the Energy sector\u2019s valuation.",
+          "text": "Itochu and Mitsubishi\u2019s expressed interest indicates a push for nuclear capacity expansion.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.1,
+            "low": 1.7,
+            "high": 4.6,
             "direction": "+",
-            "text": "+1.3% to +3.1%"
+            "text": "+1.7% to +4.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "The rise in Japanese equities, driven by AI and semiconductor gains, has lifted the Energy sector as part of a broader market rally.",
+          "text": "The deal suggests regulatory support for nuclear projects, aligning with Japan\u2019s energy strategy.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.1,
+            "low": 1.7,
+            "high": 4.6,
             "direction": "+",
-            "text": "+1.3% to +3.1%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The BOJ\u2019s measured tone and subsequent rate hike have helped stabilize the yen, supporting higher oil prices in the domestic market.",
-          "forecast": {
-            "low": 1.3,
-            "high": 3.1,
-            "direction": "+",
-            "text": "+1.3% to +3.1%"
+            "text": "+1.7% to +4.6%"
           }
         }
       ]
@@ -102,47 +82,17 @@
     {
       "sector": "Financials",
       "read": "Neutral",
-      "score": 59,
-      "event_type": "rates",
+      "score": 52,
+      "event_type": "regulatory",
       "drivers": [
         {
           "role": "main",
-          "text": "BOJ\u2019s interest\u2011rate hike has lifted the Financials sector, driving a rally in Japanese stocks.",
+          "text": "No clear impact on the Financials sector identified from the provided headlines.",
           "forecast": {
-            "low": 2.4,
-            "high": 5.9,
+            "low": 1.6,
+            "high": 4.7,
             "direction": "+",
-            "text": "+2.4% to +5.9%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Yen pares gains as BOJ\u2019s measured tone eases pressure on currency\u2011sensitive financials",
-          "forecast": {
-            "low": 2.4,
-            "high": 5.9,
-            "direction": "+",
-            "text": "+2.4% to +5.9%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Yields retreat from highs, reducing borrowing costs for banks and insurers",
-          "forecast": {
-            "low": 2.4,
-            "high": 5.9,
-            "direction": "+",
-            "text": "+2.4% to +5.9%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "AI and semiconductor shares rally, boosting related financial services and lending activity",
-          "forecast": {
-            "low": 2.4,
-            "high": 5.9,
-            "direction": "+",
-            "text": "+2.4% to +5.9%"
+            "text": "+1.6% to +4.7%"
           }
         }
       ]
@@ -150,123 +100,83 @@
     {
       "sector": "Healthcare",
       "read": "Bullish",
-      "score": 64,
-      "event_type": "rates",
+      "score": 66,
+      "event_type": "regulatory",
       "drivers": [
         {
           "role": "main",
-          "text": "The Bank of Japan\u2019s rate hike is the primary driver behind the current bullish sentiment in the Healthcare sector.",
+          "text": "Iambic\u2019s $4\u202fmillion milestone payment from Takeda for a cancer treatment application boosts the Healthcare sector\u2019s outlook.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.2,
+            "low": 2.6,
+            "high": 6.6,
             "direction": "+",
-            "text": "+1.3% to +3.2%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Takeda\u2019s milestone payment of $4\u202fmillion from its recent deal has boosted investor confidence in the sector.",
-          "forecast": {
-            "low": 1.3,
-            "high": 3.2,
-            "direction": "+",
-            "text": "+1.3% to +3.2%"
+            "text": "+2.6% to +6.6%"
           }
         }
       ]
     },
     {
       "sector": "Industrials",
-      "read": "Neutral",
-      "score": 48,
-      "event_type": "rates",
+      "read": "Bullish",
+      "score": 60,
+      "event_type": "regulatory",
       "drivers": [
         {
           "role": "main",
-          "text": "The Industrials sector is being weighed by the Bank of Japan\u2019s interest rate hike, which has dampened overall market sentiment.",
+          "text": "Regulatory support for renewable energy installations in Japan is expected to lift demand for industrial equipment.",
           "forecast": {
-            "low": 1.6,
+            "low": 1.2,
             "high": 3.6,
-            "direction": "-",
-            "text": "-1.6% to -3.6%"
+            "direction": "+",
+            "text": "+1.2% to +3.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japanese AI and semiconductor shares are rallying, providing a counter\u2011balance to the rate\u2011driven pressure.",
+          "text": "Japan's Aeon installing perovskite solar cells on shopping centers signals growing renewable infrastructure.",
           "forecast": {
-            "low": 1.6,
+            "low": 1.2,
             "high": 3.6,
-            "direction": "-",
-            "text": "-1.6% to -3.6%"
+            "direction": "+",
+            "text": "+1.2% to +3.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japan\u2019s recent overhaul of its defense strategy could spur demand for industrial equipment and defense contractors.",
+          "text": "Weather disruptions in Tokyo area may prompt infrastructure upgrades to meet regulatory standards.",
           "forecast": {
-            "low": 1.6,
+            "low": 1.2,
             "high": 3.6,
-            "direction": "-",
-            "text": "-1.6% to -3.6%"
+            "direction": "+",
+            "text": "+1.2% to +3.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "The yen\u2019s retreat from highs following the BOJ\u2019s measured tone is supporting a modest rebound in the Nikkei, indirectly benefiting industrial stocks.",
+          "text": "Hitachi's AI push could drive industrial automation and efficiency gains.",
           "forecast": {
-            "low": 1.6,
+            "low": 1.2,
             "high": 3.6,
-            "direction": "-",
-            "text": "-1.6% to -3.6%"
+            "direction": "+",
+            "text": "+1.2% to +3.6%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Bullish",
-      "score": 66,
-      "event_type": "rates",
+      "read": "Neutral",
+      "score": 53,
+      "event_type": "regulatory",
       "drivers": [
         {
           "role": "main",
-          "text": "The Bank of Japan\u2019s rate hike has lifted the Technology sector, driving gains in AI and semiconductor stocks.",
+          "text": "Sony\u2019s overheating concerns and CEO share sale are contributing to the Technology sector\u2019s mixed sentiment.",
           "forecast": {
-            "low": 3.3,
-            "high": 7.9,
+            "low": 2.1,
+            "high": 5.3,
             "direction": "+",
-            "text": "+3.3% to +7.9%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Anthropic\u2019s debut on the Wall Street market signals strong AI momentum.",
-          "forecast": {
-            "low": 3.3,
-            "high": 7.9,
-            "direction": "+",
-            "text": "+3.3% to +7.9%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "A rebound in the semiconductor market is lifting related shares.",
-          "forecast": {
-            "low": 3.3,
-            "high": 7.9,
-            "direction": "+",
-            "text": "+3.3% to +7.9%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The yen\u2019s weakening after the BOJ\u2019s measured tone has supported tech valuations.",
-          "forecast": {
-            "low": 3.3,
-            "high": 7.9,
-            "direction": "+",
-            "text": "+3.3% to +7.9%"
+            "text": "+2.1% to +5.3%"
           }
         }
       ]

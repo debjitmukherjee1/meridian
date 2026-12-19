@@ -1,42 +1,52 @@
 {
-  "updated_at": "2026-12-18 11:55 UTC",
+  "updated_at": "2026-12-19 11:25 UTC",
   "market": "UK",
-  "macro_theme": "Rate-policy commentary dominates headlines",
+  "macro_theme": "Consumer demand signals dominate headlines",
   "signals": [
     {
       "sector": "Consumer Staples",
-      "read": "Neutral",
-      "score": 56,
-      "event_type": "rates",
+      "read": "Bullish",
+      "score": 64,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Consumer staples are bullish as strong UK retail sales lift sentiment.",
+          "text": "Sustained consumer demand amid economic uncertainty is propelling the Consumer Staples sector higher.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.2,
+            "low": 1.3,
+            "high": 3.2,
             "direction": "+",
-            "text": "+1.1% to +2.2%"
+            "text": "+1.3% to +3.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Energy price gains support the sector\u2019s performance.",
+          "text": "Unilever\u2019s valuation remains attractive as its 41% run continues, supporting demand for household staples.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.2,
+            "low": 1.3,
+            "high": 3.2,
             "direction": "+",
-            "text": "+1.1% to +2.2%"
+            "text": "+1.3% to +3.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Oil stocks offset broader market wobbles, helping keep the sector firm.",
+          "text": "Diageo\u2019s share price surpassing 2,000p signals strong performance in the beverage segment, reinforcing sector momentum.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.2,
+            "low": 1.3,
+            "high": 3.2,
             "direction": "+",
-            "text": "+1.1% to +2.2%"
+            "text": "+1.3% to +3.2%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The broader UK market rise, with staples contributing to the FTSE 100 gain, reflects confidence in consumer spending.",
+          "forecast": {
+            "low": 1.3,
+            "high": 3.2,
+            "direction": "+",
+            "text": "+1.3% to +3.2%"
           }
         }
       ]
@@ -44,73 +54,123 @@
     {
       "sector": "Energy",
       "read": "Bullish",
-      "score": 66,
-      "event_type": "rates",
+      "score": 64,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Oil price gains lift the Energy sector, supporting a bullish stance amid a rates event.",
+          "text": "The Energy sector is gaining momentum largely due to the strong performance of Shell, which is leading the market rally.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.3,
+            "low": 3.2,
+            "high": 7.7,
             "direction": "+",
-            "text": "+1.3% to +3.3%"
+            "text": "+3.2% to +7.7%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Shell\u2019s share price rise is a key driver of the sector\u2019s bullish sentiment.",
+          "forecast": {
+            "low": 3.2,
+            "high": 7.7,
+            "direction": "+",
+            "text": "+3.2% to +7.7%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The broader UK market\u2019s upward movement, with miners also performing well, reinforces the positive outlook for Energy stocks.",
+          "forecast": {
+            "low": 3.2,
+            "high": 7.7,
+            "direction": "+",
+            "text": "+3.2% to +7.7%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Neutral",
-      "score": 57,
-      "event_type": "rates",
+      "read": "Bullish",
+      "score": 63,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Energy price gains lift the Financials sector.",
+          "text": "Broad equity rally in the UK, reflected in the FTSE 100\u2019s rise, is driving bullish sentiment in the Financials sector.",
           "forecast": {
-            "low": 2.3,
-            "high": 5.7,
+            "low": 1.9,
+            "high": 4.4,
             "direction": "+",
-            "text": "+2.3% to +5.7%"
+            "text": "+1.9% to +4.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Retail sales beat forecasts, boosting investor sentiment.",
+          "text": "FTSE 100 up 1.05% with key financial names like Shell and Lloyds contributing to the lift.",
           "forecast": {
-            "low": 2.3,
-            "high": 5.7,
+            "low": 1.9,
+            "high": 4.4,
             "direction": "+",
-            "text": "+2.3% to +5.7%"
+            "text": "+1.9% to +4.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Oil stocks offset UK market wobbles, supporting the sector's performance.",
+          "text": "UK stocks closed higher, indicating overall market strength that benefits financial institutions.",
           "forecast": {
-            "low": 2.3,
-            "high": 5.7,
+            "low": 1.9,
+            "high": 4.4,
             "direction": "+",
-            "text": "+2.3% to +5.7%"
+            "text": "+1.9% to +4.4%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Investor activity such as large share purchases by David Liao and Chris Rhodes signals confidence in UK banking stocks.",
+          "forecast": {
+            "low": 1.9,
+            "high": 4.4,
+            "direction": "+",
+            "text": "+1.9% to +4.4%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Neutral",
-      "score": 56,
-      "event_type": "rates",
+      "read": "Bullish",
+      "score": 71,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "GSK\u2019s launch of a shingles trial is the primary driver of the Healthcare sector\u2019s bullish sentiment.",
+          "text": "The Healthcare sector is being driven by a demand shock stemming from a new respiratory pipeline deal.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
+            "low": 1.4,
+            "high": 3.5,
             "direction": "+",
-            "text": "+1.1% to +2.8%"
+            "text": "+1.4% to +3.5%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "GSK\u2019s recent respiratory pipeline deal is expected to boost demand for its products.",
+          "forecast": {
+            "low": 1.4,
+            "high": 3.5,
+            "direction": "+",
+            "text": "+1.4% to +3.5%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "AstraZeneca\u2019s $10.1\u202fb Rhythm deal has positioned the company as undervalued, supporting sector optimism.",
+          "forecast": {
+            "low": 1.4,
+            "high": 3.5,
+            "direction": "+",
+            "text": "+1.4% to +3.5%"
           }
         }
       ]
@@ -118,37 +178,37 @@
     {
       "sector": "Materials",
       "read": "Bullish",
-      "score": 65,
-      "event_type": "rates",
+      "score": 69,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Copper price rebound drives gains in the Materials sector",
+          "text": "A surge in mining and crypto\u2011mining activity is driving a demand shock that lifts the Materials sector.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.5,
+            "low": 3.4,
+            "high": 7.6,
             "direction": "+",
-            "text": "+2.0% to +4.5%"
+            "text": "+3.4% to +7.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Energy price lift supports broader commodity demand",
+          "text": "Mining stocks are leading gains on the FTSE 100, reflecting higher commodity demand.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.5,
+            "low": 3.4,
+            "high": 7.6,
             "direction": "+",
-            "text": "+2.0% to +4.5%"
+            "text": "+3.4% to +7.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Positive retail sales sentiment boosts overall market confidence",
+          "text": "Crypto\u2011mining firms are posting gains, indicating increased demand for metals and minerals.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.5,
+            "low": 3.4,
+            "high": 7.6,
             "direction": "+",
-            "text": "+2.0% to +4.5%"
+            "text": "+3.4% to +7.6%"
           }
         }
       ]
@@ -156,47 +216,47 @@
     {
       "sector": "Technology",
       "read": "Neutral",
-      "score": 50,
-      "event_type": "rates",
+      "score": 54,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Tech sector remains flat as gains in oil stocks and a lift in retail sales offset the impact of the recent rates event.",
+          "text": "The Technology sector is experiencing mixed sentiment largely due to a demand shock event that has unsettled investor confidence.",
           "forecast": {
-            "low": 2.5,
-            "high": 6.0,
+            "low": 2.2,
+            "high": 4.9,
             "direction": "+",
-            "text": "+2.5% to +6.0%"
+            "text": "+2.2% to +4.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Oil price increases helped lift the FTSE 100, providing a counterweight to tech stocks.",
+          "text": "Investor focus on the sale of Nvidia shares by a fund manager signals concerns about valuation and demand for high\u2011growth tech stocks.",
           "forecast": {
-            "low": 2.5,
-            "high": 6.0,
+            "low": 2.2,
+            "high": 4.9,
             "direction": "+",
-            "text": "+2.5% to +6.0%"
+            "text": "+2.2% to +4.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Strong retail sales boosted overall market sentiment, supporting tech shares.",
+          "text": "The Bank of England\u2019s market missteps have amplified uncertainty, affecting broader market sentiment and indirectly weighing on tech valuations.",
           "forecast": {
-            "low": 2.5,
-            "high": 6.0,
+            "low": 2.2,
+            "high": 4.9,
             "direction": "+",
-            "text": "+2.5% to +6.0%"
+            "text": "+2.2% to +4.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "The recent rates event has left tech investors cautious, keeping the sector in a neutral stance.",
+          "text": "UK equities\u2019 modest gains, driven by non\u2011tech sectors such as Shell and Computacenter, highlight a sector\u2011specific lag in recovery momentum.",
           "forecast": {
-            "low": 2.5,
-            "high": 6.0,
+            "low": 2.2,
+            "high": 4.9,
             "direction": "+",
-            "text": "+2.5% to +6.0%"
+            "text": "+2.2% to +4.9%"
           }
         }
       ]
