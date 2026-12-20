@@ -1,42 +1,42 @@
 {
-  "updated_at": "2026-12-19 11:25 UTC",
+  "updated_at": "2026-12-20 11:33 UTC",
   "market": "IN",
   "macro_theme": "Consumer demand signals dominate headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
-      "read": "Neutral",
-      "score": 58,
+      "read": "Bullish",
+      "score": 65,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Foreign investors are increasingly allocating capital to India\u2019s consumer discretionary sector, boosting demand and sentiment.",
+          "text": "A sudden surge in consumer spending has lifted the Consumer Discretionary sector.",
           "forecast": {
-            "low": 2.9,
-            "high": 6.4,
+            "low": 3.2,
+            "high": 7.2,
             "direction": "+",
-            "text": "+2.9% to +6.4%"
+            "text": "+3.2% to +7.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Rising oil prices and a stronger dollar are weighing on broader market sentiment, creating a contrast that highlights the sector\u2019s resilience.",
+          "text": "Sensex jumps 898 points as banks rally on the return of foreign inflows, indicating broader market optimism that benefits discretionary retailers.",
           "forecast": {
-            "low": 2.9,
-            "high": 6.4,
+            "low": 3.2,
+            "high": 7.2,
             "direction": "+",
-            "text": "+2.9% to +6.4%"
+            "text": "+3.2% to +7.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Manufacturers\u2019 shift away from manual gearboxes in higher\u2011priced cars and SUVs signals a focus on premium, high\u2011margin products that can drive discretionary spending.",
+          "text": "The market\u2019s overall bullish sentiment, reflected in Sensex\u2019s 448\u2011point surge, supports higher valuations for consumer\u2011facing stocks.",
           "forecast": {
-            "low": 2.9,
-            "high": 6.4,
+            "low": 3.2,
+            "high": 7.2,
             "direction": "+",
-            "text": "+2.9% to +6.4%"
+            "text": "+3.2% to +7.2%"
           }
         }
       ]
@@ -44,37 +44,47 @@
     {
       "sector": "Consumer Staples",
       "read": "Neutral",
-      "score": 51,
+      "score": 53,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Rising oil prices are weighing on investor sentiment, dampening demand for consumer staples.",
+          "text": "The Consumer Staples sector is experiencing a mixed outlook as foreign inflows boost banks while consumer share price volatility adds uncertainty.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.5,
+            "low": 1.1,
+            "high": 2.7,
             "direction": "+",
-            "text": "+1.0% to +2.5%"
+            "text": "+1.1% to +2.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "Foreign investors are shifting their bets toward new-age Indian businesses, diverting capital away from traditional staples.",
+          "text": "Return of foreign inflows is supporting banks, which indirectly benefits the sector.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.5,
+            "low": 1.1,
+            "high": 2.7,
             "direction": "+",
-            "text": "+1.0% to +2.5%"
+            "text": "+1.1% to +2.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "FIIs have pumped significant equity capital, but the momentum is uncertain amid global market volatility.",
+          "text": "Volatility in consumer share prices, exemplified by Honasa\u2019s recent price movement, introduces risk to the sector\u2019s performance.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.5,
+            "low": 1.1,
+            "high": 2.7,
             "direction": "+",
-            "text": "+1.0% to +2.5%"
+            "text": "+1.1% to +2.7%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The limited trading days due to the Christmas holiday reduce market activity, contributing to the sector\u2019s mixed sentiment.",
+          "forecast": {
+            "low": 1.1,
+            "high": 2.7,
+            "direction": "+",
+            "text": "+1.1% to +2.7%"
           }
         }
       ]
@@ -87,7 +97,7 @@
       "drivers": [
         {
           "role": "main",
-          "text": "Rising global oil prices are driving a bullish outlook for the Energy sector.",
+          "text": "Reliance Industries\u2019 decision to shut its China arm and invest in a $7.5\u2011billion Venezuelan oil project signals a strategic shift toward higher\u2011yield upstream assets, bolstering the Energy sector\u2019s bu",
           "forecast": {
             "low": 2.9,
             "high": 7.1,
@@ -97,7 +107,7 @@
         },
         {
           "role": "supporting",
-          "text": "Oil prices approaching $90 per barrel are boosting demand for energy assets.",
+          "text": "The move aligns with a broader demand shock in global oil markets, reinforcing the sector\u2019s growth narrative.",
           "forecast": {
             "low": 2.9,
             "high": 7.1,
@@ -107,7 +117,17 @@
         },
         {
           "role": "supporting",
-          "text": "Higher oil prices are lifting investor sentiment toward energy stocks, despite broader market volatility.",
+          "text": "Foreign inflows into Indian equities, evidenced by recent Sensex and Nifty gains, are supporting investor confidence in energy stocks.",
+          "forecast": {
+            "low": 2.9,
+            "high": 7.1,
+            "direction": "+",
+            "text": "+2.9% to +7.1%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The sector\u2019s bullish sentiment (59/100) reflects expectations of sustained demand and higher upstream investment returns.",
           "forecast": {
             "low": 2.9,
             "high": 7.1,
@@ -119,48 +139,38 @@
     },
     {
       "sector": "Financials",
-      "read": "Neutral",
-      "score": 58,
+      "read": "Bullish",
+      "score": 65,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Foreign investors are increasingly allocating capital to India\u2019s emerging non\u2011IT, non\u2011banking sectors, boosting the Financials sector\u2019s demand shock.",
+          "text": "Banks rally on the return of foreign inflows",
           "forecast": {
-            "low": 1.7,
-            "high": 4.1,
+            "low": 2.0,
+            "high": 4.5,
             "direction": "+",
-            "text": "+1.7% to +4.1%"
+            "text": "+2.0% to +4.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "The shift is driven by a focus on new\u2011age businesses in India, as noted by multiple foreign investor reports.",
+          "text": "Sensex jumps 898 points as banks rally on return of foreign inflows",
           "forecast": {
-            "low": 1.7,
-            "high": 4.1,
+            "low": 2.0,
+            "high": 4.5,
             "direction": "+",
-            "text": "+1.7% to +4.1%"
+            "text": "+2.0% to +4.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "PSU banks are experiencing swings due to farm distress and FDI reform, adding volatility to the sector.",
+          "text": "HDFC Bank records a \u20b960.11 crore block trade on NSE",
           "forecast": {
-            "low": 1.7,
-            "high": 4.1,
+            "low": 2.0,
+            "high": 4.5,
             "direction": "+",
-            "text": "+1.7% to +4.1%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "NBFCs and FinTechs are trading mixed, reflecting broader market uncertainty amid rising oil prices.",
-          "forecast": {
-            "low": 1.7,
-            "high": 4.1,
-            "direction": "+",
-            "text": "+1.7% to +4.1%"
+            "text": "+2.0% to +4.5%"
           }
         }
       ]
@@ -168,75 +178,55 @@
     {
       "sector": "Healthcare",
       "read": "Bullish",
-      "score": 66,
+      "score": 68,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Weight\u2011loss drug boom is driving a bullish sentiment in the Healthcare sector.",
+          "text": "No discernible impact on the Healthcare sector from the provided headlines.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.3,
+            "low": 1.4,
+            "high": 3.4,
             "direction": "+",
-            "text": "+1.3% to +3.3%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Foreign investors are shifting bets toward India\u2019s new\u2011age businesses, increasing capital flow into healthcare stocks.",
-          "forecast": {
-            "low": 1.3,
-            "high": 3.3,
-            "direction": "+",
-            "text": "+1.3% to +3.3%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The surge in weight\u2011loss drug sales is propelling several pharma stocks to record highs, reinforcing sector momentum.",
-          "forecast": {
-            "low": 1.3,
-            "high": 3.3,
-            "direction": "+",
-            "text": "+1.3% to +3.3%"
+            "text": "+1.4% to +3.4%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Neutral",
-      "score": 47,
+      "read": "Bullish",
+      "score": 60,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Rising oil prices are weighing on investor sentiment, creating a demand shock that is dampening the Technology sector.",
+          "text": "Technology stocks are rallying as part of a broader market surge driven by renewed foreign inflows.",
           "forecast": {
-            "low": 2.1,
-            "high": 4.8,
-            "direction": "-",
-            "text": "-2.1% to -4.8%"
+            "low": 2.4,
+            "high": 5.4,
+            "direction": "+",
+            "text": "+2.4% to +5.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Foreign investors are shifting their bets toward India\u2019s new-age businesses, indicating a broader reallocation of capital away from traditional tech stocks.",
+          "text": "Banks are rallying on the return of foreign inflows, boosting tech exposure",
           "forecast": {
-            "low": 2.1,
-            "high": 4.8,
-            "direction": "-",
-            "text": "-2.1% to -4.8%"
+            "low": 2.4,
+            "high": 5.4,
+            "direction": "+",
+            "text": "+2.4% to +5.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "FIIs pumped significant equity capital, but the momentum is uncertain as market sentiment remains mixed due to external macro factors.",
+          "text": "Pharma stocks are also rallying, indicating a sector-wide positive sentiment",
           "forecast": {
-            "low": 2.1,
-            "high": 4.8,
-            "direction": "-",
-            "text": "-2.1% to -4.8%"
+            "low": 2.4,
+            "high": 5.4,
+            "direction": "+",
+            "text": "+2.4% to +5.4%"
           }
         }
       ]

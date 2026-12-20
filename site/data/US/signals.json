@@ -1,42 +1,42 @@
 {
-  "updated_at": "2026-12-19 11:25 UTC",
+  "updated_at": "2026-12-20 11:33 UTC",
   "market": "US",
-  "macro_theme": "Consumer demand signals dominate headlines",
+  "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
-      "read": "Neutral",
-      "score": 46,
-      "event_type": "demand_shock",
+      "read": "Bullish",
+      "score": 67,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Black Friday sales, driven by high demand for games and consoles, provide a short\u2011term boost to UK consumer discretionary retail activity.",
+          "text": "Positive UK retail sales lift Consumer Discretionary",
           "forecast": {
             "low": 2.7,
-            "high": 5.9,
-            "direction": "-",
-            "text": "-2.7% to -5.9%"
+            "high": 6.0,
+            "direction": "+",
+            "text": "+2.7% to +6.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "UK retail sales rose 0.3% during Black Friday as gamers and console buyers increased spending",
+          "text": "UK retail sales unexpectedly rise in November",
           "forecast": {
             "low": 2.7,
-            "high": 5.9,
-            "direction": "-",
-            "text": "-2.7% to -5.9%"
+            "high": 6.0,
+            "direction": "+",
+            "text": "+2.7% to +6.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "The release of popular titles such as GTA\u202fVI contributed to the surge in consumer spending",
+          "text": "East Texas lawmaker speaks on bill to allow retail sales of raw milk products",
           "forecast": {
             "low": 2.7,
-            "high": 5.9,
-            "direction": "-",
-            "text": "-2.7% to -5.9%"
+            "high": 6.0,
+            "direction": "+",
+            "text": "+2.7% to +6.0%"
           }
         }
       ]
@@ -44,75 +44,75 @@
     {
       "sector": "Consumer Staples",
       "read": "Neutral",
-      "score": 48,
-      "event_type": "demand_shock",
+      "score": 52,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Consumer staples demand remains resilient amid a demand shock, driven by strong brand loyalty and dividend attractiveness.",
+          "text": "Consumer Staples remains mixed as rate-sensitive consumer spending and inflation expectations weigh on the sector.",
           "forecast": {
             "low": 1.0,
-            "high": 2.6,
-            "direction": "-",
-            "text": "-1.0% to -2.6%"
+            "high": 2.1,
+            "direction": "+",
+            "text": "+1.0% to +2.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Coca\u2011Cola\u2019s substantial stake and cumulative dividend returns underscore investor confidence in the sector\u2019s cash\u2011generating stability.",
+          "text": "Rate hikes dampen discretionary spending, reducing demand for staples products.",
           "forecast": {
             "low": 1.0,
-            "high": 2.6,
-            "direction": "-",
-            "text": "-1.0% to -2.6%"
+            "high": 2.1,
+            "direction": "+",
+            "text": "+1.0% to +2.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "PepsiCo\u2019s board pressure signals heightened scrutiny and potential strategic adjustments, reflecting the sector\u2019s competitive dynamics.",
+          "text": "Inflation erodes real purchasing power, squeezing margins for staple manufacturers.",
           "forecast": {
             "low": 1.0,
-            "high": 2.6,
-            "direction": "-",
-            "text": "-1.0% to -2.6%"
+            "high": 2.1,
+            "direction": "+",
+            "text": "+1.0% to +2.1%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Bullish",
-      "score": 63,
-      "event_type": "demand_shock",
+      "read": "Neutral",
+      "score": 48,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Oil prices are rising due to escalating attacks on the Strait of Hormuz by Iran.",
+          "text": "Crude oil prices are volatile, weighed down by the Iran conflict and shipping risks, driving uncertainty in the Energy sector.",
           "forecast": {
-            "low": 3.1,
-            "high": 7.6,
-            "direction": "+",
-            "text": "+3.1% to +7.6%"
+            "low": 1.0,
+            "high": 2.6,
+            "direction": "-",
+            "text": "-1.0% to -2.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Oilfield services are seeing increased spending as a response to higher oil prices.",
+          "text": "Oil prices hit a one\u2011week low after the US and Iran paused fighting over the weekend.",
           "forecast": {
-            "low": 3.1,
-            "high": 7.6,
-            "direction": "+",
-            "text": "+3.1% to +7.6%"
+            "low": 1.0,
+            "high": 2.6,
+            "direction": "-",
+            "text": "-1.0% to -2.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Oil prices posted a 5% weekly gain following the recent attacks.",
+          "text": "Crude oil prices face volatility as Iran conflict and shipping risks weigh on markets: Analysts",
           "forecast": {
-            "low": 3.1,
-            "high": 7.6,
-            "direction": "+",
-            "text": "+3.1% to +7.6%"
+            "low": 1.0,
+            "high": 2.6,
+            "direction": "-",
+            "text": "-1.0% to -2.6%"
           }
         }
       ]
@@ -120,123 +120,123 @@
     {
       "sector": "Financials",
       "read": "Neutral",
-      "score": 55,
-      "event_type": "demand_shock",
+      "score": 54,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Demand shock in the Financials sector is driven by a surge in fee income growth for banks.",
+          "text": "The Financials sector is being weighed down by a rates event, which is dampening investor sentiment.",
           "forecast": {
-            "low": 1.7,
-            "high": 3.9,
+            "low": 2.2,
+            "high": 5.4,
             "direction": "+",
-            "text": "+1.7% to +3.9%"
+            "text": "+2.2% to +5.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Fee income growth is expected to lift bank earnings, boosting the sector\u2019s outlook.",
+          "text": "The DOJ\u2019s debanking report naming JPMorgan and Bank of America introduces a new overhang for bank stocks.",
           "forecast": {
-            "low": 1.7,
-            "high": 3.9,
+            "low": 2.2,
+            "high": 5.4,
             "direction": "+",
-            "text": "+1.7% to +3.9%"
+            "text": "+2.2% to +5.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "The recent end of a two\u2011week winning streak, with financial stocks dragging, signals a shift in market sentiment that could amplify the demand shock.",
+          "text": "FPI outflows of \u20b918,414 crore from power in December signal a shift in investor preference away from financials.",
           "forecast": {
-            "low": 1.7,
-            "high": 3.9,
+            "low": 2.2,
+            "high": 5.4,
             "direction": "+",
-            "text": "+1.7% to +3.9%"
+            "text": "+2.2% to +5.4%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Neutral",
-      "score": 58,
-      "event_type": "demand_shock",
+      "read": "Bullish",
+      "score": 63,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Weight\u2011loss drug breakthroughs are driving a surge in pharmaceutical stocks, boosting overall healthcare sector sentiment.",
+          "text": "The Healthcare sector is currently bullish due to a favorable rates event.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.9,
+            "low": 1.3,
+            "high": 3.1,
             "direction": "+",
-            "text": "+1.2% to +2.9%"
+            "text": "+1.3% to +3.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Weight\u2011loss drug boom sends five pharma stocks surging up to 145% in 2026.",
+          "text": "Technology and Pharma stocks are rallying, boosting sector sentiment.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.9,
+            "low": 1.3,
+            "high": 3.1,
             "direction": "+",
-            "text": "+1.2% to +2.9%"
+            "text": "+1.3% to +3.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Pharma stocks led gains in the Sensex and Nifty, contributing to the sector\u2019s bullish outlook.",
+          "text": "The Sensex surge of 681 points reflects broader market strength, indirectly supporting Healthcare equities.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.9,
+            "low": 1.3,
+            "high": 3.1,
             "direction": "+",
-            "text": "+1.2% to +2.9%"
+            "text": "+1.3% to +3.1%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Neutral",
-      "score": 57,
-      "event_type": "demand_shock",
+      "read": "Bullish",
+      "score": 70,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Nvidia\u2019s renewed demand surge, driven by the resolution of the China probe and the reinstatement of CEO Jensen\u202fHuang, is the primary catalyst for the Technology sector\u2019s bullish sentiment.",
+          "text": "The Technology sector\u2019s bullish sentiment is primarily driven by the anticipated rates event.",
           "forecast": {
-            "low": 2.3,
-            "high": 5.1,
+            "low": 3.5,
+            "high": 8.4,
             "direction": "+",
-            "text": "+2.3% to +5.1%"
+            "text": "+3.5% to +8.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "The China probe\u2019s conclusion is expected to lift demand for Nvidia\u2019s chips, boosting the broader tech market.",
+          "text": "Strong performance of top AI stocks in 2026, with several chip companies outperforming, indicating continued demand for AI infrastructure.",
           "forecast": {
-            "low": 2.3,
-            "high": 5.1,
+            "low": 3.5,
+            "high": 8.4,
             "direction": "+",
-            "text": "+2.3% to +5.1%"
+            "text": "+3.5% to +8.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Reinstating Jensen\u202fHuang as CEO signals leadership stability, increasing investor confidence in Nvidia and related tech stocks.",
+          "text": "The sale of Nvidia shares by Cathie Wood and the addition of AMD suggest a shift in investor focus toward diversified semiconductor exposure.",
           "forecast": {
-            "low": 2.3,
-            "high": 5.1,
+            "low": 3.5,
+            "high": 8.4,
             "direction": "+",
-            "text": "+2.3% to +5.1%"
+            "text": "+3.5% to +8.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Analysts\u2019 high valuation forecasts for Nvidia through 2027 suggest sustained upside potential for the sector.",
+          "text": "The positive outlook for the market in 2027, as hinted by historical patterns, reinforces confidence in technology equities.",
           "forecast": {
-            "low": 2.3,
-            "high": 5.1,
+            "low": 3.5,
+            "high": 8.4,
             "direction": "+",
-            "text": "+2.3% to +5.1%"
+            "text": "+3.5% to +8.4%"
           }
         }
       ]

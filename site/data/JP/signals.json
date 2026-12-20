@@ -1,80 +1,60 @@
 {
-  "updated_at": "2026-12-19 11:25 UTC",
+  "updated_at": "2026-12-20 11:33 UTC",
   "market": "JP",
-  "macro_theme": "Regulatory scrutiny dominates today's headlines",
+  "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
       "read": "Neutral",
-      "score": 51,
-      "event_type": "regulatory",
+      "score": 56,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Regulatory and operational disruptions across retail and automotive segments are weighing on the Consumer Discretionary sector.",
+          "text": "The Consumer Discretionary sector\u2019s bullish sentiment is largely driven by Japan\u2019s recent rate decision, which has lifted investor confidence in consumer spending.",
           "forecast": {
-            "low": 1.0,
-            "high": 3.1,
+            "low": 2.2,
+            "high": 5.0,
             "direction": "+",
-            "text": "+1.0% to +3.1%"
+            "text": "+2.2% to +5.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japan\u2019s plan to install perovskite solar cells on shopping centers may alter retail energy costs and consumer traffic patterns.",
+          "text": "Nikkei 225\u2019s 1.2% gain on technology shares signals broader market optimism that benefits discretionary retailers and automakers.",
           "forecast": {
-            "low": 1.0,
-            "high": 3.1,
+            "low": 2.2,
+            "high": 5.0,
             "direction": "+",
-            "text": "+1.0% to +3.1%"
+            "text": "+2.2% to +5.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Toyota and Honda Atlas\u2019s announced production shutdown in Pakistan could constrain automotive supply chains and affect sales of discretionary vehicles.",
+          "text": "Japan\u2019s parliament wrap\u2011up and BOJ governor speech suggest a dovish stance, easing borrowing costs for consumers.",
           "forecast": {
-            "low": 1.0,
-            "high": 3.1,
+            "low": 2.2,
+            "high": 5.0,
             "direction": "+",
-            "text": "+1.0% to +3.1%"
+            "text": "+2.2% to +5.0%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Neutral",
-      "score": 57,
-      "event_type": "regulatory",
+      "read": "Bullish",
+      "score": 62,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Interest from major trading houses in a TEPCO deal signals potential growth in Japan\u2019s nuclear energy sector.",
+          "text": "Rising interest rates are boosting energy sector sentiment.",
           "forecast": {
-            "low": 1.7,
-            "high": 4.6,
+            "low": 1.2,
+            "high": 3.1,
             "direction": "+",
-            "text": "+1.7% to +4.6%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Itochu and Mitsubishi\u2019s expressed interest indicates a push for nuclear capacity expansion.",
-          "forecast": {
-            "low": 1.7,
-            "high": 4.6,
-            "direction": "+",
-            "text": "+1.7% to +4.6%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The deal suggests regulatory support for nuclear projects, aligning with Japan\u2019s energy strategy.",
-          "forecast": {
-            "low": 1.7,
-            "high": 4.6,
-            "direction": "+",
-            "text": "+1.7% to +4.6%"
+            "text": "+1.2% to +3.1%"
           }
         }
       ]
@@ -82,17 +62,47 @@
     {
       "sector": "Financials",
       "read": "Neutral",
-      "score": 52,
-      "event_type": "regulatory",
+      "score": 55,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "No clear impact on the Financials sector identified from the provided headlines.",
+          "text": "Rising interest rates are boosting the Financials sector.",
           "forecast": {
-            "low": 1.6,
-            "high": 4.7,
+            "low": 2.2,
+            "high": 5.5,
             "direction": "+",
-            "text": "+1.6% to +4.7%"
+            "text": "+2.2% to +5.5%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Higher rates improve net interest margins for banks",
+          "forecast": {
+            "low": 2.2,
+            "high": 5.5,
+            "direction": "+",
+            "text": "+2.2% to +5.5%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Credit demand remains steady amid rate hikes",
+          "forecast": {
+            "low": 2.2,
+            "high": 5.5,
+            "direction": "+",
+            "text": "+2.2% to +5.5%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Regulatory environment is stable, supporting financial stability",
+          "forecast": {
+            "low": 2.2,
+            "high": 5.5,
+            "direction": "+",
+            "text": "+2.2% to +5.5%"
           }
         }
       ]
@@ -100,65 +110,85 @@
     {
       "sector": "Healthcare",
       "read": "Bullish",
-      "score": 66,
-      "event_type": "regulatory",
+      "score": 64,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Iambic\u2019s $4\u202fmillion milestone payment from Takeda for a cancer treatment application boosts the Healthcare sector\u2019s outlook.",
+          "text": "Iambic Shares\u2019 $4\u202fmillion milestone payment from Takeda has sparked a rally in the healthcare sector.",
           "forecast": {
-            "low": 2.6,
-            "high": 6.6,
+            "low": 1.3,
+            "high": 3.2,
             "direction": "+",
-            "text": "+2.6% to +6.6%"
+            "text": "+1.3% to +3.2%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Iambic\u2019s share price surged following the announcement of the milestone payment for its cancer treatment application.",
+          "forecast": {
+            "low": 1.3,
+            "high": 3.2,
+            "direction": "+",
+            "text": "+1.3% to +3.2%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The broader healthcare sector remains bullish, with a sentiment score of 64/100, reflecting positive investor outlook.",
+          "forecast": {
+            "low": 1.3,
+            "high": 3.2,
+            "direction": "+",
+            "text": "+1.3% to +3.2%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The sector\u2019s optimism is further buoyed by a recent rates event that has lowered borrowing costs for pharmaceutical companies.",
+          "forecast": {
+            "low": 1.3,
+            "high": 3.2,
+            "direction": "+",
+            "text": "+1.3% to +3.2%"
           }
         }
       ]
     },
     {
       "sector": "Industrials",
-      "read": "Bullish",
+      "read": "Neutral",
       "score": 60,
-      "event_type": "regulatory",
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Regulatory support for renewable energy installations in Japan is expected to lift demand for industrial equipment.",
+          "text": "Hitachi\u2019s \u00a557.6\u202fbillion share repurchase bolsters the Industrials sector\u2019s bullish sentiment.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.6,
+            "low": 1.8,
+            "high": 4.2,
             "direction": "+",
-            "text": "+1.2% to +3.6%"
+            "text": "+1.8% to +4.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japan's Aeon installing perovskite solar cells on shopping centers signals growing renewable infrastructure.",
+          "text": "Nikkei 225\u2019s 1.2\u202f% gain on technology shares lifts overall market confidence.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.6,
+            "low": 1.8,
+            "high": 4.2,
             "direction": "+",
-            "text": "+1.2% to +3.6%"
+            "text": "+1.8% to +4.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Weather disruptions in Tokyo area may prompt infrastructure upgrades to meet regulatory standards.",
+          "text": "BOJ governor\u2019s speech signals continued accommodative policy, supporting industrial demand.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.6,
+            "low": 1.8,
+            "high": 4.2,
             "direction": "+",
-            "text": "+1.2% to +3.6%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Hitachi's AI push could drive industrial automation and efficiency gains.",
-          "forecast": {
-            "low": 1.2,
-            "high": 3.6,
-            "direction": "+",
-            "text": "+1.2% to +3.6%"
+            "text": "+1.8% to +4.2%"
           }
         }
       ]
@@ -166,17 +196,47 @@
     {
       "sector": "Technology",
       "read": "Neutral",
-      "score": 53,
-      "event_type": "regulatory",
+      "score": 51,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Sony\u2019s overheating concerns and CEO share sale are contributing to the Technology sector\u2019s mixed sentiment.",
+          "text": "The Technology sector remains mixed, largely due to the impact of the recent rates event.",
           "forecast": {
-            "low": 2.1,
-            "high": 5.3,
+            "low": 2.5,
+            "high": 6.1,
             "direction": "+",
-            "text": "+2.1% to +5.3%"
+            "text": "+2.5% to +6.1%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Nikkei 225 closed up 1.2% with Technology shares leading gains in Tokyo.",
+          "forecast": {
+            "low": 2.5,
+            "high": 6.1,
+            "direction": "+",
+            "text": "+2.5% to +6.1%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Sony\u2019s overheating concerns over the PS5 and PlayStation Portal have weighed on its shares.",
+          "forecast": {
+            "low": 2.5,
+            "high": 6.1,
+            "direction": "+",
+            "text": "+2.5% to +6.1%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "XPeng-backed flying car maker\u2019s planned Indonesia launch adds a new growth narrative for the sector.",
+          "forecast": {
+            "low": 2.5,
+            "high": 6.1,
+            "direction": "+",
+            "text": "+2.5% to +6.1%"
           }
         }
       ]
