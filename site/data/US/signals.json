@@ -1,42 +1,52 @@
 {
-  "updated_at": "2026-12-20 11:33 UTC",
+  "updated_at": "2026-12-21 14:05 UTC",
   "market": "US",
-  "macro_theme": "Rate-policy commentary dominates headlines",
+  "macro_theme": "Consumer demand signals dominate headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
-      "read": "Bullish",
-      "score": 67,
-      "event_type": "rates",
+      "read": "Neutral",
+      "score": 41,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Positive UK retail sales lift Consumer Discretionary",
+          "text": "The Consumer Discretionary sector is bearish mainly because retail sales fell in October, dampening demand for discretionary goods.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.0,
-            "direction": "+",
-            "text": "+2.7% to +6.0%"
+            "low": 2.9,
+            "high": 6.5,
+            "direction": "-",
+            "text": "-2.9% to -6.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "UK retail sales unexpectedly rise in November",
+          "text": "Retail sales decline in October directly reduces consumer spending on non\u2011essential items.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.0,
-            "direction": "+",
-            "text": "+2.7% to +6.0%"
+            "low": 2.9,
+            "high": 6.5,
+            "direction": "-",
+            "text": "-2.9% to -6.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "East Texas lawmaker speaks on bill to allow retail sales of raw milk products",
+          "text": "The defense rally that helped the FTSE 100 offset the retail slump did not translate into broader consumer discretionary strength.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.0,
-            "direction": "+",
-            "text": "+2.7% to +6.0%"
+            "low": 2.9,
+            "high": 6.5,
+            "direction": "-",
+            "text": "-2.9% to -6.5%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The lack of a sustained tech rally in the sector limits potential upside, leaving demand shock as the dominant factor.",
+          "forecast": {
+            "low": 2.9,
+            "high": 6.5,
+            "direction": "-",
+            "text": "-2.9% to -6.5%"
           }
         }
       ]
@@ -44,37 +54,47 @@
     {
       "sector": "Consumer Staples",
       "read": "Neutral",
-      "score": 52,
-      "event_type": "rates",
+      "score": 55,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Consumer Staples remains mixed as rate-sensitive consumer spending and inflation expectations weigh on the sector.",
+          "text": "Consumer Staples sector is experiencing bullish sentiment driven by perceived demand resilience amid broader market optimism.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.1,
+            "low": 1.1,
+            "high": 2.8,
             "direction": "+",
-            "text": "+1.0% to +2.1%"
+            "text": "+1.1% to +2.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "Rate hikes dampen discretionary spending, reducing demand for staples products.",
+          "text": "Market optimism from tech rally spillover may lift defensive stocks",
           "forecast": {
-            "low": 1.0,
-            "high": 2.1,
+            "low": 1.1,
+            "high": 2.8,
             "direction": "+",
-            "text": "+1.0% to +2.1%"
+            "text": "+1.1% to +2.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "Inflation erodes real purchasing power, squeezing margins for staple manufacturers.",
+          "text": "Defensive positioning in FTSE 100 supports consumer staples as a safe haven",
           "forecast": {
-            "low": 1.0,
-            "high": 2.1,
+            "low": 1.1,
+            "high": 2.8,
             "direction": "+",
-            "text": "+1.0% to +2.1%"
+            "text": "+1.1% to +2.8%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Absence of sell pressure signals continued investor confidence",
+          "forecast": {
+            "low": 1.1,
+            "high": 2.8,
+            "direction": "+",
+            "text": "+1.1% to +2.8%"
           }
         }
       ]
@@ -82,161 +102,161 @@
     {
       "sector": "Energy",
       "read": "Neutral",
-      "score": 48,
-      "event_type": "rates",
+      "score": 54,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Crude oil prices are volatile, weighed down by the Iran conflict and shipping risks, driving uncertainty in the Energy sector.",
+          "text": "Oil prices are rising due to Middle East attacks threatening supply",
           "forecast": {
-            "low": 1.0,
-            "high": 2.6,
-            "direction": "-",
-            "text": "-1.0% to -2.6%"
+            "low": 2.7,
+            "high": 6.5,
+            "direction": "+",
+            "text": "+2.7% to +6.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Oil prices hit a one\u2011week low after the US and Iran paused fighting over the weekend.",
+          "text": "Attacks on ships in the Middle East are driving up oil prices",
           "forecast": {
-            "low": 1.0,
-            "high": 2.6,
-            "direction": "-",
-            "text": "-1.0% to -2.6%"
+            "low": 2.7,
+            "high": 6.5,
+            "direction": "+",
+            "text": "+2.7% to +6.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Crude oil prices face volatility as Iran conflict and shipping risks weigh on markets: Analysts",
+          "text": "Iran has ordered another shutdown to save energy",
           "forecast": {
-            "low": 1.0,
-            "high": 2.6,
-            "direction": "-",
-            "text": "-1.0% to -2.6%"
+            "low": 2.7,
+            "high": 6.5,
+            "direction": "+",
+            "text": "+2.7% to +6.5%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Neutral",
-      "score": 54,
-      "event_type": "rates",
+      "read": "Bearish",
+      "score": 40,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "The Financials sector is being weighed down by a rates event, which is dampening investor sentiment.",
+          "text": "PSU bank stocks have tumbled following a cyberattack on Bank of Maharashtra, weighing on the Financials sector.",
           "forecast": {
-            "low": 2.2,
-            "high": 5.4,
-            "direction": "+",
-            "text": "+2.2% to +5.4%"
+            "low": 1.8,
+            "high": 4.2,
+            "direction": "-",
+            "text": "-1.8% to -4.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "The DOJ\u2019s debanking report naming JPMorgan and Bank of America introduces a new overhang for bank stocks.",
+          "text": "PSU bank stocks crashed 4.3% after the cyberattack, reflecting heightened risk concerns.",
           "forecast": {
-            "low": 2.2,
-            "high": 5.4,
-            "direction": "+",
-            "text": "+2.2% to +5.4%"
+            "low": 1.8,
+            "high": 4.2,
+            "direction": "-",
+            "text": "-1.8% to -4.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "FPI outflows of \u20b918,414 crore from power in December signal a shift in investor preference away from financials.",
+          "text": "Defence stocks gained 1.4%, indicating a sector\u2011specific rally that offsets some pressure on financials.",
           "forecast": {
-            "low": 2.2,
-            "high": 5.4,
-            "direction": "+",
-            "text": "+2.2% to +5.4%"
+            "low": 1.8,
+            "high": 4.2,
+            "direction": "-",
+            "text": "-1.8% to -4.2%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Bullish",
-      "score": 63,
-      "event_type": "rates",
+      "read": "Neutral",
+      "score": 50,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "The Healthcare sector is currently bullish due to a favorable rates event.",
+          "text": "FDA news drives shares in the Healthcare sector",
           "forecast": {
-            "low": 1.3,
-            "high": 3.1,
+            "low": 1.0,
+            "high": 2.5,
             "direction": "+",
-            "text": "+1.3% to +3.1%"
+            "text": "+1.0% to +2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Technology and Pharma stocks are rallying, boosting sector sentiment.",
+          "text": "The sector\u2019s mixed sentiment reflects uncertainty around the impact of the FDA announcement on drug approvals and pricing",
           "forecast": {
-            "low": 1.3,
-            "high": 3.1,
+            "low": 1.0,
+            "high": 2.5,
             "direction": "+",
-            "text": "+1.3% to +3.1%"
+            "text": "+1.0% to +2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "The Sensex surge of 681 points reflects broader market strength, indirectly supporting Healthcare equities.",
+          "text": "Demand shock events are amplifying volatility as investors weigh potential regulatory changes",
           "forecast": {
-            "low": 1.3,
-            "high": 3.1,
+            "low": 1.0,
+            "high": 2.5,
             "direction": "+",
-            "text": "+1.3% to +3.1%"
+            "text": "+1.0% to +2.5%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Bullish",
-      "score": 70,
-      "event_type": "rates",
+      "read": "Neutral",
+      "score": 58,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "The Technology sector\u2019s bullish sentiment is primarily driven by the anticipated rates event.",
+          "text": "AI and megacap technology stocks are driving a bullish rally in the Technology sector.",
           "forecast": {
-            "low": 3.5,
-            "high": 8.4,
+            "low": 2.3,
+            "high": 5.2,
             "direction": "+",
-            "text": "+3.5% to +8.4%"
+            "text": "+2.3% to +5.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Strong performance of top AI stocks in 2026, with several chip companies outperforming, indicating continued demand for AI infrastructure.",
+          "text": "Nvidia\u2019s 2% rise amid a broader decline in chip stocks signals selective strength within the sector.",
           "forecast": {
-            "low": 3.5,
-            "high": 8.4,
+            "low": 2.3,
+            "high": 5.2,
             "direction": "+",
-            "text": "+3.5% to +8.4%"
+            "text": "+2.3% to +5.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "The sale of Nvidia shares by Cathie Wood and the addition of AMD suggest a shift in investor focus toward diversified semiconductor exposure.",
+          "text": "Asian markets advanced following the Wall Street tech rally, indicating global demand for technology equities.",
           "forecast": {
-            "low": 3.5,
-            "high": 8.4,
+            "low": 2.3,
+            "high": 5.2,
             "direction": "+",
-            "text": "+3.5% to +8.4%"
+            "text": "+2.3% to +5.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "The positive outlook for the market in 2027, as hinted by historical patterns, reinforces confidence in technology equities.",
+          "text": "The inclusion of AI-focused companies like Anthropic in the Nasdaq 100 is contributing to heightened investor interest in the sector.",
           "forecast": {
-            "low": 3.5,
-            "high": 8.4,
+            "low": 2.3,
+            "high": 5.2,
             "direction": "+",
-            "text": "+3.5% to +8.4%"
+            "text": "+2.3% to +5.2%"
           }
         }
       ]

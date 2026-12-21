@@ -1,42 +1,42 @@
 {
-  "updated_at": "2026-12-20 11:33 UTC",
+  "updated_at": "2026-12-21 14:05 UTC",
   "market": "JP",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
-      "read": "Neutral",
-      "score": 56,
+      "read": "Bullish",
+      "score": 67,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Discretionary sector\u2019s bullish sentiment is largely driven by Japan\u2019s recent rate decision, which has lifted investor confidence in consumer spending.",
+          "text": "The Nikkei\u2019s recent gains are primarily driven by a rally in defense and technology stocks, buoyed by positive sentiment from US tech gains and rising US futures.",
           "forecast": {
-            "low": 2.2,
-            "high": 5.0,
+            "low": 2.7,
+            "high": 6.0,
             "direction": "+",
-            "text": "+2.2% to +5.0%"
+            "text": "+2.7% to +6.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Nikkei 225\u2019s 1.2% gain on technology shares signals broader market optimism that benefits discretionary retailers and automakers.",
+          "text": "US futures climbed following last week\u2019s blistering pace, reflecting broader market optimism.",
           "forecast": {
-            "low": 2.2,
-            "high": 5.0,
+            "low": 2.7,
+            "high": 6.0,
             "direction": "+",
-            "text": "+2.2% to +5.0%"
+            "text": "+2.7% to +6.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japan\u2019s parliament wrap\u2011up and BOJ governor speech suggest a dovish stance, easing borrowing costs for consumers.",
+          "text": "S&P 500 futures rose 0.2% as investors await US PCE inflation data, supporting a bullish outlook for Nikkei tech and defense sectors.",
           "forecast": {
-            "low": 2.2,
-            "high": 5.0,
+            "low": 2.7,
+            "high": 6.0,
             "direction": "+",
-            "text": "+2.2% to +5.0%"
+            "text": "+2.7% to +6.0%"
           }
         }
       ]
@@ -44,65 +44,55 @@
     {
       "sector": "Energy",
       "read": "Bullish",
-      "score": 62,
+      "score": 67,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Rising interest rates are boosting energy sector sentiment.",
+          "text": "No discernible impact on the Energy sector.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.1,
+            "low": 1.3,
+            "high": 3.4,
             "direction": "+",
-            "text": "+1.2% to +3.1%"
+            "text": "+1.3% to +3.4%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Neutral",
-      "score": 55,
+      "read": "Bullish",
+      "score": 74,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Rising interest rates are boosting the Financials sector.",
+          "text": "Higher BoJ rates are lifting Japanese regional bank stocks, boosting the Financials sector.",
           "forecast": {
-            "low": 2.2,
-            "high": 5.5,
+            "low": 3.0,
+            "high": 7.4,
             "direction": "+",
-            "text": "+2.2% to +5.5%"
+            "text": "+3.0% to +7.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Higher rates improve net interest margins for banks",
+          "text": "Nikkei gains driven by defense and tech stock rallies, supporting broader market sentiment.",
           "forecast": {
-            "low": 2.2,
-            "high": 5.5,
+            "low": 3.0,
+            "high": 7.4,
             "direction": "+",
-            "text": "+2.2% to +5.5%"
+            "text": "+3.0% to +7.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Credit demand remains steady amid rate hikes",
+          "text": "US futures climb, reflecting positive global market momentum that benefits financials worldwide.",
           "forecast": {
-            "low": 2.2,
-            "high": 5.5,
+            "low": 3.0,
+            "high": 7.4,
             "direction": "+",
-            "text": "+2.2% to +5.5%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Regulatory environment is stable, supporting financial stability",
-          "forecast": {
-            "low": 2.2,
-            "high": 5.5,
-            "direction": "+",
-            "text": "+2.2% to +5.5%"
+            "text": "+3.0% to +7.4%"
           }
         }
       ]
@@ -110,85 +100,85 @@
     {
       "sector": "Healthcare",
       "read": "Bullish",
-      "score": 64,
+      "score": 68,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Iambic Shares\u2019 $4\u202fmillion milestone payment from Takeda has sparked a rally in the healthcare sector.",
+          "text": "The Healthcare sector\u2019s bullish sentiment is primarily driven by the anticipation of a rates event.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.2,
+            "low": 1.4,
+            "high": 3.4,
             "direction": "+",
-            "text": "+1.3% to +3.2%"
+            "text": "+1.4% to +3.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Iambic\u2019s share price surged following the announcement of the milestone payment for its cancer treatment application.",
+          "text": "Iambic\u2019s rally following the Takeda deal\u2019s $4M milestone payment highlights deal\u2011specific upside within the sector.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.2,
+            "low": 1.4,
+            "high": 3.4,
             "direction": "+",
-            "text": "+1.3% to +3.2%"
+            "text": "+1.4% to +3.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "The broader healthcare sector remains bullish, with a sentiment score of 64/100, reflecting positive investor outlook.",
+          "text": "Inflation cooling while Fed rate hikes remain on track underpins the broader positive environment for healthcare equities.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.2,
+            "low": 1.4,
+            "high": 3.4,
             "direction": "+",
-            "text": "+1.3% to +3.2%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The sector\u2019s optimism is further buoyed by a recent rates event that has lowered borrowing costs for pharmaceutical companies.",
-          "forecast": {
-            "low": 1.3,
-            "high": 3.2,
-            "direction": "+",
-            "text": "+1.3% to +3.2%"
+            "text": "+1.4% to +3.4%"
           }
         }
       ]
     },
     {
       "sector": "Industrials",
-      "read": "Neutral",
-      "score": 60,
+      "read": "Bullish",
+      "score": 63,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Hitachi\u2019s \u00a557.6\u202fbillion share repurchase bolsters the Industrials sector\u2019s bullish sentiment.",
+          "text": "The Industrials sector is bullish mainly because Japan\u2019s defense industry base strategy has spurred a significant rally in defense-related stocks.",
           "forecast": {
-            "low": 1.8,
-            "high": 4.2,
+            "low": 1.9,
+            "high": 4.4,
             "direction": "+",
-            "text": "+1.8% to +4.2%"
+            "text": "+1.9% to +4.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Nikkei 225\u2019s 1.2\u202f% gain on technology shares lifts overall market confidence.",
+          "text": "Defense stocks are rallying, with Mitsubishi Heavy shares jumping up to 8% on the new strategy.",
           "forecast": {
-            "low": 1.8,
-            "high": 4.2,
+            "low": 1.9,
+            "high": 4.4,
             "direction": "+",
-            "text": "+1.8% to +4.2%"
+            "text": "+1.9% to +4.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "BOJ governor\u2019s speech signals continued accommodative policy, supporting industrial demand.",
+          "text": "The Nikkei has reached a two\u2011week closing high, reflecting broader industrial strength.",
           "forecast": {
-            "low": 1.8,
-            "high": 4.2,
+            "low": 1.9,
+            "high": 4.4,
             "direction": "+",
-            "text": "+1.8% to +4.2%"
+            "text": "+1.9% to +4.4%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "US tech gains are lifting Nikkei and supporting industrial momentum.",
+          "forecast": {
+            "low": 1.9,
+            "high": 4.4,
+            "direction": "+",
+            "text": "+1.9% to +4.4%"
           }
         }
       ]
@@ -196,47 +186,47 @@
     {
       "sector": "Technology",
       "read": "Neutral",
-      "score": 51,
+      "score": 56,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Technology sector remains mixed, largely due to the impact of the recent rates event.",
+          "text": "The Technology sector is buoyed by a Nikkei rally driven largely by gains in US tech stocks and defense-related shares.",
           "forecast": {
-            "low": 2.5,
-            "high": 6.1,
+            "low": 2.8,
+            "high": 6.7,
             "direction": "+",
-            "text": "+2.5% to +6.1%"
+            "text": "+2.8% to +6.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "Nikkei 225 closed up 1.2% with Technology shares leading gains in Tokyo.",
+          "text": "US tech gains are lifting Nikkei tech stocks, contributing to the sector\u2019s upward momentum.",
           "forecast": {
-            "low": 2.5,
-            "high": 6.1,
+            "low": 2.8,
+            "high": 6.7,
             "direction": "+",
-            "text": "+2.5% to +6.1%"
+            "text": "+2.8% to +6.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "Sony\u2019s overheating concerns over the PS5 and PlayStation Portal have weighed on its shares.",
+          "text": "SoftBank shares have jumped, reflecting confidence in its technology portfolio.",
           "forecast": {
-            "low": 2.5,
-            "high": 6.1,
+            "low": 2.8,
+            "high": 6.7,
             "direction": "+",
-            "text": "+2.5% to +6.1%"
+            "text": "+2.8% to +6.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "XPeng-backed flying car maker\u2019s planned Indonesia launch adds a new growth narrative for the sector.",
+          "text": "US chip curbs pose a risk to the global tech rally, adding complexity to the sector\u2019s outlook.",
           "forecast": {
-            "low": 2.5,
-            "high": 6.1,
+            "low": 2.8,
+            "high": 6.7,
             "direction": "+",
-            "text": "+2.5% to +6.1%"
+            "text": "+2.8% to +6.7%"
           }
         }
       ]
