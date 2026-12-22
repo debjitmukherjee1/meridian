@@ -1,52 +1,42 @@
 {
-  "updated_at": "2026-12-21 14:05 UTC",
+  "updated_at": "2026-12-22 13:24 UTC",
   "market": "UK",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Staples",
       "read": "Neutral",
-      "score": 52,
+      "score": 47,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Staples sector\u2019s mixed sentiment is primarily driven by the impact of the recent rates event.",
+          "text": "Consumer Staples sector sentiment is mixed due to a decline in Reckitt and legal delays in Diageo\u2019s East African brewery sale.",
           "forecast": {
-            "low": 1.0,
+            "low": 1.1,
             "high": 2.1,
-            "direction": "+",
-            "text": "+1.0% to +2.1%"
+            "direction": "-",
+            "text": "-1.1% to -2.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Dividend growth and share buybacks across several FTSE 100 companies are bolstering investor confidence.",
+          "text": "Reckitt shares fell, contributing to a weaker staples performance.",
           "forecast": {
-            "low": 1.0,
+            "low": 1.1,
             "high": 2.1,
-            "direction": "+",
-            "text": "+1.0% to +2.1%"
+            "direction": "-",
+            "text": "-1.1% to -2.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "The defense sector\u2019s rally has helped offset a slump in retail sales, supporting the broader index.",
+          "text": "Diageo\u2019s $2.3\u202fbillion East African brewery sale was hit by legal delays in Kenya, dampening investor confidence in the sector.",
           "forecast": {
-            "low": 1.0,
+            "low": 1.1,
             "high": 2.1,
-            "direction": "+",
-            "text": "+1.0% to +2.1%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The recent rise in the FTSE 100 during early trading reflects a broader market rebound following the rates announcement.",
-          "forecast": {
-            "low": 1.0,
-            "high": 2.1,
-            "direction": "+",
-            "text": "+1.0% to +2.1%"
+            "direction": "-",
+            "text": "-1.1% to -2.1%"
           }
         }
       ]
@@ -54,141 +44,161 @@
     {
       "sector": "Energy",
       "read": "Bullish",
-      "score": 69,
+      "score": 60,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "No direct impact on the Energy sector is evident from the provided headlines.",
+          "text": "Energy stocks rally, driving the sector\u2019s bullish sentiment",
           "forecast": {
-            "low": 1.4,
-            "high": 3.4,
+            "low": 1.2,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.4% to +3.4%"
+            "text": "+1.2% to +3.0%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "FTSE 100 gains as banks and energy stocks rally",
+          "forecast": {
+            "low": 1.2,
+            "high": 3.0,
+            "direction": "+",
+            "text": "+1.2% to +3.0%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Oil prices slip as Saudi crude exports hit an eight\u2011month high",
+          "forecast": {
+            "low": 1.2,
+            "high": 3.0,
+            "direction": "+",
+            "text": "+1.2% to +3.0%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Banks rally, providing broader market support for energy shares",
+          "forecast": {
+            "low": 1.2,
+            "high": 3.0,
+            "direction": "+",
+            "text": "+1.2% to +3.0%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Neutral",
-      "score": 55,
+      "read": "Bullish",
+      "score": 62,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Strong dividend growth and share buybacks across FTSE\u202f100 financials are reinforcing the bullish sentiment driven by the rates event.",
+          "text": "The Financials sector is buoyed by a strong performance of banks and energy stocks, amplified by expectations of a U.S. rate hike.",
           "forecast": {
-            "low": 2.2,
-            "high": 5.5,
+            "low": 2.5,
+            "high": 6.2,
             "direction": "+",
-            "text": "+2.2% to +5.5%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Rolls\u2011Royce reports a 58% dividend growth and a \u00a31.5\u202fbn buyback, boosting shareholder returns",
-          "forecast": {
-            "low": 2.2,
-            "high": 5.5,
-            "direction": "+",
-            "text": "+2.2% to +5.5%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Lloyds\u2019 dividend has risen 15.1% even as its shares slipped toward 95p",
-          "forecast": {
-            "low": 2.2,
-            "high": 5.5,
-            "direction": "+",
-            "text": "+2.2% to +5.5%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "IHG announced a 9.7% higher dividend, adding to the sector\u2019s payout momentum",
-          "forecast": {
-            "low": 2.2,
-            "high": 5.5,
-            "direction": "+",
-            "text": "+2.2% to +5.5%"
+            "text": "+2.5% to +6.2%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Bullish",
-      "score": 66,
+      "read": "Neutral",
+      "score": 56,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "AstraZeneca\u2019s ability to hold its GBX13,678 support level underpins the Healthcare sector\u2019s bullish stance amid a rates event.",
+          "text": "Healthcare sector remains bullish, supported by a favorable rates event, despite a decline in GSK shares.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.3,
+            "low": 1.1,
+            "high": 2.8,
             "direction": "+",
-            "text": "+1.3% to +3.3%"
+            "text": "+1.1% to +2.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "GSK shares falling around 1.5% indicates sector volatility, yet the broader Healthcare theme remains resilient.",
+          "text": "GSK shares fell about 1.5% as bearish momentum persisted below key moving averages.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.3,
+            "low": 1.1,
+            "high": 2.8,
             "direction": "+",
-            "text": "+1.3% to +3.3%"
+            "text": "+1.1% to +2.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "The sector\u2019s bullish sentiment (66/100) is driven by the rates event, outweighing isolated negative moves.",
+          "text": "The broader healthcare sector continues to outperform, reflecting the positive impact of the rates event.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.3,
+            "low": 1.1,
+            "high": 2.8,
             "direction": "+",
-            "text": "+1.3% to +3.3%"
+            "text": "+1.1% to +2.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "AstraZeneca\u2019s technical support suggests continued investor confidence in the sector\u2019s growth prospects.",
+          "text": "The decline in GSK is offset by gains in other healthcare names, maintaining overall sector strength.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.3,
+            "low": 1.1,
+            "high": 2.8,
             "direction": "+",
-            "text": "+1.3% to +3.3%"
+            "text": "+1.1% to +2.8%"
           }
         }
       ]
     },
     {
       "sector": "Materials",
-      "read": "Neutral",
-      "score": 60,
+      "read": "Bullish",
+      "score": 64,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Materials sector is under pressure from Anglo American\u2019s share slump following the Chile mine shutdown.",
+          "text": "Rate cuts are boosting the Materials sector through stronger energy and mining stocks.",
           "forecast": {
-            "low": 1.8,
-            "high": 4.2,
+            "low": 1.9,
+            "high": 4.5,
             "direction": "+",
-            "text": "+1.8% to +4.2%"
+            "text": "+1.9% to +4.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "The shutdown of a Chile copper mine has reduced copper supply, weighing on copper producers\u2019 outlook.",
+          "text": "Banks rally, lifting the broader market and supporting commodity demand.",
           "forecast": {
-            "low": 1.8,
-            "high": 4.2,
+            "low": 1.9,
+            "high": 4.5,
             "direction": "+",
-            "text": "+1.8% to +4.2%"
+            "text": "+1.9% to +4.5%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Energy stocks advance, driving higher demand for metals used in infrastructure and energy projects.",
+          "forecast": {
+            "low": 1.9,
+            "high": 4.5,
+            "direction": "+",
+            "text": "+1.9% to +4.5%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Metal and mining stocks outperform, reflecting optimism about expansion plans and commodity supply.",
+          "forecast": {
+            "low": 1.9,
+            "high": 4.5,
+            "direction": "+",
+            "text": "+1.9% to +4.5%"
           }
         }
       ]
@@ -196,17 +206,37 @@
     {
       "sector": "Technology",
       "read": "Bullish",
-      "score": 63,
+      "score": 66,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Technology sector remains bullish driven by the rates event.",
+          "text": "Technology sector remains neutral as headline activity centers on financials and energy rather than technology stocks.",
           "forecast": {
-            "low": 3.1,
-            "high": 7.6,
+            "low": 3.3,
+            "high": 7.9,
             "direction": "+",
-            "text": "+3.1% to +7.6%"
+            "text": "+3.3% to +7.9%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "FTSE 100 gains driven by banks and energy stocks",
+          "forecast": {
+            "low": 3.3,
+            "high": 7.9,
+            "direction": "+",
+            "text": "+3.3% to +7.9%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Vodafone shares receive significant option activity from the Niel family",
+          "forecast": {
+            "low": 3.3,
+            "high": 7.9,
+            "direction": "+",
+            "text": "+3.3% to +7.9%"
           }
         }
       ]
