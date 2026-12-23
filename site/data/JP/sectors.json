@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-22 13:24 UTC",
+  "updated_at": "2026-12-23 13:00 UTC",
   "market": "JP",
   "index": "Nikkei 225",
-  "macro_theme": "Rate-policy commentary dominates headlines",
-  "macro_score": 38,
-  "macro_explanation": "Broad-market headlines scored 38/100 by the model (bearish); this is the macro overlay.",
+  "macro_theme": "Geopolitical conflict raises energy-sector risk",
+  "macro_score": 68,
+  "macro_explanation": "Broad-market headlines scored 68/100 by the model (bullish); this is the macro overlay.",
   "sectors": [
     {
       "name": "Consumer Discretionary",
-      "score": 47,
-      "label": "Neutral"
+      "score": 63,
+      "label": "Bullish"
     },
     {
       "name": "Energy",
-      "score": 38,
-      "label": "Bearish"
+      "score": 68,
+      "label": "Bullish"
     },
     {
       "name": "Financials",
-      "score": 54,
-      "label": "Neutral"
-    },
-    {
-      "name": "Healthcare",
       "score": 57,
       "label": "Neutral"
     },
     {
+      "name": "Healthcare",
+      "score": 63,
+      "label": "Bullish"
+    },
+    {
       "name": "Industrials",
-      "score": 51,
-      "label": "Neutral"
+      "score": 61,
+      "label": "Bullish"
     },
     {
       "name": "Technology",
-      "score": 33,
-      "label": "Bearish"
+      "score": 54,
+      "label": "Neutral"
     }
   ]
 }

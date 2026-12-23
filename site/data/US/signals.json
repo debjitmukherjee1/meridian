@@ -1,52 +1,32 @@
 {
-  "updated_at": "2026-12-22 13:24 UTC",
+  "updated_at": "2026-12-23 13:00 UTC",
   "market": "US",
-  "macro_theme": "Consumer demand signals dominate headlines",
+  "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
       "read": "Neutral",
       "score": 58,
-      "event_type": "demand_shock",
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "U.S. holiday retail sales surged 5.7%, driven largely by electronics, lifting the Consumer Discretionary sector.",
+          "text": "Rising cannabis retail sales in Canada are boosting consumer discretionary spending.",
           "forecast": {
-            "low": 2.9,
-            "high": 6.4,
+            "low": 2.3,
+            "high": 5.2,
             "direction": "+",
-            "text": "+2.9% to +6.4%"
+            "text": "+2.3% to +5.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Strong tech spending during the holiday season amplified demand for discretionary goods.",
+          "text": "Canada cannabis retail sales near $5\u202fbillion through October\u202f2026, up 6%",
           "forecast": {
-            "low": 2.9,
-            "high": 6.4,
+            "low": 2.3,
+            "high": 5.2,
             "direction": "+",
-            "text": "+2.9% to +6.4%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The sales spike reflects a broader demand shock as consumers increased discretionary spending.",
-          "forecast": {
-            "low": 2.9,
-            "high": 6.4,
-            "direction": "+",
-            "text": "+2.9% to +6.4%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Higher retail sales during the holiday period boosted earnings expectations for discretionary retailers.",
-          "forecast": {
-            "low": 2.9,
-            "high": 6.4,
-            "direction": "+",
-            "text": "+2.9% to +6.4%"
+            "text": "+2.3% to +5.2%"
           }
         }
       ]
@@ -54,47 +34,47 @@
     {
       "sector": "Consumer Staples",
       "read": "Neutral",
-      "score": 50,
-      "event_type": "demand_shock",
+      "score": 45,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Consumer Staples sentiment is mixed as AI\u2011related market volatility clashes with corporate buyback optimism and a positive pharmaceutical trial.",
+          "text": "Rising interest rates weigh on consumer staples",
           "forecast": {
-            "low": 1.0,
-            "high": 2.5,
-            "direction": "+",
-            "text": "+1.0% to +2.5%"
+            "low": 1.1,
+            "high": 2.2,
+            "direction": "-",
+            "text": "-1.1% to -2.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "AI export\u2011control bill rekindles jitters in tech\u2011heavy indices, indirectly weighing on consumer staples exposure.",
+          "text": "Higher borrowing costs dampen retailer investment and expansion plans",
           "forecast": {
-            "low": 1.0,
-            "high": 2.5,
-            "direction": "+",
-            "text": "+1.0% to +2.5%"
+            "low": 1.1,
+            "high": 2.2,
+            "direction": "-",
+            "text": "-1.1% to -2.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Multiple large firms (ING Groep, News Corp) have announced share\u2011buyback programmes, supporting sector valuations.",
+          "text": "Inflationary pressures erode consumer purchasing power, reducing demand for staples",
           "forecast": {
-            "low": 1.0,
-            "high": 2.5,
-            "direction": "+",
-            "text": "+1.0% to +2.5%"
+            "low": 1.1,
+            "high": 2.2,
+            "direction": "-",
+            "text": "-1.1% to -2.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "AstraZeneca\u2019s successful Phase III trial for Saphnelo adds a positive outlook for the broader health\u2011related consumer staples sub\u2011sector.",
+          "text": "Credit market tightening limits access to capital for sector firms",
           "forecast": {
-            "low": 1.0,
-            "high": 2.5,
-            "direction": "+",
-            "text": "+1.0% to +2.5%"
+            "low": 1.1,
+            "high": 2.2,
+            "direction": "-",
+            "text": "-1.1% to -2.2%"
           }
         }
       ]
@@ -102,47 +82,47 @@
     {
       "sector": "Energy",
       "read": "Neutral",
-      "score": 57,
-      "event_type": "demand_shock",
+      "score": 51,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Oil price volatility driven by potential supply constraints and OPEC+ dynamics",
+          "text": "Oil prices slide after Trump signals no immediate return to full\u2011scale conflict with Iran",
           "forecast": {
-            "low": 2.9,
-            "high": 6.8,
+            "low": 1.0,
+            "high": 2.5,
             "direction": "+",
-            "text": "+2.9% to +6.8%"
+            "text": "+1.0% to +2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "OPEC+ decisions are shaping expectations for future oil prices",
+          "text": "Trump\u2019s statement reduces geopolitical risk for Middle East oil supply",
           "forecast": {
-            "low": 2.9,
-            "high": 6.8,
+            "low": 1.0,
+            "high": 2.5,
             "direction": "+",
-            "text": "+2.9% to +6.8%"
+            "text": "+1.0% to +2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Rising palm oil prices signal broader commodity demand pressures",
+          "text": "Wall Street analysts highlight high\u2011dividend energy stocks, suggesting a shift toward income\u2011focused investment",
           "forecast": {
-            "low": 2.9,
-            "high": 6.8,
+            "low": 1.0,
+            "high": 2.5,
             "direction": "+",
-            "text": "+2.9% to +6.8%"
+            "text": "+1.0% to +2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Uncertainty over oil pricing fuels a demand shock in the energy sector",
+          "text": "The sector\u2019s mixed sentiment (51/100) reflects the balance between falling oil prices and dividend appeal",
           "forecast": {
-            "low": 2.9,
-            "high": 6.8,
+            "low": 1.0,
+            "high": 2.5,
             "direction": "+",
-            "text": "+2.9% to +6.8%"
+            "text": "+1.0% to +2.5%"
           }
         }
       ]
@@ -150,47 +130,47 @@
     {
       "sector": "Financials",
       "read": "Neutral",
-      "score": 50,
-      "event_type": "demand_shock",
+      "score": 54,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Demand shock from AI\u2011related market activity is driving mixed sentiment in the Financials sector.",
+          "text": "Mixed sentiment in the Financials sector is primarily driven by the upcoming rates event.",
           "forecast": {
-            "low": 1.5,
-            "high": 3.5,
+            "low": 2.2,
+            "high": 5.4,
             "direction": "+",
-            "text": "+1.5% to +3.5%"
+            "text": "+2.2% to +5.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Export\u2011control bill rekindles AI jitters, affecting market demand for financial services.",
+          "text": "CEO churn and ownership changes at HDFC Bank and Kotak are adding uncertainty to bank stocks.",
           "forecast": {
-            "low": 1.5,
-            "high": 3.5,
+            "low": 2.2,
+            "high": 5.4,
             "direction": "+",
-            "text": "+1.5% to +3.5%"
+            "text": "+2.2% to +5.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Share buyback programmes by ING Groep and News Corporation signal investor confidence and support demand for financial stocks.",
+          "text": "Amendments to financing terms by Himalaya Shipping Ltd. may signal broader credit market tightening.",
           "forecast": {
-            "low": 1.5,
-            "high": 3.5,
+            "low": 2.2,
+            "high": 5.4,
             "direction": "+",
-            "text": "+1.5% to +3.5%"
+            "text": "+2.2% to +5.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Retiree investment inflows, as highlighted by AI and rich retirees powering Britain\u2019s stock market, add to the demand shock.",
+          "text": "Trane\u2019s $6.75\u202fbillion acquisition of a data\u2011center cooling company could influence capital\u2011expenditure expectations for financial\u2011tech lenders.",
           "forecast": {
-            "low": 1.5,
-            "high": 3.5,
+            "low": 2.2,
+            "high": 5.4,
             "direction": "+",
-            "text": "+1.5% to +3.5%"
+            "text": "+2.2% to +5.4%"
           }
         }
       ]
@@ -198,75 +178,95 @@
     {
       "sector": "Healthcare",
       "read": "Neutral",
-      "score": 45,
-      "event_type": "demand_shock",
+      "score": 58,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Demand shock has reduced overall healthcare spending, weighing on the sector's valuation.",
+          "text": "Saudi healthcare stocks are experiencing a broad decline, with Care dropping 10% for a second straight session.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
-            "direction": "-",
-            "text": "-1.1% to -2.8%"
+            "low": 1.2,
+            "high": 2.9,
+            "direction": "+",
+            "text": "+1.2% to +2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "AstraZeneca's successful Phase III trial may lift individual stock prospects but does not offset the broader demand decline.",
+          "text": "The sector-wide sell\u2011off is reflected in the significant drop of Care, a key Saudi healthcare name.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
-            "direction": "-",
-            "text": "-1.1% to -2.8%"
+            "low": 1.2,
+            "high": 2.9,
+            "direction": "+",
+            "text": "+1.2% to +2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "The sector's top A+ dividend growth grades could attract income-focused investors, providing limited support amid the bearish trend.",
+          "text": "The decline is part of a broader trend affecting Saudi healthcare stocks, indicating sectoral weakness.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
-            "direction": "-",
-            "text": "-1.1% to -2.8%"
+            "low": 1.2,
+            "high": 2.9,
+            "direction": "+",
+            "text": "+1.2% to +2.9%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Despite the downturn, some analysts view Piramal Pharma and Mankind Pharma as promising, suggesting potential pockets of upside within the broader negative sentiment.",
+          "forecast": {
+            "low": 1.2,
+            "high": 2.9,
+            "direction": "+",
+            "text": "+1.2% to +2.9%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Neutral",
-      "score": 45,
-      "event_type": "demand_shock",
+      "read": "Bearish",
+      "score": 37,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "AI jitters triggered by the chip export\u2011control bill are dampening demand for technology stocks.",
+          "text": "The Technology sector remains bearish as rising interest rates weigh on valuation multiples and growth expectations.",
           "forecast": {
-            "low": 2.2,
-            "high": 5.0,
+            "low": 3.1,
+            "high": 7.6,
             "direction": "-",
-            "text": "-2.2% to -5.0%"
+            "text": "-3.1% to -7.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "The bill\u2019s restrictions on chip exports are rekindling concerns about AI supply chains.",
+          "text": "Higher borrowing costs increase discount rates for future earnings, compressing price multiples.",
           "forecast": {
-            "low": 2.2,
-            "high": 5.0,
+            "low": 3.1,
+            "high": 7.6,
             "direction": "-",
-            "text": "-2.2% to -5.0%"
+            "text": "-3.1% to -7.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Investor sentiment has shifted as the market reacts to potential disruptions in AI development and deployment.",
+          "text": "Capital expenditure for data\u2011center and AI infrastructure is expected to slow as firms defer spending in a tighter credit environment.",
           "forecast": {
-            "low": 2.2,
-            "high": 5.0,
+            "low": 3.1,
+            "high": 7.6,
             "direction": "-",
-            "text": "-2.2% to -5.0%"
+            "text": "-3.1% to -7.6%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Investor sentiment has turned cautious, with a 37/100 sentiment score reflecting broader macro\u2011risk concerns.",
+          "forecast": {
+            "low": 3.1,
+            "high": 7.6,
+            "direction": "-",
+            "text": "-3.1% to -7.6%"
           }
         }
       ]

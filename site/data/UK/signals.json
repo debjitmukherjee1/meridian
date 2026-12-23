@@ -1,90 +1,100 @@
 {
-  "updated_at": "2026-12-22 13:24 UTC",
+  "updated_at": "2026-12-23 13:00 UTC",
   "market": "UK",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Staples",
       "read": "Neutral",
-      "score": 47,
+      "score": 58,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Consumer Staples sector sentiment is mixed due to a decline in Reckitt and legal delays in Diageo\u2019s East African brewery sale.",
+          "text": "Bank rally lifts consumer\u2011staples sentiment, outweighing energy losses",
           "forecast": {
-            "low": 1.1,
-            "high": 2.1,
-            "direction": "-",
-            "text": "-1.1% to -2.1%"
+            "low": 1.2,
+            "high": 2.3,
+            "direction": "+",
+            "text": "+1.2% to +2.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Reckitt shares fell, contributing to a weaker staples performance.",
+          "text": "Mitchells & Butlers edges earnings higher amid cost headwinds",
           "forecast": {
-            "low": 1.1,
-            "high": 2.1,
-            "direction": "-",
-            "text": "-1.1% to -2.1%"
+            "low": 1.2,
+            "high": 2.3,
+            "direction": "+",
+            "text": "+1.2% to +2.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Diageo\u2019s $2.3\u202fbillion East African brewery sale was hit by legal delays in Kenya, dampening investor confidence in the sector.",
+          "text": "Diageo\u2019s cost cuts draw focus, supporting price lift",
           "forecast": {
-            "low": 1.1,
-            "high": 2.1,
-            "direction": "-",
-            "text": "-1.1% to -2.1%"
+            "low": 1.2,
+            "high": 2.3,
+            "direction": "+",
+            "text": "+1.2% to +2.3%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Unilever\u2019s McCormick cash deal adds upside potential",
+          "forecast": {
+            "low": 1.2,
+            "high": 2.3,
+            "direction": "+",
+            "text": "+1.2% to +2.3%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Bullish",
-      "score": 60,
+      "read": "Neutral",
+      "score": 42,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Energy stocks rally, driving the sector\u2019s bullish sentiment",
+          "text": "Energy sector remains bearish as a strong bank rally offsets gains in the broader market, leading to continued pressure on energy shares.",
           "forecast": {
             "low": 1.2,
-            "high": 3.0,
-            "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "high": 2.9,
+            "direction": "-",
+            "text": "-1.2% to -2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "FTSE 100 gains as banks and energy stocks rally",
+          "text": "Oil prices slipped during the session, dampening energy demand sentiment.",
           "forecast": {
             "low": 1.2,
-            "high": 3.0,
-            "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "high": 2.9,
+            "direction": "-",
+            "text": "-1.2% to -2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Oil prices slip as Saudi crude exports hit an eight\u2011month high",
+          "text": "The FTSE 100\u2019s rise was driven largely by banks, which outweighed any positive movement in energy stocks.",
           "forecast": {
             "low": 1.2,
-            "high": 3.0,
-            "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "high": 2.9,
+            "direction": "-",
+            "text": "-1.2% to -2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Banks rally, providing broader market support for energy shares",
+          "text": "Energy shares capped gains, reflecting a lack of supportive catalysts in the sector.",
           "forecast": {
             "low": 1.2,
-            "high": 3.0,
-            "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "high": 2.9,
+            "direction": "-",
+            "text": "-1.2% to -2.9%"
           }
         }
       ]
@@ -92,113 +102,133 @@
     {
       "sector": "Financials",
       "read": "Bullish",
-      "score": 62,
+      "score": 63,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Financials sector is buoyed by a strong performance of banks and energy stocks, amplified by expectations of a U.S. rate hike.",
+          "text": "Banking sector gains lift the Financials sector.",
           "forecast": {
             "low": 2.5,
-            "high": 6.2,
+            "high": 6.3,
             "direction": "+",
-            "text": "+2.5% to +6.2%"
+            "text": "+2.5% to +6.3%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Earnings beat by major banks such as Mitchells & Butlers boosts confidence in the sector.",
+          "forecast": {
+            "low": 2.5,
+            "high": 6.3,
+            "direction": "+",
+            "text": "+2.5% to +6.3%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Higher dividend returns from banks like Lloyds add to the positive sentiment.",
+          "forecast": {
+            "low": 2.5,
+            "high": 6.3,
+            "direction": "+",
+            "text": "+2.5% to +6.3%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The recent rates event has spurred a broader rally in banking stocks, supporting the sector\u2019s bullish outlook.",
+          "forecast": {
+            "low": 2.5,
+            "high": 6.3,
+            "direction": "+",
+            "text": "+2.5% to +6.3%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Neutral",
-      "score": 56,
+      "read": "Bullish",
+      "score": 66,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Healthcare sector remains bullish, supported by a favorable rates event, despite a decline in GSK shares.",
+          "text": "Healthcare sector gains momentum driven by a favorable interest\u2011rate environment.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
+            "low": 1.3,
+            "high": 3.3,
             "direction": "+",
-            "text": "+1.1% to +2.8%"
+            "text": "+1.3% to +3.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "GSK shares fell about 1.5% as bearish momentum persisted below key moving averages.",
+          "text": "AstraZeneca shares are consolidating near key support levels, indicating potential upside as the market digests the rate outlook.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
+            "low": 1.3,
+            "high": 3.3,
             "direction": "+",
-            "text": "+1.1% to +2.8%"
+            "text": "+1.3% to +3.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "The broader healthcare sector continues to outperform, reflecting the positive impact of the rates event.",
+          "text": "GSK\u2019s $1.4\u202fbn deal and China shake\u2011up signal strategic repositioning that could lift the broader healthcare index.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
+            "low": 1.3,
+            "high": 3.3,
             "direction": "+",
-            "text": "+1.1% to +2.8%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The decline in GSK is offset by gains in other healthcare names, maintaining overall sector strength.",
-          "forecast": {
-            "low": 1.1,
-            "high": 2.8,
-            "direction": "+",
-            "text": "+1.1% to +2.8%"
+            "text": "+1.3% to +3.3%"
           }
         }
       ]
     },
     {
       "sector": "Materials",
-      "read": "Bullish",
-      "score": 64,
+      "read": "Neutral",
+      "score": 56,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Rate cuts are boosting the Materials sector through stronger energy and mining stocks.",
+          "text": "The Materials sector\u2019s bullish sentiment is largely driven by a bank rally that lifts the broader market, while energy losses and a decline in Anglo American temper the upside.",
           "forecast": {
-            "low": 1.9,
-            "high": 4.5,
+            "low": 1.7,
+            "high": 3.9,
             "direction": "+",
-            "text": "+1.9% to +4.5%"
+            "text": "+1.7% to +3.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Banks rally, lifting the broader market and supporting commodity demand.",
+          "text": "Bank rally lifts the FTSE 100, providing a supportive backdrop for materials stocks.",
           "forecast": {
-            "low": 1.9,
-            "high": 4.5,
+            "low": 1.7,
+            "high": 3.9,
             "direction": "+",
-            "text": "+1.9% to +4.5%"
+            "text": "+1.7% to +3.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Energy stocks advance, driving higher demand for metals used in infrastructure and energy projects.",
+          "text": "Energy sector losses dampen the overall market momentum, limiting the extent of the materials rally.",
           "forecast": {
-            "low": 1.9,
-            "high": 4.5,
+            "low": 1.7,
+            "high": 3.9,
             "direction": "+",
-            "text": "+1.9% to +4.5%"
+            "text": "+1.7% to +3.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Metal and mining stocks outperform, reflecting optimism about expansion plans and commodity supply.",
+          "text": "Anglo American\u2019s 6% share decline signals weakness within the sector, offsetting gains from the broader market rally.",
           "forecast": {
-            "low": 1.9,
-            "high": 4.5,
+            "low": 1.7,
+            "high": 3.9,
             "direction": "+",
-            "text": "+1.9% to +4.5%"
+            "text": "+1.7% to +3.9%"
           }
         }
       ]
@@ -206,37 +236,47 @@
     {
       "sector": "Technology",
       "read": "Bullish",
-      "score": 66,
+      "score": 71,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Technology sector remains neutral as headline activity centers on financials and energy rather than technology stocks.",
+          "text": "The Technology sector is gaining momentum primarily because the recent rates event has spurred a broad market rally, especially in banking stocks, which in turn lifts technology shares.",
           "forecast": {
-            "low": 3.3,
-            "high": 7.9,
+            "low": 3.5,
+            "high": 8.5,
             "direction": "+",
-            "text": "+3.3% to +7.9%"
+            "text": "+3.5% to +8.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "FTSE 100 gains driven by banks and energy stocks",
+          "text": "Banking sector rally has lifted the broader market, providing a positive tailwind for technology stocks.",
           "forecast": {
-            "low": 3.3,
-            "high": 7.9,
+            "low": 3.5,
+            "high": 8.5,
             "direction": "+",
-            "text": "+3.3% to +7.9%"
+            "text": "+3.5% to +8.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Vodafone shares receive significant option activity from the Niel family",
+          "text": "Energy sector losses have been capped, preventing a drag on the overall market and allowing tech to benefit from the rally.",
           "forecast": {
-            "low": 3.3,
-            "high": 7.9,
+            "low": 3.5,
+            "high": 8.5,
             "direction": "+",
-            "text": "+3.3% to +7.9%"
+            "text": "+3.5% to +8.5%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The rates event has reduced borrowing costs, improving profitability outlooks for technology companies.",
+          "forecast": {
+            "low": 3.5,
+            "high": 8.5,
+            "direction": "+",
+            "text": "+3.5% to +8.5%"
           }
         }
       ]

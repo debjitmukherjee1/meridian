@@ -1,42 +1,42 @@
 {
-  "updated_at": "2026-12-22 13:24 UTC",
+  "updated_at": "2026-12-23 13:00 UTC",
   "market": "IN",
-  "macro_theme": "Rate-policy commentary dominates headlines",
+  "macro_theme": "Consumer demand signals dominate headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
       "read": "Neutral",
-      "score": 53,
-      "event_type": "rates",
+      "score": 58,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Discretionary sector in India is experiencing a sell\u2011off driven by rising crude prices, higher U.S. yields, and a weaker rupee.",
+          "text": "The Consumer Discretionary sector is bullish due to a demand shock event.",
           "forecast": {
-            "low": 2.1,
-            "high": 4.8,
+            "low": 2.9,
+            "high": 6.4,
             "direction": "+",
-            "text": "+2.1% to +4.8%"
+            "text": "+2.9% to +6.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Oil prices and bond yields have climbed, contributing to broader market declines.",
+          "text": "Lower crude oil prices are boosting consumer discretionary spending, as reflected in the recent market rebound.",
           "forecast": {
-            "low": 2.1,
-            "high": 4.8,
+            "low": 2.9,
+            "high": 6.4,
             "direction": "+",
-            "text": "+2.1% to +4.8%"
+            "text": "+2.9% to +6.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Hyundai Motor India Ltd has dropped for a fifth straight session, reflecting weakness in the auto sub\u2011sector.",
+          "text": "Government extension of the IT hardware import authorisation system is likely to sustain demand for technology-related discretionary goods.",
           "forecast": {
-            "low": 2.1,
-            "high": 4.8,
+            "low": 2.9,
+            "high": 6.4,
             "direction": "+",
-            "text": "+2.1% to +4.8%"
+            "text": "+2.9% to +6.4%"
           }
         }
       ]
@@ -44,47 +44,47 @@
     {
       "sector": "Consumer Staples",
       "read": "Neutral",
-      "score": 52,
-      "event_type": "rates",
+      "score": 53,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Staples sector is experiencing a sell\u2011off driven by a surge in crude prices, higher U.S. bond yields, and a weaker rupee.",
+          "text": "Consumer Staples sector remains mixed as a demand shock dampens upside potential.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.1,
+            "low": 1.1,
+            "high": 2.7,
             "direction": "+",
-            "text": "+1.0% to +2.1%"
+            "text": "+1.1% to +2.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "Oil prices have climbed, contributing to broader market weakness.",
+          "text": "Nifty volatility around key levels influences sector sentiment",
           "forecast": {
-            "low": 1.0,
-            "high": 2.1,
+            "low": 1.1,
+            "high": 2.7,
             "direction": "+",
-            "text": "+1.0% to +2.1%"
+            "text": "+1.1% to +2.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "Bond yields have risen, increasing discount rates for consumer staples valuations.",
+          "text": "Large\u2011cap preference over mid\u2011cap stocks shifts capital flow",
           "forecast": {
-            "low": 1.0,
-            "high": 2.1,
+            "low": 1.1,
+            "high": 2.7,
             "direction": "+",
-            "text": "+1.0% to +2.1%"
+            "text": "+1.1% to +2.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "Liquidations of margin trading positions have added to market volatility.",
+          "text": "Offshore market indicators add uncertainty to domestic demand",
           "forecast": {
-            "low": 1.0,
-            "high": 2.1,
+            "low": 1.1,
+            "high": 2.7,
             "direction": "+",
-            "text": "+1.0% to +2.1%"
+            "text": "+1.1% to +2.7%"
           }
         }
       ]
@@ -92,47 +92,37 @@
     {
       "sector": "Energy",
       "read": "Neutral",
-      "score": 57,
-      "event_type": "rates",
+      "score": 53,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Oil prices and bond yields climbing are driving a sell\u2011off in the Energy sector.",
+          "text": "The Energy sector\u2019s mixed sentiment is largely driven by a demand shock event.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.9,
+            "low": 2.7,
+            "high": 6.4,
             "direction": "+",
-            "text": "+1.1% to +2.9%"
+            "text": "+2.7% to +6.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Crude surge and elevated US yields are contributing to the sector\u2019s weakness.",
+          "text": "Brent crude surged 4% to $94.20 amid West Asia tensions, impacting energy prices.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.9,
+            "low": 2.7,
+            "high": 6.4,
             "direction": "+",
-            "text": "+1.1% to +2.9%"
+            "text": "+2.7% to +6.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Rupee weakness is amplifying the impact of higher oil prices on Indian equities.",
+          "text": "HPCL share price fell as a direct response to the crude price spike.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.9,
+            "low": 2.7,
+            "high": 6.4,
             "direction": "+",
-            "text": "+1.1% to +2.9%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Oil Marketing Companies\u2019 margins are pressured by rising crude costs, further weighing on Energy stocks.",
-          "forecast": {
-            "low": 1.1,
-            "high": 2.9,
-            "direction": "+",
-            "text": "+1.1% to +2.9%"
+            "text": "+2.7% to +6.4%"
           }
         }
       ]
@@ -140,123 +130,123 @@
     {
       "sector": "Financials",
       "read": "Neutral",
-      "score": 47,
-      "event_type": "rates",
+      "score": 55,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "The Financials sector is being weighed down by rising U.S. yields and a sell\u2011off in Indian equities.",
+          "text": "The Financials sector is benefiting from a liquidity boost as Indian banks raise \u20b99,000 crore through infrastructure and Tier\u2011II bonds, fueling demand for financial services.",
           "forecast": {
-            "low": 2.1,
-            "high": 5.3,
-            "direction": "-",
-            "text": "-2.1% to -5.3%"
+            "low": 1.7,
+            "high": 3.9,
+            "direction": "+",
+            "text": "+1.7% to +3.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Crude price increases and rupee weakness are amplifying the market decline.",
+          "text": "Banks\u2019 bond issuances inject fresh capital into the market, supporting lending and investment activities.",
           "forecast": {
-            "low": 2.1,
-            "high": 5.3,
-            "direction": "-",
-            "text": "-2.1% to -5.3%"
+            "low": 1.7,
+            "high": 3.9,
+            "direction": "+",
+            "text": "+1.7% to +3.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Higher bond yields are tightening liquidity for banks and other financial firms.",
+          "text": "The influx of funds is expected to stimulate demand for financial products, reinforcing the bullish sentiment.",
           "forecast": {
-            "low": 2.1,
-            "high": 5.3,
-            "direction": "-",
-            "text": "-2.1% to -5.3%"
+            "low": 1.7,
+            "high": 3.9,
+            "direction": "+",
+            "text": "+1.7% to +3.9%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Large\u2011cap preference, as noted by analysts, aligns with the sector\u2019s growth trajectory amid the liquidity injection.",
+          "forecast": {
+            "low": 1.7,
+            "high": 3.9,
+            "direction": "+",
+            "text": "+1.7% to +3.9%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Neutral",
-      "score": 58,
-      "event_type": "rates",
+      "read": "Bullish",
+      "score": 64,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "The Healthcare sector is being buoyed primarily by the recent rates event, which has lifted overall market sentiment.",
+          "text": "Nifty and Sensex volatility is influencing the performance of healthcare stocks.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.9,
+            "low": 1.3,
+            "high": 3.2,
             "direction": "+",
-            "text": "+1.2% to +2.9%"
+            "text": "+1.3% to +3.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Crude oil price increases and higher U.S. bond yields are contributing to a broader sell\u2011off in Indian equities, indirectly supporting defensive sectors like Healthcare.",
+          "text": "Sun Pharmaceutical Industries\u2019 stock movements are a key driver for the sector\u2019s performance.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.9,
+            "low": 1.3,
+            "high": 3.2,
             "direction": "+",
-            "text": "+1.2% to +2.9%"
+            "text": "+1.3% to +3.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Rupee weakness is amplifying the impact of global commodity and interest rate movements, creating a favorable environment for Healthcare stocks that are less sensitive to domestic currency fluctuation",
+          "text": "Max Healthcare\u2019s inclusion among top gainers and losers on the Nifty and Sensex highlights sector sensitivity to market swings.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.9,
+            "low": 1.3,
+            "high": 3.2,
             "direction": "+",
-            "text": "+1.2% to +2.9%"
+            "text": "+1.3% to +3.2%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Bearish",
-      "score": 36,
-      "event_type": "rates",
+      "read": "Neutral",
+      "score": 42,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "IT stocks slide as higher US yields weigh on the Technology sector.",
+          "text": "IT stocks are underperforming, dragging the Technology sector down.",
           "forecast": {
-            "low": 3.2,
-            "high": 7.7,
+            "low": 2.3,
+            "high": 5.2,
             "direction": "-",
-            "text": "-3.2% to -7.7%"
+            "text": "-2.3% to -5.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "TCS posted strong earnings yet its shares fell 20%, reflecting broader sector weakness.",
+          "text": "Sensex erases early losses, Nifty ends at day's high; IT stocks miss the recovery",
           "forecast": {
-            "low": 3.2,
-            "high": 7.7,
+            "low": 2.3,
+            "high": 5.2,
             "direction": "-",
-            "text": "-3.2% to -7.7%"
+            "text": "-2.3% to -5.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "The broader IT segment slipped, contributing to the sector\u2019s bearish sentiment.",
+          "text": "Share Market Today: Nifty Rises, IT Stocks Fall 1.3%",
           "forecast": {
-            "low": 3.2,
-            "high": 7.7,
+            "low": 2.3,
+            "high": 5.2,
             "direction": "-",
-            "text": "-3.2% to -7.7%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Elevated bond yields and oil price pressure are amplifying the sell\u2011off in Indian equities.",
-          "forecast": {
-            "low": 3.2,
-            "high": 7.7,
-            "direction": "-",
-            "text": "-3.2% to -7.7%"
+            "text": "-2.3% to -5.2%"
           }
         }
       ]

@@ -1,90 +1,70 @@
 {
-  "updated_at": "2026-12-22 13:24 UTC",
+  "updated_at": "2026-12-23 13:00 UTC",
   "market": "JP",
-  "macro_theme": "Rate-policy commentary dominates headlines",
+  "macro_theme": "Geopolitical conflict raises energy-sector risk",
   "signals": [
     {
       "sector": "Consumer Discretionary",
-      "read": "Neutral",
-      "score": 47,
-      "event_type": "rates",
+      "read": "Bullish",
+      "score": 63,
+      "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "Mixed sentiment in the Consumer Discretionary sector is driven by weak Japanese consumer\u2011discretionary stocks amid labor cost concerns and tech\u2011sector volatility.",
+          "text": "Potential engine supply and hybrid cooperation between Toyota and Nissan could strengthen the Consumer Discretionary sector by improving supply chain efficiency and expanding EV offerings.",
           "forecast": {
-            "low": 2.1,
-            "high": 4.8,
-            "direction": "-",
-            "text": "-2.1% to -4.8%"
+            "low": 1.9,
+            "high": 4.4,
+            "direction": "+",
+            "text": "+1.9% to +4.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "SoftBank shares fell amid worries over the OpenAI IPO, weighing on the tech\u2011heavy Nikkei.",
+          "text": "Engine procurement partnership between Toyota and Nissan may reduce component costs and enhance production flexibility.",
           "forecast": {
-            "low": 2.1,
-            "high": 4.8,
-            "direction": "-",
-            "text": "-2.1% to -4.8%"
+            "low": 1.9,
+            "high": 4.4,
+            "direction": "+",
+            "text": "+1.9% to +4.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Nissan\u2019s labor union is demanding a base salary increase of 15,000\u202fyen or more per month for 2027, raising cost\u2011pressure expectations for the auto\u2011sector.",
+          "text": "Hybrid cooperation could accelerate the rollout of new models, boosting consumer interest in automotive products.",
           "forecast": {
-            "low": 2.1,
-            "high": 4.8,
-            "direction": "-",
-            "text": "-2.1% to -4.8%"
+            "low": 1.9,
+            "high": 4.4,
+            "direction": "+",
+            "text": "+1.9% to +4.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Sony abandoned its offer for lens maker Tamron, signalling a cautious approach to acquisitions in the consumer electronics space.",
+          "text": "Strong EV demand in Thailand, reflected in a 17% sales rise, signals growing market momentum for the sector.",
           "forecast": {
-            "low": 2.1,
-            "high": 4.8,
-            "direction": "-",
-            "text": "-2.1% to -4.8%"
+            "low": 1.9,
+            "high": 4.4,
+            "direction": "+",
+            "text": "+1.9% to +4.4%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Bearish",
-      "score": 38,
-      "event_type": "rates",
+      "read": "Bullish",
+      "score": 68,
+      "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "The Energy sector remains bearish primarily due to the impact of the recent rates event.",
+          "text": "No discernible impact on the Energy sector from the provided headlines.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.1,
-            "direction": "-",
-            "text": "-1.2% to -3.1%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The rates event has increased borrowing costs, dampening investment in energy projects.",
-          "forecast": {
-            "low": 1.2,
-            "high": 3.1,
-            "direction": "-",
-            "text": "-1.2% to -3.1%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Higher rates also raise the discount rate used in valuing future cash flows, lowering energy company valuations.",
-          "forecast": {
-            "low": 1.2,
-            "high": 3.1,
-            "direction": "-",
-            "text": "-1.2% to -3.1%"
+            "low": 5.4,
+            "high": 12.2,
+            "direction": "+",
+            "text": "+5.4% to +12.2%"
           }
         }
       ]
@@ -92,141 +72,171 @@
     {
       "sector": "Financials",
       "read": "Neutral",
-      "score": 54,
-      "event_type": "rates",
+      "score": 57,
+      "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "Mixed sentiment in the Financials sector is primarily driven by uncertainty surrounding the upcoming rates decision.",
+          "text": "The Financials sector is buoyed by a supply\u2011chain consolidation in the automotive industry, as Toyota and Nissan negotiate an engine procurement and capital tie\u2011up that is expected to streamline finan",
           "forecast": {
-            "low": 2.2,
-            "high": 5.4,
+            "low": 1.1,
+            "high": 3.4,
             "direction": "+",
-            "text": "+2.2% to +5.4%"
+            "text": "+1.1% to +3.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japanese banks face potential loan demand pressure if rates rise, affecting earnings outlook.",
+          "text": "The engine procurement talks between Toyota and Nissan signal a tighter supply chain that can lower financing risk for financial institutions.",
           "forecast": {
-            "low": 2.2,
-            "high": 5.4,
+            "low": 1.1,
+            "high": 3.4,
             "direction": "+",
-            "text": "+2.2% to +5.4%"
+            "text": "+1.1% to +3.4%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Mizuho\u2019s launch of an $18.6\u202fbn leveraged buyout fund positions it to capitalize on the anticipated increase in automotive financing activity.",
+          "forecast": {
+            "low": 1.1,
+            "high": 3.4,
+            "direction": "+",
+            "text": "+1.1% to +3.4%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Thailand\u2019s 17% rise in auto sales driven by strong EV demand suggests higher loan volumes and asset growth for financial firms involved in vehicle financing.",
+          "forecast": {
+            "low": 1.1,
+            "high": 3.4,
+            "direction": "+",
+            "text": "+1.1% to +3.4%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Neutral",
-      "score": 57,
-      "event_type": "rates",
+      "read": "Bullish",
+      "score": 63,
+      "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "Takeda\u2019s milestone payment from the Iambic deal provides a positive catalyst for the healthcare sector.",
+          "text": "FDA approval of Entyvio for pediatric inflammatory bowel disease boosts Takeda\u2019s prospects in the healthcare sector.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.9,
+            "low": 0.6,
+            "high": 2.5,
             "direction": "+",
-            "text": "+1.1% to +2.9%"
+            "text": "+0.6% to +2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Iambic\u2019s $4\u202fmillion milestone payment from its partnership with Takeda boosts investor confidence in the healthcare space.",
+          "text": "Increased demand for pediatric IBD therapies enhances Takeda\u2019s revenue potential.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.9,
+            "low": 0.6,
+            "high": 2.5,
             "direction": "+",
-            "text": "+1.1% to +2.9%"
+            "text": "+0.6% to +2.5%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Regulatory approval expands Takeda\u2019s product portfolio and market share in the specialty pharma market.",
+          "forecast": {
+            "low": 0.6,
+            "high": 2.5,
+            "direction": "+",
+            "text": "+0.6% to +2.5%"
           }
         }
       ]
     },
     {
       "sector": "Industrials",
-      "read": "Neutral",
-      "score": 51,
-      "event_type": "rates",
+      "read": "Bullish",
+      "score": 61,
+      "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "Japan\u2019s industrial sector is being buoyed by a surge in defense and aerospace activity amid geopolitical tensions, while labor cost pressures and a modest market dip temper the upside.",
+          "text": "Japan\u2019s adoption of a \u00a566.3\u202ftrillion five\u2011year defense plan is driving a bullish outlook for the Industrials sector.",
           "forecast": {
-            "low": 1.5,
-            "high": 3.6,
+            "low": 1.8,
+            "high": 4.9,
             "direction": "+",
-            "text": "+1.5% to +3.6%"
+            "text": "+1.8% to +4.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Mitsubishi Heavy shares jump as Japan launches its first defense industry base strategy, signaling a boost for defense contractors.",
+          "text": "Mitsubishi Heavy and Kawasaki Heavy shares jumped following the defense plan announcement, reflecting increased demand for defense-related manufacturing.",
           "forecast": {
-            "low": 1.5,
-            "high": 3.6,
+            "low": 1.8,
+            "high": 4.9,
             "direction": "+",
-            "text": "+1.5% to +3.6%"
+            "text": "+1.8% to +4.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japan\u2019s satellite launch to monitor Chinese and Russian \u2018killer satellites\u2019 underscores heightened focus on aerospace and defense technology.",
+          "text": "Toyota and Nissan are in talks on engine procurement and a potential capital tie\u2011up, signaling consolidation and supply chain strengthening within the automotive industry.",
           "forecast": {
-            "low": 1.5,
-            "high": 3.6,
+            "low": 1.8,
+            "high": 4.9,
             "direction": "+",
-            "text": "+1.5% to +3.6%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Nissan\u2019s labor union demands a significant base salary increase, adding cost pressure for automakers and other industrial firms.",
-          "forecast": {
-            "low": 1.5,
-            "high": 3.6,
-            "direction": "+",
-            "text": "+1.5% to +3.6%"
+            "text": "+1.8% to +4.9%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Bearish",
-      "score": 33,
-      "event_type": "rates",
+      "read": "Neutral",
+      "score": 54,
+      "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "Sony\u2019s withdrawal from its planned acquisition of Tamron has dampened investor sentiment in the technology sector.",
+          "text": "Uncertainty in automotive supply chain and tech valuations is weighing on the Technology sector.",
           "forecast": {
-            "low": 3.4,
-            "high": 8.0,
-            "direction": "-",
-            "text": "-3.4% to -8.0%"
+            "low": 1.1,
+            "high": 3.2,
+            "direction": "+",
+            "text": "+1.1% to +3.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Tamron\u2019s share price fell 17% following Sony\u2019s exit, signalling weakness in the camera\u2011lens sub\u2011segment.",
+          "text": "Toyota and Nissan are negotiating engine supply and capital tie\u2011ups, potentially disrupting component availability for tech\u2011heavy vehicles.",
           "forecast": {
-            "low": 3.4,
-            "high": 8.0,
-            "direction": "-",
-            "text": "-3.4% to -8.0%"
+            "low": 1.1,
+            "high": 3.2,
+            "direction": "+",
+            "text": "+1.1% to +3.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Sony\u2019s abandonment of the deal reduces expectations for consolidation and synergies within the broader tech industry.",
+          "text": "SoftBank\u2019s involvement in OpenAI and the market\u2019s reaction to a possible IPO add volatility to tech stocks.",
           "forecast": {
-            "low": 3.4,
-            "high": 8.0,
-            "direction": "-",
-            "text": "-3.4% to -8.0%"
+            "low": 1.1,
+            "high": 3.2,
+            "direction": "+",
+            "text": "+1.1% to +3.2%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The Nikkei index\u2019s retreat amid SoftBank share falls signals broader investor caution toward technology\u2011related growth prospects.",
+          "forecast": {
+            "low": 1.1,
+            "high": 3.2,
+            "direction": "+",
+            "text": "+1.1% to +3.2%"
           }
         }
       ]
