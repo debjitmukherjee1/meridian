@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 13:00 UTC",
+  "updated_at": "2026-12-24 13:09 UTC",
   "market": "US",
   "currency": "$",
   "companies": [
@@ -7,163 +7,163 @@
       "ticker": "NVDA",
       "name": "Nvidia",
       "sector": "Technology",
-      "price": 134.93,
-      "eps": 8.88,
-      "pe": 15.1948185,
+      "price": 140.81,
+      "eps": 9.31,
+      "pe": 15.124597,
       "fcf_per_share": 3.222401024,
       "ebitda_per_share": 10.136666794666667,
       "net_debt_per_share": -1.5840832853333333,
-      "sentiment_index": 37.4,
+      "sentiment_index": 67.2,
       "sentiment_breakdown": {
-        "news": 29,
-        "macro": 50
+        "news": 68,
+        "macro": 66
       },
-      "base_fair_value": 145.48,
-      "sentiment_adjusted_fair_value": 139.98
+      "base_fair_value": 149.29,
+      "sentiment_adjusted_fair_value": 156.99
     },
     {
       "ticker": "AAPL",
       "name": "Apple",
       "sector": "Technology",
-      "price": 341.54,
-      "eps": 8.97,
-      "pe": 38.07581,
+      "price": 342.43,
+      "eps": 8.98,
+      "pe": 38.13252,
       "fcf_per_share": 7.270647738378173,
       "ebitda_per_share": 11.8004304652942,
       "net_debt_per_share": 2.598164379719439,
-      "sentiment_index": 37.4,
+      "sentiment_index": 67.2,
       "sentiment_breakdown": {
-        "news": 29,
-        "macro": 50
+        "news": 68,
+        "macro": 66
       },
-      "base_fair_value": 175.46,
-      "sentiment_adjusted_fair_value": 168.83
+      "base_fair_value": 175.93,
+      "sentiment_adjusted_fair_value": 185.01
     },
     {
       "ticker": "MSFT",
       "name": "Microsoft",
       "sector": "Technology",
-      "price": 458.91,
+      "price": 460.21,
       "eps": 19.16,
-      "pe": 23.951462,
+      "pe": 24.01931,
       "fcf_per_share": 0.4031843005235611,
       "ebitda_per_share": 27.69803474009497,
       "net_debt_per_share": 9.348260080434262,
-      "sentiment_index": 37.4,
+      "sentiment_index": 67.2,
       "sentiment_breakdown": {
-        "news": 29,
-        "macro": 50
+        "news": 68,
+        "macro": 66
       },
-      "base_fair_value": 308.06,
-      "sentiment_adjusted_fair_value": 296.42
+      "base_fair_value": 308.93,
+      "sentiment_adjusted_fair_value": 324.87
     },
     {
       "ticker": "JPM",
       "name": "JPMorgan Chase",
       "sector": "Financials",
-      "price": 307.5,
-      "eps": 23.96,
-      "pe": 12.83389,
+      "price": 308.99,
+      "eps": 23.84,
+      "pe": 12.960989,
       "fcf_per_share": null,
       "ebitda_per_share": null,
       "net_debt_per_share": -96.49724381673013,
-      "sentiment_index": 54.2,
+      "sentiment_index": 63.6,
       "sentiment_breakdown": {
-        "news": 57,
-        "macro": 50
+        "news": 62,
+        "macro": 66
       },
-      "base_fair_value": 580.36,
-      "sentiment_adjusted_fair_value": 587.67
+      "base_fair_value": 576.49,
+      "sentiment_adjusted_fair_value": 600.01
     },
     {
       "ticker": "V",
       "name": "Visa",
       "sector": "Financials",
-      "price": 438.72,
-      "eps": 12.32,
-      "pe": 35.61039,
+      "price": 440.76,
+      "eps": 12.45,
+      "pe": 35.402412,
       "fcf_per_share": 12.178591148666456,
       "ebitda_per_share": 18.47969290255966,
       "net_debt_per_share": 5.149240765386511,
-      "sentiment_index": 54.2,
+      "sentiment_index": 63.6,
       "sentiment_breakdown": {
-        "news": 57,
-        "macro": 50
+        "news": 62,
+        "macro": 66
       },
-      "base_fair_value": 245.23,
-      "sentiment_adjusted_fair_value": 248.32
+      "base_fair_value": 246.56,
+      "sentiment_adjusted_fair_value": 256.62
     },
     {
       "ticker": "XOM",
       "name": "Exxon Mobil",
       "sector": "Energy",
-      "price": 158.67,
+      "price": 159.18,
       "eps": 9.89,
-      "pe": 16.043478,
+      "pe": 16.095045,
       "fcf_per_share": 6.942193300013134,
       "ebitda_per_share": 19.112466248236792,
       "net_debt_per_share": 5.416963833512385,
-      "sentiment_index": 51.2,
+      "sentiment_index": 60.6,
       "sentiment_breakdown": {
-        "news": 52,
-        "macro": 50
+        "news": 57,
+        "macro": 66
       },
       "base_fair_value": 109.47,
-      "sentiment_adjusted_fair_value": 109.86
+      "sentiment_adjusted_fair_value": 112.95
     },
     {
       "ticker": "AMZN",
       "name": "Amazon",
       "sector": "Consumer Discretionary",
-      "price": 272.83,
-      "eps": 12.37,
-      "pe": 22.055779,
+      "price": 273.24,
+      "eps": 12.35,
+      "pe": 22.124695,
       "fcf_per_share": -3.2119952961970375,
       "ebitda_per_share": 16.990349786801293,
       "net_debt_per_share": 17.628091822170763,
-      "sentiment_index": 57.8,
+      "sentiment_index": 65.4,
       "sentiment_breakdown": {
-        "news": 63,
-        "macro": 50
+        "news": 65,
+        "macro": 66
       },
-      "base_fair_value": 272.83,
-      "sentiment_adjusted_fair_value": 279.21
+      "base_fair_value": 273.24,
+      "sentiment_adjusted_fair_value": 285.86
     },
     {
       "ticker": "KO",
       "name": "Coca-Cola",
       "sector": "Consumer Staples",
-      "price": 93.28,
+      "price": 93.59,
       "eps": 3.41,
-      "pe": 27.354837,
+      "pe": 27.445745,
       "fcf_per_share": 1.0109481465017964,
       "ebitda_per_share": 4.054950202396912,
       "net_debt_per_share": 6.016640022117099,
-      "sentiment_index": 45.2,
+      "sentiment_index": 60.0,
       "sentiment_breakdown": {
-        "news": 42,
-        "macro": 50
+        "news": 56,
+        "macro": 66
       },
       "base_fair_value": 15.94,
-      "sentiment_adjusted_fair_value": 15.71
+      "sentiment_adjusted_fair_value": 16.42
     },
     {
       "ticker": "PFE",
       "name": "Pfizer",
       "sector": "Healthcare",
-      "price": 26.27,
-      "eps": 0.7,
-      "pe": 37.528572,
+      "price": 26.45,
+      "eps": 0.69,
+      "pe": 38.333336,
       "fcf_per_share": 2.2819883037865316,
       "ebitda_per_share": 4.375024716094763,
       "net_debt_per_share": 8.61934415537045,
-      "sentiment_index": 58.4,
+      "sentiment_index": 61.2,
       "sentiment_breakdown": {
-        "news": 64,
-        "macro": 50
+        "news": 58,
+        "macro": 66
       },
       "base_fair_value": 35.99,
-      "sentiment_adjusted_fair_value": 36.9
+      "sentiment_adjusted_fair_value": 37.2
     }
   ]
 }

@@ -1,100 +1,100 @@
 {
-  "updated_at": "2026-12-23 13:00 UTC",
+  "updated_at": "2026-12-24 13:09 UTC",
   "market": "UK",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Staples",
-      "read": "Neutral",
-      "score": 58,
+      "read": "Bullish",
+      "score": 60,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Bank rally lifts consumer\u2011staples sentiment, outweighing energy losses",
+          "text": "The Consumer Staples sector is bullish as the FTSE 100 rally and easing trade tensions lift the broader market.",
           "forecast": {
             "low": 1.2,
-            "high": 2.3,
+            "high": 2.4,
             "direction": "+",
-            "text": "+1.2% to +2.3%"
+            "text": "+1.2% to +2.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Mitchells & Butlers edges earnings higher amid cost headwinds",
+          "text": "FTSE 100 extends gains, boosting consumer staples stocks like Imperial Brands and British American Tobacco",
           "forecast": {
             "low": 1.2,
-            "high": 2.3,
+            "high": 2.4,
             "direction": "+",
-            "text": "+1.2% to +2.3%"
+            "text": "+1.2% to +2.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Diageo\u2019s cost cuts draw focus, supporting price lift",
+          "text": "Brent crude retreats, reducing commodity price pressure on the sector",
           "forecast": {
             "low": 1.2,
-            "high": 2.3,
+            "high": 2.4,
             "direction": "+",
-            "text": "+1.2% to +2.3%"
+            "text": "+1.2% to +2.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Unilever\u2019s McCormick cash deal adds upside potential",
+          "text": "Sector takeover interest in British American Tobacco fuels additional upside",
           "forecast": {
             "low": 1.2,
-            "high": 2.3,
+            "high": 2.4,
             "direction": "+",
-            "text": "+1.2% to +2.3%"
+            "text": "+1.2% to +2.4%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Neutral",
-      "score": 42,
+      "read": "Bullish",
+      "score": 64,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Energy sector remains bearish as a strong bank rally offsets gains in the broader market, leading to continued pressure on energy shares.",
+          "text": "Energy sector gains driven by falling oil prices and easing trade tensions.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.9,
-            "direction": "-",
-            "text": "-1.2% to -2.9%"
+            "low": 1.3,
+            "high": 3.2,
+            "direction": "+",
+            "text": "+1.3% to +3.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Oil prices slipped during the session, dampening energy demand sentiment.",
+          "text": "Brent crude retreats, lowering input costs for energy companies.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.9,
-            "direction": "-",
-            "text": "-1.2% to -2.9%"
+            "low": 1.3,
+            "high": 3.2,
+            "direction": "+",
+            "text": "+1.3% to +3.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "The FTSE 100\u2019s rise was driven largely by banks, which outweighed any positive movement in energy stocks.",
+          "text": "Trade tensions ease, reducing uncertainty for global energy demand.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.9,
-            "direction": "-",
-            "text": "-1.2% to -2.9%"
+            "low": 1.3,
+            "high": 3.2,
+            "direction": "+",
+            "text": "+1.3% to +3.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Energy shares capped gains, reflecting a lack of supportive catalysts in the sector.",
+          "text": "US\u2011China trade truce extension supports broader market optimism, benefiting energy stocks.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.9,
-            "direction": "-",
-            "text": "-1.2% to -2.9%"
+            "low": 1.3,
+            "high": 3.2,
+            "direction": "+",
+            "text": "+1.3% to +3.2%"
           }
         }
       ]
@@ -102,47 +102,47 @@
     {
       "sector": "Financials",
       "read": "Bullish",
-      "score": 63,
+      "score": 66,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Banking sector gains lift the Financials sector.",
+          "text": "Financials sector gains are driven by a broader market rally and easing commodity prices.",
           "forecast": {
-            "low": 2.5,
-            "high": 6.3,
+            "low": 2.6,
+            "high": 6.6,
             "direction": "+",
-            "text": "+2.5% to +6.3%"
+            "text": "+2.6% to +6.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Earnings beat by major banks such as Mitchells & Butlers boosts confidence in the sector.",
+          "text": "FTSE 100 extends Santa rally, lifting financials shares",
           "forecast": {
-            "low": 2.5,
-            "high": 6.3,
+            "low": 2.6,
+            "high": 6.6,
             "direction": "+",
-            "text": "+2.5% to +6.3%"
+            "text": "+2.6% to +6.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Higher dividend returns from banks like Lloyds add to the positive sentiment.",
+          "text": "Brent crude retreat reduces funding costs for banks",
           "forecast": {
-            "low": 2.5,
-            "high": 6.3,
+            "low": 2.6,
+            "high": 6.6,
             "direction": "+",
-            "text": "+2.5% to +6.3%"
+            "text": "+2.6% to +6.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "The recent rates event has spurred a broader rally in banking stocks, supporting the sector\u2019s bullish outlook.",
+          "text": "Banking stocks outperform the wider London market",
           "forecast": {
-            "low": 2.5,
-            "high": 6.3,
+            "low": 2.6,
+            "high": 6.6,
             "direction": "+",
-            "text": "+2.5% to +6.3%"
+            "text": "+2.6% to +6.6%"
           }
         }
       ]
@@ -150,133 +150,133 @@
     {
       "sector": "Healthcare",
       "read": "Bullish",
-      "score": 66,
+      "score": 69,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Healthcare sector gains momentum driven by a favorable interest\u2011rate environment.",
+          "text": "AstraZeneca\u2019s $374\u202fmillion acquisition of Eplontersen is driving the Healthcare sector\u2019s bullish sentiment.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.3,
+            "low": 1.4,
+            "high": 3.4,
             "direction": "+",
-            "text": "+1.3% to +3.3%"
+            "text": "+1.4% to +3.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "AstraZeneca shares are consolidating near key support levels, indicating potential upside as the market digests the rate outlook.",
+          "text": "GSK shares gained 1.13% amid broader FTSE\u202f100 gains, reflecting sector momentum.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.3,
+            "low": 1.4,
+            "high": 3.4,
             "direction": "+",
-            "text": "+1.3% to +3.3%"
+            "text": "+1.4% to +3.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "GSK\u2019s $1.4\u202fbn deal and China shake\u2011up signal strategic repositioning that could lift the broader healthcare index.",
+          "text": "The FTSE\u202f100\u2019s continued rally, including a sixth day of gains, supports a positive outlook for Healthcare stocks.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.3,
+            "low": 1.4,
+            "high": 3.4,
             "direction": "+",
-            "text": "+1.3% to +3.3%"
+            "text": "+1.4% to +3.4%"
           }
         }
       ]
     },
     {
       "sector": "Materials",
-      "read": "Neutral",
-      "score": 56,
+      "read": "Bullish",
+      "score": 75,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Materials sector\u2019s bullish sentiment is largely driven by a bank rally that lifts the broader market, while energy losses and a decline in Anglo American temper the upside.",
+          "text": "Materials sector gains are driven by rising commodity prices and easing trade tensions, which lift miner stocks.",
           "forecast": {
-            "low": 1.7,
-            "high": 3.9,
+            "low": 2.2,
+            "high": 5.2,
             "direction": "+",
-            "text": "+1.7% to +3.9%"
+            "text": "+2.2% to +5.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Bank rally lifts the FTSE 100, providing a supportive backdrop for materials stocks.",
+          "text": "Brent crude retreat has boosted commodity demand, supporting miner earnings.",
           "forecast": {
-            "low": 1.7,
-            "high": 3.9,
+            "low": 2.2,
+            "high": 5.2,
             "direction": "+",
-            "text": "+1.7% to +3.9%"
+            "text": "+2.2% to +5.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Energy sector losses dampen the overall market momentum, limiting the extent of the materials rally.",
+          "text": "FTSE 100 miners are rising, reflecting positive sentiment for the sector.",
           "forecast": {
-            "low": 1.7,
-            "high": 3.9,
+            "low": 2.2,
+            "high": 5.2,
             "direction": "+",
-            "text": "+1.7% to +3.9%"
+            "text": "+2.2% to +5.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Anglo American\u2019s 6% share decline signals weakness within the sector, offsetting gains from the broader market rally.",
+          "text": "Technical analysis shows Rio\u202fTinto shares trading near key resistance, indicating potential upside.",
           "forecast": {
-            "low": 1.7,
-            "high": 3.9,
+            "low": 2.2,
+            "high": 5.2,
             "direction": "+",
-            "text": "+1.7% to +3.9%"
+            "text": "+2.2% to +5.2%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Bullish",
-      "score": 71,
+      "read": "Neutral",
+      "score": 60,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Technology sector is gaining momentum primarily because the recent rates event has spurred a broad market rally, especially in banking stocks, which in turn lifts technology shares.",
+          "text": "The Technology sector remains bullish as the broader market gains, commodity easing, and easing trade tensions provide a supportive backdrop.",
           "forecast": {
-            "low": 3.5,
-            "high": 8.5,
+            "low": 3.0,
+            "high": 7.2,
             "direction": "+",
-            "text": "+3.5% to +8.5%"
+            "text": "+3.0% to +7.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Banking sector rally has lifted the broader market, providing a positive tailwind for technology stocks.",
+          "text": "FTSE 100 extends gains, indicating overall market strength",
           "forecast": {
-            "low": 3.5,
-            "high": 8.5,
+            "low": 3.0,
+            "high": 7.2,
             "direction": "+",
-            "text": "+3.5% to +8.5%"
+            "text": "+3.0% to +7.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Energy sector losses have been capped, preventing a drag on the overall market and allowing tech to benefit from the rally.",
+          "text": "Brent crude retreats, reducing input cost pressure",
           "forecast": {
-            "low": 3.5,
-            "high": 8.5,
+            "low": 3.0,
+            "high": 7.2,
             "direction": "+",
-            "text": "+3.5% to +8.5%"
+            "text": "+3.0% to +7.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "The rates event has reduced borrowing costs, improving profitability outlooks for technology companies.",
+          "text": "Trade tensions ease, improving global economic outlook",
           "forecast": {
-            "low": 3.5,
-            "high": 8.5,
+            "low": 3.0,
+            "high": 7.2,
             "direction": "+",
-            "text": "+3.5% to +8.5%"
+            "text": "+3.0% to +7.2%"
           }
         }
       ]

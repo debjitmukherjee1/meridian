@@ -1,272 +1,262 @@
 {
-  "updated_at": "2026-12-23 13:00 UTC",
+  "updated_at": "2026-12-24 13:09 UTC",
   "market": "US",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
-      "read": "Neutral",
-      "score": 58,
+      "read": "Bullish",
+      "score": 65,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Rising cannabis retail sales in Canada are boosting consumer discretionary spending.",
+          "text": "The extension of the China\u2011U.S. trade truce lifts sentiment for consumer discretionary stocks.",
           "forecast": {
-            "low": 2.3,
-            "high": 5.2,
+            "low": 2.6,
+            "high": 5.9,
             "direction": "+",
-            "text": "+2.3% to +5.2%"
+            "text": "+2.6% to +5.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Canada cannabis retail sales near $5\u202fbillion through October\u202f2026, up 6%",
+          "text": "Wall Street ticks higher as the trade truce is extended ahead of the holiday weekend.",
           "forecast": {
-            "low": 2.3,
-            "high": 5.2,
+            "low": 2.6,
+            "high": 5.9,
             "direction": "+",
-            "text": "+2.3% to +5.2%"
+            "text": "+2.6% to +5.9%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "S&P\u202f500 futures rise in pre\u2011market trading, with consumer\u2011discretionary names like AppFolio and Service Corp. International leading the gains.",
+          "forecast": {
+            "low": 2.6,
+            "high": 5.9,
+            "direction": "+",
+            "text": "+2.6% to +5.9%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Polish industrial output jumps 9% and retail sales rise 5.4% in November, signaling a rebound in consumer spending in that region.",
+          "forecast": {
+            "low": 2.6,
+            "high": 5.9,
+            "direction": "+",
+            "text": "+2.6% to +5.9%"
           }
         }
       ]
     },
     {
       "sector": "Consumer Staples",
-      "read": "Neutral",
-      "score": 45,
+      "read": "Bullish",
+      "score": 60,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Rising interest rates weigh on consumer staples",
+          "text": "The extension of the U.S.\u2013China trade truce has lifted sentiment for the Consumer Staples sector.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.2,
-            "direction": "-",
-            "text": "-1.1% to -2.2%"
+            "low": 1.2,
+            "high": 2.4,
+            "direction": "+",
+            "text": "+1.2% to +2.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Higher borrowing costs dampen retailer investment and expansion plans",
+          "text": "The trade truce extension is expected to sustain demand for staple goods in China, supporting earnings for companies like Coca\u2011Cola.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.2,
-            "direction": "-",
-            "text": "-1.1% to -2.2%"
+            "low": 1.2,
+            "high": 2.4,
+            "direction": "+",
+            "text": "+1.2% to +2.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Inflationary pressures erode consumer purchasing power, reducing demand for staples",
+          "text": "S&P\u202f500 futures rose in pre\u2011market trading, with consumer staples stocks among the leaders, indicating broader market confidence.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.2,
-            "direction": "-",
-            "text": "-1.1% to -2.2%"
+            "low": 1.2,
+            "high": 2.4,
+            "direction": "+",
+            "text": "+1.2% to +2.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Credit market tightening limits access to capital for sector firms",
+          "text": "The positive market reaction to the trade truce has helped keep the sector\u2019s bullish sentiment high, reflected in the 60/100 sentiment score.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.2,
-            "direction": "-",
-            "text": "-1.1% to -2.2%"
+            "low": 1.2,
+            "high": 2.4,
+            "direction": "+",
+            "text": "+1.2% to +2.4%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Neutral",
-      "score": 51,
+      "read": "Bullish",
+      "score": 61,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Oil prices slide after Trump signals no immediate return to full\u2011scale conflict with Iran",
+          "text": "Oil price gains are driving a bullish outlook for the Energy sector.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.5,
+            "low": 1.2,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.0% to +2.5%"
+            "text": "+1.2% to +3.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Trump\u2019s statement reduces geopolitical risk for Middle East oil supply",
+          "text": "Oil prices are rising, supporting higher revenue for energy companies.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.5,
+            "low": 1.2,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.0% to +2.5%"
+            "text": "+1.2% to +3.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Wall Street analysts highlight high\u2011dividend energy stocks, suggesting a shift toward income\u2011focused investment",
+          "text": "Corporate flows into the sector are increasing, indicating stronger demand.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.5,
+            "low": 1.2,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.0% to +2.5%"
+            "text": "+1.2% to +3.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "The sector\u2019s mixed sentiment (51/100) reflects the balance between falling oil prices and dividend appeal",
+          "text": "The rupee\u2019s sharp weekly decline may boost export competitiveness for oil exporters.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.5,
+            "low": 1.2,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.0% to +2.5%"
+            "text": "+1.2% to +3.0%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Neutral",
-      "score": 54,
+      "read": "Bullish",
+      "score": 64,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Mixed sentiment in the Financials sector is primarily driven by the upcoming rates event.",
+          "text": "The extension of the U.S.\u2013China trade truce is lifting sentiment for financials by easing cross\u2011border lending and trade\u2011related fee income.",
           "forecast": {
-            "low": 2.2,
-            "high": 5.4,
+            "low": 2.6,
+            "high": 6.4,
             "direction": "+",
-            "text": "+2.2% to +5.4%"
+            "text": "+2.6% to +6.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "CEO churn and ownership changes at HDFC Bank and Kotak are adding uncertainty to bank stocks.",
+          "text": "Higher trade volumes are expected to boost banks\u2019 fee earnings from trade finance and foreign exchange services.",
           "forecast": {
-            "low": 2.2,
-            "high": 5.4,
+            "low": 2.6,
+            "high": 6.4,
             "direction": "+",
-            "text": "+2.2% to +5.4%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Amendments to financing terms by Himalaya Shipping Ltd. may signal broader credit market tightening.",
-          "forecast": {
-            "low": 2.2,
-            "high": 5.4,
-            "direction": "+",
-            "text": "+2.2% to +5.4%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Trane\u2019s $6.75\u202fbillion acquisition of a data\u2011center cooling company could influence capital\u2011expenditure expectations for financial\u2011tech lenders.",
-          "forecast": {
-            "low": 2.2,
-            "high": 5.4,
-            "direction": "+",
-            "text": "+2.2% to +5.4%"
+            "text": "+2.6% to +6.4%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Neutral",
-      "score": 58,
+      "read": "Bullish",
+      "score": 61,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Saudi healthcare stocks are experiencing a broad decline, with Care dropping 10% for a second straight session.",
+          "text": "Healthcare sector gains momentum as major drug catalysts approach, driving bullish sentiment.",
           "forecast": {
             "low": 1.2,
-            "high": 2.9,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.2% to +2.9%"
+            "text": "+1.2% to +3.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "The sector-wide sell\u2011off is reflected in the significant drop of Care, a key Saudi healthcare name.",
+          "text": "China trade truce extension lifts global markets, providing a supportive backdrop for healthcare stocks.",
           "forecast": {
             "low": 1.2,
-            "high": 2.9,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.2% to +2.9%"
+            "text": "+1.2% to +3.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "The decline is part of a broader trend affecting Saudi healthcare stocks, indicating sectoral weakness.",
+          "text": "Pharma and healthcare shares outperform broader indices, indicating sector resilience amid broader market volatility.",
           "forecast": {
             "low": 1.2,
-            "high": 2.9,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.2% to +2.9%"
+            "text": "+1.2% to +3.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Despite the downturn, some analysts view Piramal Pharma and Mankind Pharma as promising, suggesting potential pockets of upside within the broader negative sentiment.",
+          "text": "UBS\u2019s selection of top pharma and biotech names highlights anticipated catalysts that could further lift the sector.",
           "forecast": {
             "low": 1.2,
-            "high": 2.9,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.2% to +2.9%"
+            "text": "+1.2% to +3.0%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Bearish",
-      "score": 37,
+      "read": "Bullish",
+      "score": 67,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Technology sector remains bearish as rising interest rates weigh on valuation multiples and growth expectations.",
+          "text": "The extension of the U.S.\u2013China trade truce has lifted sentiment for the Technology sector.",
           "forecast": {
-            "low": 3.1,
-            "high": 7.6,
-            "direction": "-",
-            "text": "-3.1% to -7.6%"
+            "low": 3.4,
+            "high": 8.0,
+            "direction": "+",
+            "text": "+3.4% to +8.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Higher borrowing costs increase discount rates for future earnings, compressing price multiples.",
+          "text": "Wall Street and S&P 500 futures rose ahead of the holiday weekend, with tech names like AppFolio and Service Corp International leading the gains.",
           "forecast": {
-            "low": 3.1,
-            "high": 7.6,
-            "direction": "-",
-            "text": "-3.1% to -7.6%"
+            "low": 3.4,
+            "high": 8.0,
+            "direction": "+",
+            "text": "+3.4% to +8.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Capital expenditure for data\u2011center and AI infrastructure is expected to slow as firms defer spending in a tighter credit environment.",
+          "text": "The trade truce extension is seen as a positive backdrop for technology companies that rely on stable supply chains and export markets.",
           "forecast": {
-            "low": 3.1,
-            "high": 7.6,
-            "direction": "-",
-            "text": "-3.1% to -7.6%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Investor sentiment has turned cautious, with a 37/100 sentiment score reflecting broader macro\u2011risk concerns.",
-          "forecast": {
-            "low": 3.1,
-            "high": 7.6,
-            "direction": "-",
-            "text": "-3.1% to -7.6%"
+            "low": 3.4,
+            "high": 8.0,
+            "direction": "+",
+            "text": "+3.4% to +8.0%"
           }
         }
       ]

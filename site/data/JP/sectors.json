@@ -1,39 +1,39 @@
 {
-  "updated_at": "2026-12-23 13:00 UTC",
+  "updated_at": "2026-12-24 13:09 UTC",
   "market": "JP",
   "index": "Nikkei 225",
-  "macro_theme": "Geopolitical conflict raises energy-sector risk",
-  "macro_score": 68,
-  "macro_explanation": "Broad-market headlines scored 68/100 by the model (bullish); this is the macro overlay.",
+  "macro_theme": "Rate-policy commentary dominates headlines",
+  "macro_score": 65,
+  "macro_explanation": "Broad-market headlines scored 65/100 by the model (bullish); this is the macro overlay.",
   "sectors": [
     {
       "name": "Consumer Discretionary",
-      "score": 63,
+      "score": 67,
       "label": "Bullish"
     },
     {
       "name": "Energy",
-      "score": 68,
+      "score": 65,
       "label": "Bullish"
     },
     {
       "name": "Financials",
-      "score": 57,
+      "score": 56,
       "label": "Neutral"
     },
     {
       "name": "Healthcare",
-      "score": 63,
+      "score": 66,
       "label": "Bullish"
     },
     {
       "name": "Industrials",
-      "score": 61,
+      "score": 68,
       "label": "Bullish"
     },
     {
       "name": "Technology",
-      "score": 54,
+      "score": 60,
       "label": "Neutral"
     }
   ]
