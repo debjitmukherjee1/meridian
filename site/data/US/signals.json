@@ -1,100 +1,80 @@
 {
-  "updated_at": "2026-12-24 13:09 UTC",
+  "updated_at": "2026-12-25 12:58 UTC",
   "market": "US",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
-      "read": "Bullish",
-      "score": 65,
+      "read": "Neutral",
+      "score": 56,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The extension of the China\u2011U.S. trade truce lifts sentiment for consumer discretionary stocks.",
+          "text": "The Consumer Discretionary sector is benefiting from a favorable rates environment, boosting investor confidence in growth-oriented stocks.",
           "forecast": {
-            "low": 2.6,
-            "high": 5.9,
+            "low": 2.2,
+            "high": 5.0,
             "direction": "+",
-            "text": "+2.6% to +5.9%"
+            "text": "+2.2% to +5.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Wall Street ticks higher as the trade truce is extended ahead of the holiday weekend.",
+          "text": "International luxury brands are shifting strategy to expand in Hong Kong, signaling renewed demand for high-end discretionary goods.",
           "forecast": {
-            "low": 2.6,
-            "high": 5.9,
+            "low": 2.2,
+            "high": 5.0,
             "direction": "+",
-            "text": "+2.6% to +5.9%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "S&P\u202f500 futures rise in pre\u2011market trading, with consumer\u2011discretionary names like AppFolio and Service Corp. International leading the gains.",
-          "forecast": {
-            "low": 2.6,
-            "high": 5.9,
-            "direction": "+",
-            "text": "+2.6% to +5.9%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Polish industrial output jumps 9% and retail sales rise 5.4% in November, signaling a rebound in consumer spending in that region.",
-          "forecast": {
-            "low": 2.6,
-            "high": 5.9,
-            "direction": "+",
-            "text": "+2.6% to +5.9%"
+            "text": "+2.2% to +5.0%"
           }
         }
       ]
     },
     {
       "sector": "Consumer Staples",
-      "read": "Bullish",
-      "score": 60,
+      "read": "Neutral",
+      "score": 52,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The extension of the U.S.\u2013China trade truce has lifted sentiment for the Consumer Staples sector.",
+          "text": "Mixed sentiment in the Consumer Staples sector, largely driven by the upcoming rates event.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.4,
+            "low": 1.0,
+            "high": 2.1,
             "direction": "+",
-            "text": "+1.2% to +2.4%"
+            "text": "+1.0% to +2.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "The trade truce extension is expected to sustain demand for staple goods in China, supporting earnings for companies like Coca\u2011Cola.",
+          "text": "PepsiCo shares closed higher amid moderate trading activity, indicating short\u2011term upside pressure.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.4,
+            "low": 1.0,
+            "high": 2.1,
             "direction": "+",
-            "text": "+1.2% to +2.4%"
+            "text": "+1.0% to +2.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "S&P\u202f500 futures rose in pre\u2011market trading, with consumer staples stocks among the leaders, indicating broader market confidence.",
+          "text": "PepsiCo shares stalled near resistance as technical signals urge caution, reflecting uncertainty.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.4,
+            "low": 1.0,
+            "high": 2.1,
             "direction": "+",
-            "text": "+1.2% to +2.4%"
+            "text": "+1.0% to +2.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "The positive market reaction to the trade truce has helped keep the sector\u2019s bullish sentiment high, reflected in the 60/100 sentiment score.",
+          "text": "The sector\u2019s overall sentiment remains balanced, with no clear directional catalyst beyond the rates outlook.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.4,
+            "low": 1.0,
+            "high": 2.1,
             "direction": "+",
-            "text": "+1.2% to +2.4%"
+            "text": "+1.0% to +2.1%"
           }
         }
       ]
@@ -102,12 +82,12 @@
     {
       "sector": "Energy",
       "read": "Bullish",
-      "score": 61,
+      "score": 60,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Oil price gains are driving a bullish outlook for the Energy sector.",
+          "text": "The Energy sector\u2019s bullish sentiment is primarily driven by the recent suspension of excise taxes on LPG and kerosene, providing immediate relief to fuel-dependent industries.",
           "forecast": {
             "low": 1.2,
             "high": 3.0,
@@ -117,7 +97,7 @@
         },
         {
           "role": "supporting",
-          "text": "Oil prices are rising, supporting higher revenue for energy companies.",
+          "text": "The tax relief is expected to lower operating costs for energy consumers and boost demand for LPG and kerosene.",
           "forecast": {
             "low": 1.2,
             "high": 3.0,
@@ -127,17 +107,7 @@
         },
         {
           "role": "supporting",
-          "text": "Corporate flows into the sector are increasing, indicating stronger demand.",
-          "forecast": {
-            "low": 1.2,
-            "high": 3.0,
-            "direction": "+",
-            "text": "+1.2% to +3.0%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The rupee\u2019s sharp weekly decline may boost export competitiveness for oil exporters.",
+          "text": "Green energy stocks are experiencing mixed trading, indicating that while renewable segments are gaining, overall market decline may temper broader sector gains.",
           "forecast": {
             "low": 1.2,
             "high": 3.0,
@@ -149,28 +119,38 @@
     },
     {
       "sector": "Financials",
-      "read": "Bullish",
-      "score": 64,
+      "read": "Neutral",
+      "score": 50,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The extension of the U.S.\u2013China trade truce is lifting sentiment for financials by easing cross\u2011border lending and trade\u2011related fee income.",
+          "text": "Foreign investors are increasingly favoring Indian banks, boosting the Financials sector.",
           "forecast": {
-            "low": 2.6,
-            "high": 6.4,
+            "low": 2.0,
+            "high": 5.0,
             "direction": "+",
-            "text": "+2.6% to +6.4%"
+            "text": "+2.0% to +5.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Higher trade volumes are expected to boost banks\u2019 fee earnings from trade finance and foreign exchange services.",
+          "text": "Nuvama prefers banks over NBFCs as global investors revisit Indian financial stocks",
           "forecast": {
-            "low": 2.6,
-            "high": 6.4,
+            "low": 2.0,
+            "high": 5.0,
             "direction": "+",
-            "text": "+2.6% to +6.4%"
+            "text": "+2.0% to +5.0%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Foreign investors are buying shares of Kotak, ICICI, HDFC, Federal Bank, and KVB",
+          "forecast": {
+            "low": 2.0,
+            "high": 5.0,
+            "direction": "+",
+            "text": "+2.0% to +5.0%"
           }
         }
       ]
@@ -178,85 +158,85 @@
     {
       "sector": "Healthcare",
       "read": "Bullish",
-      "score": 61,
+      "score": 62,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Healthcare sector gains momentum as major drug catalysts approach, driving bullish sentiment.",
+          "text": "Positive technical momentum in key biotech and medical device companies is driving the Healthcare sector's bullish sentiment.",
           "forecast": {
             "low": 1.2,
-            "high": 3.0,
+            "high": 3.1,
             "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "text": "+1.2% to +3.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "China trade truce extension lifts global markets, providing a supportive backdrop for healthcare stocks.",
+          "text": "Amgen (NASDAQ:AMGN) sets up for breakout with a perfect technical rating",
           "forecast": {
             "low": 1.2,
-            "high": 3.0,
+            "high": 3.1,
             "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "text": "+1.2% to +3.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Pharma and healthcare shares outperform broader indices, indicating sector resilience amid broader market volatility.",
+          "text": "Profound Medical (TSX:PRN) brings MRI precision to modern ablation systems",
           "forecast": {
             "low": 1.2,
-            "high": 3.0,
+            "high": 3.1,
             "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "text": "+1.2% to +3.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "UBS\u2019s selection of top pharma and biotech names highlights anticipated catalysts that could further lift the sector.",
+          "text": "Perimeter Medical (TSXV:PINK) develops optical imaging used during surgery",
           "forecast": {
             "low": 1.2,
-            "high": 3.0,
+            "high": 3.1,
             "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "text": "+1.2% to +3.1%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Bullish",
-      "score": 67,
+      "read": "Neutral",
+      "score": 49,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The extension of the U.S.\u2013China trade truce has lifted sentiment for the Technology sector.",
+          "text": "Mixed sentiment in the Technology sector is primarily driven by the upcoming rates event.",
           "forecast": {
-            "low": 3.4,
-            "high": 8.0,
-            "direction": "+",
-            "text": "+3.4% to +8.0%"
+            "low": 2.5,
+            "high": 6.1,
+            "direction": "-",
+            "text": "-2.5% to -6.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Wall Street and S&P 500 futures rose ahead of the holiday weekend, with tech names like AppFolio and Service Corp International leading the gains.",
+          "text": "The focus on AI chip stocks such as Nvidia and Anthropic highlights sector-specific volatility amid broader macroeconomic uncertainty.",
           "forecast": {
-            "low": 3.4,
-            "high": 8.0,
-            "direction": "+",
-            "text": "+3.4% to +8.0%"
+            "low": 2.5,
+            "high": 6.1,
+            "direction": "-",
+            "text": "-2.5% to -6.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "The trade truce extension is seen as a positive backdrop for technology companies that rely on stable supply chains and export markets.",
+          "text": "The contrast between Nvidia\u2019s performance and other AI-related stocks indicates a fragmented outlook within the technology space.",
           "forecast": {
-            "low": 3.4,
-            "high": 8.0,
-            "direction": "+",
-            "text": "+3.4% to +8.0%"
+            "low": 2.5,
+            "high": 6.1,
+            "direction": "-",
+            "text": "-2.5% to -6.1%"
           }
         }
       ]
