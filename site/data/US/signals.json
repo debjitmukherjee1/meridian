@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-25 12:58 UTC",
+  "updated_at": "2026-12-26 12:20 UTC",
   "market": "US",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
       "read": "Neutral",
-      "score": 56,
+      "score": 55,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Discretionary sector is benefiting from a favorable rates environment, boosting investor confidence in growth-oriented stocks.",
+          "text": "The Consumer Discretionary sector is buoyed by expectations of a softer retail sales environment in Canada, signaling potential resilience in discretionary spending.",
           "forecast": {
             "low": 2.2,
             "high": 5.0,
@@ -21,7 +21,17 @@
         },
         {
           "role": "supporting",
-          "text": "International luxury brands are shifting strategy to expand in Hong Kong, signaling renewed demand for high-end discretionary goods.",
+          "text": "Canada Retail Sales Expected to Ease Again After 1% Drop in October, indicating a possible rebound in consumer spending power.",
+          "forecast": {
+            "low": 2.2,
+            "high": 5.0,
+            "direction": "+",
+            "text": "+2.2% to +5.0%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Blue Cities Are Suddenly Scaling Back Their Affordable-Housing Mandates, which could reduce regulatory costs and support retail and hospitality growth.",
           "forecast": {
             "low": 2.2,
             "high": 5.0,
@@ -33,48 +43,38 @@
     },
     {
       "sector": "Consumer Staples",
-      "read": "Neutral",
-      "score": 52,
+      "read": "Bullish",
+      "score": 66,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Mixed sentiment in the Consumer Staples sector, largely driven by the upcoming rates event.",
+          "text": "Coca\u2011Cola\u2019s long\u2011term dividend streak underpins the Consumer Staples rally.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.1,
+            "low": 1.3,
+            "high": 2.6,
             "direction": "+",
-            "text": "+1.0% to +2.1%"
+            "text": "+1.3% to +2.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "PepsiCo shares closed higher amid moderate trading activity, indicating short\u2011term upside pressure.",
+          "text": "Coca\u2011Cola dividend streak hits 64 years",
           "forecast": {
-            "low": 1.0,
-            "high": 2.1,
+            "low": 1.3,
+            "high": 2.6,
             "direction": "+",
-            "text": "+1.0% to +2.1%"
+            "text": "+1.3% to +2.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "PepsiCo shares stalled near resistance as technical signals urge caution, reflecting uncertainty.",
+          "text": "Buffett\u2019s Coca\u2011Cola shares generated nearly $850\u202fmillion in dividends this year",
           "forecast": {
-            "low": 1.0,
-            "high": 2.1,
+            "low": 1.3,
+            "high": 2.6,
             "direction": "+",
-            "text": "+1.0% to +2.1%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The sector\u2019s overall sentiment remains balanced, with no clear directional catalyst beyond the rates outlook.",
-          "forecast": {
-            "low": 1.0,
-            "high": 2.1,
-            "direction": "+",
-            "text": "+1.0% to +2.1%"
+            "text": "+1.3% to +2.6%"
           }
         }
       ]
@@ -82,37 +82,37 @@
     {
       "sector": "Energy",
       "read": "Bullish",
-      "score": 60,
+      "score": 62,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Energy sector\u2019s bullish sentiment is primarily driven by the recent suspension of excise taxes on LPG and kerosene, providing immediate relief to fuel-dependent industries.",
+          "text": "Rising oil prices are lifting the energy sector.",
           "forecast": {
             "low": 1.2,
-            "high": 3.0,
+            "high": 3.1,
             "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "text": "+1.2% to +3.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "The tax relief is expected to lower operating costs for energy consumers and boost demand for LPG and kerosene.",
+          "text": "Occidental Petroleum stock and two other U.S. energy plays are positioned to benefit from higher oil prices",
           "forecast": {
             "low": 1.2,
-            "high": 3.0,
+            "high": 3.1,
             "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "text": "+1.2% to +3.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Green energy stocks are experiencing mixed trading, indicating that while renewable segments are gaining, overall market decline may temper broader sector gains.",
+          "text": "Potential policy actions by the Trump administration could influence oil price dynamics",
           "forecast": {
             "low": 1.2,
-            "high": 3.0,
+            "high": 3.1,
             "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "text": "+1.2% to +3.1%"
           }
         }
       ]
@@ -120,37 +120,47 @@
     {
       "sector": "Financials",
       "read": "Neutral",
-      "score": 50,
+      "score": 56,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Foreign investors are increasingly favoring Indian banks, boosting the Financials sector.",
+          "text": "Rising interest rates are boosting bank stocks, driving a bullish outlook for the Financials sector.",
           "forecast": {
-            "low": 2.0,
-            "high": 5.0,
+            "low": 2.2,
+            "high": 5.6,
             "direction": "+",
-            "text": "+2.0% to +5.0%"
+            "text": "+2.2% to +5.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Nuvama prefers banks over NBFCs as global investors revisit Indian financial stocks",
+          "text": "Stockbrokers list 5 bank stocks they think will boom in 2027",
           "forecast": {
-            "low": 2.0,
-            "high": 5.0,
+            "low": 2.2,
+            "high": 5.6,
             "direction": "+",
-            "text": "+2.0% to +5.0%"
+            "text": "+2.2% to +5.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Foreign investors are buying shares of Kotak, ICICI, HDFC, Federal Bank, and KVB",
+          "text": "S&P 500\u2019s 19\u2011for\u201119 post\u2011midterm record faces a valuation test in 2027, implying a focus on banks",
           "forecast": {
-            "low": 2.0,
-            "high": 5.0,
+            "low": 2.2,
+            "high": 5.6,
             "direction": "+",
-            "text": "+2.0% to +5.0%"
+            "text": "+2.2% to +5.6%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Tips for Trade: Underweight on SBI, infra; Buy Maruti, private bank stocks",
+          "forecast": {
+            "low": 2.2,
+            "high": 5.6,
+            "direction": "+",
+            "text": "+2.2% to +5.6%"
           }
         }
       ]
@@ -158,47 +168,37 @@
     {
       "sector": "Healthcare",
       "read": "Bullish",
-      "score": 62,
+      "score": 63,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Positive technical momentum in key biotech and medical device companies is driving the Healthcare sector's bullish sentiment.",
+          "text": "Rising demand for medical devices, highlighted by India\u2019s projected $50B surge and Wall Street\u2019s 2027 wish list of healthcare stocks, is driving the sector\u2019s bullish sentiment.",
           "forecast": {
-            "low": 1.2,
+            "low": 1.3,
             "high": 3.1,
             "direction": "+",
-            "text": "+1.2% to +3.1%"
+            "text": "+1.3% to +3.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Amgen (NASDAQ:AMGN) sets up for breakout with a perfect technical rating",
+          "text": "India\u2019s Medical Devices Market Set for $50B Surge: 5 Key Healthcare Stocks",
           "forecast": {
-            "low": 1.2,
+            "low": 1.3,
             "high": 3.1,
             "direction": "+",
-            "text": "+1.2% to +3.1%"
+            "text": "+1.3% to +3.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Profound Medical (TSX:PRN) brings MRI precision to modern ablation systems",
+          "text": "Wall Street's 2027 Wish List: 3 Healthcare Stocks Worth Unwrapping Now",
           "forecast": {
-            "low": 1.2,
+            "low": 1.3,
             "high": 3.1,
             "direction": "+",
-            "text": "+1.2% to +3.1%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Perimeter Medical (TSXV:PINK) develops optical imaging used during surgery",
-          "forecast": {
-            "low": 1.2,
-            "high": 3.1,
-            "direction": "+",
-            "text": "+1.2% to +3.1%"
+            "text": "+1.3% to +3.1%"
           }
         }
       ]
@@ -206,37 +206,47 @@
     {
       "sector": "Technology",
       "read": "Neutral",
-      "score": 49,
+      "score": 50,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Mixed sentiment in the Technology sector is primarily driven by the upcoming rates event.",
+          "text": "The Technology sector\u2019s mixed sentiment reflects uneven performance across individual stocks, with some names falling sharply while others show growth momentum or value appeal.",
           "forecast": {
             "low": 2.5,
-            "high": 6.1,
-            "direction": "-",
-            "text": "-2.5% to -6.1%"
+            "high": 6.0,
+            "direction": "+",
+            "text": "+2.5% to +6.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "The focus on AI chip stocks such as Nvidia and Anthropic highlights sector-specific volatility amid broader macroeconomic uncertainty.",
+          "text": "Cadence\u2019s 13.8% decline highlights downside risk for certain chipmakers.",
           "forecast": {
             "low": 2.5,
-            "high": 6.1,
-            "direction": "-",
-            "text": "-2.5% to -6.1%"
+            "high": 6.0,
+            "direction": "+",
+            "text": "+2.5% to +6.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "The contrast between Nvidia\u2019s performance and other AI-related stocks indicates a fragmented outlook within the technology space.",
+          "text": "Sezzle\u2019s breakout setup signals potential upside for high\u2011growth fintech names.",
           "forecast": {
             "low": 2.5,
-            "high": 6.1,
-            "direction": "-",
-            "text": "-2.5% to -6.1%"
+            "high": 6.0,
+            "direction": "+",
+            "text": "+2.5% to +6.0%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Zebra Technologies\u2019 undervalued profile suggests value opportunities within the sector.",
+          "forecast": {
+            "low": 2.5,
+            "high": 6.0,
+            "direction": "+",
+            "text": "+2.5% to +6.0%"
           }
         }
       ]

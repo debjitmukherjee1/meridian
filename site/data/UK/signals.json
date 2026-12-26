@@ -1,42 +1,52 @@
 {
-  "updated_at": "2026-12-25 12:58 UTC",
+  "updated_at": "2026-12-26 12:20 UTC",
   "market": "UK",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Staples",
       "read": "Bullish",
-      "score": 65,
+      "score": 60,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Staples sector is benefiting from a bullish sentiment driven by a recent rates event.",
+          "text": "The Consumer Staples sector is experiencing modest gains driven by stable U.S. inflation and a continued FTSE 100 rally.",
           "forecast": {
-            "low": 1.3,
-            "high": 2.6,
+            "low": 1.2,
+            "high": 2.4,
             "direction": "+",
-            "text": "+1.3% to +2.6%"
+            "text": "+1.2% to +2.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "The FTSE 100\u2019s recent two\u2011week high and overall market lift following the US\u2011China trade truce extension suggest a supportive macro backdrop for staples stocks.",
+          "text": "FTSE 100 extends a six\u2011day rally with banks leading the move",
           "forecast": {
-            "low": 1.3,
-            "high": 2.6,
+            "low": 1.2,
+            "high": 2.4,
             "direction": "+",
-            "text": "+1.3% to +2.6%"
+            "text": "+1.2% to +2.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "The strong performance of key staples names such as Tesco, which has delivered significant returns over the past year, reinforces the sector\u2019s upside potential.",
+          "text": "FTSE 100 gains 0.28% after steady U.S. inflation, though thin volume tempers breakout potential",
           "forecast": {
-            "low": 1.3,
-            "high": 2.6,
+            "low": 1.2,
+            "high": 2.4,
             "direction": "+",
-            "text": "+1.3% to +2.6%"
+            "text": "+1.2% to +2.4%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Tesco shares have shown resilience, with a 1\u2011year return that supports the sector\u2019s positive outlook",
+          "forecast": {
+            "low": 1.2,
+            "high": 2.4,
+            "direction": "+",
+            "text": "+1.2% to +2.4%"
           }
         }
       ]
@@ -44,37 +54,47 @@
     {
       "sector": "Energy",
       "read": "Neutral",
-      "score": 54,
+      "score": 48,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Falling oil prices are weighing on the Energy sector, contributing to its mixed sentiment.",
+          "text": "Sector sentiment is mixed due to the upcoming rates event.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.7,
-            "direction": "+",
-            "text": "+1.1% to +2.7%"
+            "low": 1.0,
+            "high": 2.6,
+            "direction": "-",
+            "text": "-1.0% to -2.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "The decline in oil prices has directly impacted earnings for energy companies such as Ithaca Energy.",
+          "text": "Uncertainty around the timing and magnitude of the rates change is weighing on investor confidence",
           "forecast": {
-            "low": 1.1,
-            "high": 2.7,
-            "direction": "+",
-            "text": "+1.1% to +2.7%"
+            "low": 1.0,
+            "high": 2.6,
+            "direction": "-",
+            "text": "-1.0% to -2.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "The sector\u2019s mixed outlook is also influenced by the recent rates event, adding uncertainty to future cash flows.",
+          "text": "Mixed reactions from investors are reflected in the sector\u2019s 48/100 sentiment score",
           "forecast": {
-            "low": 1.1,
-            "high": 2.7,
-            "direction": "+",
-            "text": "+1.1% to +2.7%"
+            "low": 1.0,
+            "high": 2.6,
+            "direction": "-",
+            "text": "-1.0% to -2.6%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The lack of clear direction from the rates event has prevented a decisive market move",
+          "forecast": {
+            "low": 1.0,
+            "high": 2.6,
+            "direction": "-",
+            "text": "-1.0% to -2.6%"
           }
         }
       ]
@@ -82,85 +102,85 @@
     {
       "sector": "Financials",
       "read": "Bullish",
-      "score": 68,
+      "score": 64,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The recent US\u2011China trade truce has lifted global markets, boosting the Financials sector.",
+          "text": "The Financials sector is benefiting from a favorable rates environment, driving optimism across banking and related financial services.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.8,
+            "low": 2.6,
+            "high": 6.4,
             "direction": "+",
-            "text": "+2.7% to +6.8%"
+            "text": "+2.6% to +6.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Barclays shares rose 1.16% as the blue\u2011chip lender outpaced the broader market",
+          "text": "Banks are leading the FTSE 100 rally, indicating strong earnings prospects for the sector.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.8,
+            "low": 2.6,
+            "high": 6.4,
             "direction": "+",
-            "text": "+2.7% to +6.8%"
+            "text": "+2.6% to +6.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "HSBC shares climbed 1.42% as the banking stock outperformed the wider London market",
+          "text": "Steady US inflation has helped support the sector\u2019s performance, though thin trading volume tempers breakout momentum.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.8,
+            "low": 2.6,
+            "high": 6.4,
             "direction": "+",
-            "text": "+2.7% to +6.8%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "FTSE 100 closed at a two\u2011week high, reflecting broader market optimism",
-          "forecast": {
-            "low": 2.7,
-            "high": 6.8,
-            "direction": "+",
-            "text": "+2.7% to +6.8%"
+            "text": "+2.6% to +6.4%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Bullish",
-      "score": 69,
+      "read": "Neutral",
+      "score": 59,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Rising rates event fuels bullish sentiment in the Healthcare sector.",
+          "text": "The Healthcare sector\u2019s bullish sentiment is primarily driven by a favorable rates event.",
           "forecast": {
-            "low": 1.4,
-            "high": 3.4,
+            "low": 1.2,
+            "high": 2.9,
             "direction": "+",
-            "text": "+1.4% to +3.4%"
+            "text": "+1.2% to +2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "US-China trade truce extension lifts global markets, providing a supportive backdrop for sector gains.",
+          "text": "AstraZeneca\u2019s Saphnelo trial success has shifted its investment narrative, boosting confidence in the sector.",
           "forecast": {
-            "low": 1.4,
-            "high": 3.4,
+            "low": 1.2,
+            "high": 2.9,
             "direction": "+",
-            "text": "+1.4% to +3.4%"
+            "text": "+1.2% to +2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Wall Street and London stocks rise together, indicating broad market optimism that benefits Healthcare equities.",
+          "text": "The comparison between GSK and AstraZeneca highlights potential upside for both, adding to sector optimism.",
           "forecast": {
-            "low": 1.4,
-            "high": 3.4,
+            "low": 1.2,
+            "high": 2.9,
             "direction": "+",
-            "text": "+1.4% to +3.4%"
+            "text": "+1.2% to +2.9%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "FTSE 100\u2019s modest gains amid steady US inflation suggest a supportive macro backdrop for Healthcare stocks.",
+          "forecast": {
+            "low": 1.2,
+            "high": 2.9,
+            "direction": "+",
+            "text": "+1.2% to +2.9%"
           }
         }
       ]
@@ -168,75 +188,95 @@
     {
       "sector": "Materials",
       "read": "Bullish",
-      "score": 62,
+      "score": 64,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The US\u2011China trade truce has lifted global markets, supporting a bullish outlook for the Materials sector.",
+          "text": "Higher interest rates are supporting the Materials sector.",
           "forecast": {
             "low": 1.9,
-            "high": 4.3,
+            "high": 4.5,
             "direction": "+",
-            "text": "+1.9% to +4.3%"
+            "text": "+1.9% to +4.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Silvercorp\u2019s expansion of silver, lead and zinc mining operations in China boosts demand for base metals.",
+          "text": "Steady US inflation data is keeping rates expectations in check, which benefits materials demand.",
           "forecast": {
             "low": 1.9,
-            "high": 4.3,
+            "high": 4.5,
             "direction": "+",
-            "text": "+1.9% to +4.3%"
+            "text": "+1.9% to +4.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "GreenLight Metals\u2019 exploration of copper, zinc and gold in Wisconsin signals growing commodity interest in North America.",
+          "text": "The recent FTSE 100 rally led by banks indicates a broader market confidence that can lift materials stocks.",
           "forecast": {
             "low": 1.9,
-            "high": 4.3,
+            "high": 4.5,
             "direction": "+",
-            "text": "+1.9% to +4.3%"
+            "text": "+1.9% to +4.5%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The sector\u2019s exposure to infrastructure spending is likely to benefit from a stronger currency environment driven by rate hikes.",
+          "forecast": {
+            "low": 1.9,
+            "high": 4.5,
+            "direction": "+",
+            "text": "+1.9% to +4.5%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Bullish",
-      "score": 63,
+      "read": "Neutral",
+      "score": 54,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Technology sector remains largely unaffected by the broader market rally driven by the US\u2011China trade truce.",
+          "text": "Technology sector remains mixed as expectations of higher interest rates weigh on growth valuations.",
           "forecast": {
-            "low": 3.1,
-            "high": 7.6,
+            "low": 2.7,
+            "high": 6.5,
             "direction": "+",
-            "text": "+3.1% to +7.6%"
+            "text": "+2.7% to +6.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Broad market gains lift tech stocks modestly, but no direct tech\u2011specific catalysts are reported.",
+          "text": "Rate-sensitive growth stocks face higher discount rates, dampening upside potential.",
           "forecast": {
-            "low": 3.1,
-            "high": 7.6,
+            "low": 2.7,
+            "high": 6.5,
             "direction": "+",
-            "text": "+3.1% to +7.6%"
+            "text": "+2.7% to +6.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Sector sentiment stays bullish (63/100) yet unchanged by the current headlines.",
+          "text": "Investor focus on monetary policy shifts has increased volatility in tech equities.",
           "forecast": {
-            "low": 3.1,
-            "high": 7.6,
+            "low": 2.7,
+            "high": 6.5,
             "direction": "+",
-            "text": "+3.1% to +7.6%"
+            "text": "+2.7% to +6.5%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Market sentiment remains cautious amid uncertainty over the pace of rate hikes.",
+          "forecast": {
+            "low": 2.7,
+            "high": 6.5,
+            "direction": "+",
+            "text": "+2.7% to +6.5%"
           }
         }
       ]

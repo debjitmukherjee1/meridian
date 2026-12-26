@@ -1,70 +1,70 @@
 {
-  "updated_at": "2026-12-25 12:58 UTC",
+  "updated_at": "2026-12-26 12:20 UTC",
   "market": "JP",
   "macro_theme": "Geopolitical conflict raises energy-sector risk",
   "signals": [
     {
       "sector": "Consumer Discretionary",
       "read": "Neutral",
-      "score": 42,
+      "score": 49,
       "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "Supply chain disruptions in the automotive segment, driven by a shift toward Chinese components and stalled engine negotiations, are weighing on the Consumer Discretionary sector.",
+          "text": "Geopolitical tensions in the Middle East are disrupting automotive supply chains, dampening consumer discretionary demand for vehicles.",
           "forecast": {
-            "low": 1.7,
-            "high": 4.1,
+            "low": 1.5,
+            "high": 3.6,
             "direction": "-",
-            "text": "-1.7% to -4.1%"
+            "text": "-1.5% to -3.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japanese auto parts imports have surged 70% over five years as automakers pivot to China for cost savings.",
+          "text": "Chinese automotive parts imports to Japan surged 70% to \u00a52.88 trillion as local manufacturers pivot to cheaper components.",
           "forecast": {
-            "low": 1.7,
-            "high": 4.1,
+            "low": 1.5,
+            "high": 3.6,
             "direction": "-",
-            "text": "-1.7% to -4.1%"
+            "text": "-1.5% to -3.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Toyota and Nissan are still negotiating the supply of engines and hybrid technologies, creating uncertainty for vehicle production.",
+          "text": "Toyota and Nissan are reportedly exploring a merger to consolidate resources amid competitive pressure from China.",
           "forecast": {
-            "low": 1.7,
-            "high": 4.1,
+            "low": 1.5,
+            "high": 3.6,
             "direction": "-",
-            "text": "-1.7% to -4.1%"
+            "text": "-1.5% to -3.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "US export\u2011control concerns are dampening tech\u2011heavyweights",
+          "text": "Construction delays in Myanmar are eroding confidence in the regional property market, indirectly affecting discretionary spending in the sector.",
           "forecast": {
-            "low": 1.7,
-            "high": 4.1,
+            "low": 1.5,
+            "high": 3.6,
             "direction": "-",
-            "text": "-1.7% to -4.1%"
+            "text": "-1.5% to -3.6%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Bearish",
-      "score": 33,
+      "read": "Neutral",
+      "score": 55,
       "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "Energy sector remains bearish due to the geopolitical supply event.",
+          "text": "No clear impact on the Energy sector from the provided headlines.",
           "forecast": {
-            "low": 5.4,
-            "high": 12.1,
-            "direction": "-",
-            "text": "-5.4% to -12.1%"
+            "low": 4.4,
+            "high": 9.9,
+            "direction": "+",
+            "text": "+4.4% to +9.9%"
           }
         }
       ]
@@ -72,47 +72,37 @@
     {
       "sector": "Financials",
       "read": "Neutral",
-      "score": 52,
+      "score": 56,
       "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "Japanese banks\u2019 pursuit of majority stakes in India\u2019s Yes Bank signals heightened cross\u2011border exposure and potential valuation pressure for the financial sector.",
+          "text": "The Financials sector is buoyed by the anticipation of a U.S.-Iran deal that could lift commodity and energy supply chains.",
           "forecast": {
-            "low": 1.0,
-            "high": 3.1,
+            "low": 1.1,
+            "high": 3.4,
             "direction": "+",
-            "text": "+1.0% to +3.1%"
+            "text": "+1.1% to +3.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "SMBC and SMFG are both targeting over 51% ownership of Yes Bank, reflecting aggressive expansion into emerging markets.",
+          "text": "Nikkei gains over 3% following Bessent\u2019s comment on the imminent U.S. deal with Iran",
           "forecast": {
-            "low": 1.0,
-            "high": 3.1,
+            "low": 1.1,
+            "high": 3.4,
             "direction": "+",
-            "text": "+1.0% to +3.1%"
+            "text": "+1.1% to +3.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "The bids may trigger regulatory scrutiny and impact capital allocation decisions for the banks involved.",
+          "text": "Japanese bank stocks are attracting retail attention as interest rates reset, signaling potential earnings lift",
           "forecast": {
-            "low": 1.0,
-            "high": 3.1,
+            "low": 1.1,
+            "high": 3.4,
             "direction": "+",
-            "text": "+1.0% to +3.1%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Market reaction to these moves could influence investor sentiment toward financial stocks in the region.",
-          "forecast": {
-            "low": 1.0,
-            "high": 3.1,
-            "direction": "+",
-            "text": "+1.0% to +3.1%"
+            "text": "+1.1% to +3.4%"
           }
         }
       ]
@@ -120,17 +110,27 @@
     {
       "sector": "Healthcare",
       "read": "Neutral",
-      "score": 47,
+      "score": 56,
       "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "Takeda Pharmaceutical\u2019s American Depositary Shares listing introduces a new equity vehicle for the healthcare sector.",
+          "text": "Geopolitical supply event boosts the Healthcare sector",
           "forecast": {
-            "low": 0.5,
-            "high": 2.1,
-            "direction": "-",
-            "text": "-0.5% to -2.1%"
+            "low": 0.6,
+            "high": 2.2,
+            "direction": "+",
+            "text": "+0.6% to +2.2%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Takeda Pharmaceutical Company Limited\u2019s American Depositary Shares reflect investor confidence in the sector",
+          "forecast": {
+            "low": 0.6,
+            "high": 2.2,
+            "direction": "+",
+            "text": "+0.6% to +2.2%"
           }
         }
       ]
@@ -138,95 +138,85 @@
     {
       "sector": "Industrials",
       "read": "Neutral",
-      "score": 54,
+      "score": 59,
       "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "Japan\u2019s heightened defense spending and associated shipbuilding expansion are boosting demand for industrial equipment and components.",
+          "text": "Japan\u2019s five\u2011year defense plan and related infrastructure spending are driving a bullish outlook for the Industrials sector.",
           "forecast": {
-            "low": 1.6,
-            "high": 4.3,
+            "low": 1.8,
+            "high": 4.7,
             "direction": "+",
-            "text": "+1.6% to +4.3%"
+            "text": "+1.8% to +4.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "Mitsubishi Heavy Industries signs a deal to build a new shipbuilding facility in Japan, signaling increased capital investment in heavy industry.",
+          "text": "Mitsubishi Heavy Industries and Kawasaki Heavy Industries shares jumped following the defense plan announcement.",
           "forecast": {
-            "low": 1.6,
-            "high": 4.3,
+            "low": 1.8,
+            "high": 4.7,
             "direction": "+",
-            "text": "+1.6% to +4.3%"
+            "text": "+1.8% to +4.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japan\u2019s adoption of a \u00a566.3\u202ftrillion five\u2011year defense plan lifts demand for defense\u2011related manufacturing and infrastructure.",
+          "text": "Mitsubishi Heavy Industries signed a deal to build a new shipbuilding facility in Japan, adding to industrial capacity.",
           "forecast": {
-            "low": 1.6,
-            "high": 4.3,
+            "low": 1.8,
+            "high": 4.7,
             "direction": "+",
-            "text": "+1.6% to +4.3%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The record $10\u202fbn increase in U.S. troop support over five years is expected to drive further procurement of military equipment and related industrial goods.",
-          "forecast": {
-            "low": 1.6,
-            "high": 4.3,
-            "direction": "+",
-            "text": "+1.6% to +4.3%"
+            "text": "+1.8% to +4.7%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Bearish",
-      "score": 39,
+      "read": "Neutral",
+      "score": 45,
       "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "Tech heavyweights in Tokyo stocks decline amid US export\u2011control worries",
+          "text": "SoftBank\u2019s pause of its SB Energy IPO hampers data\u2011center funding, weighing on the technology sector.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.7,
+            "low": 1.1,
+            "high": 3.3,
             "direction": "-",
-            "text": "-1.2% to -3.7%"
+            "text": "-1.1% to -3.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Nikkei falls as chipmaking shares track U.S. declines",
+          "text": "Myanmar construction delays sap confidence in regional tech infrastructure",
           "forecast": {
-            "low": 1.2,
-            "high": 3.7,
+            "low": 1.1,
+            "high": 3.3,
             "direction": "-",
-            "text": "-1.2% to -3.7%"
+            "text": "-1.1% to -3.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japan shares lower at close of trade; Nikkei 225 down 0.59%",
+          "text": "Chinese brands gaining ground in UAE\u2019s conflict\u2011shaken car market signals a shift in consumer spending away from tech",
           "forecast": {
-            "low": 1.2,
-            "high": 3.7,
+            "low": 1.1,
+            "high": 3.3,
             "direction": "-",
-            "text": "-1.2% to -3.7%"
+            "text": "-1.1% to -3.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Tokyo stocks close lower as tech heavyweights decline",
+          "text": "SoftBank\u2019s hold on SB Energy IPO complicates Ohio data\u2011center funding, tightening capital availability for tech projects",
           "forecast": {
-            "low": 1.2,
-            "high": 3.7,
+            "low": 1.1,
+            "high": 3.3,
             "direction": "-",
-            "text": "-1.2% to -3.7%"
+            "text": "-1.1% to -3.3%"
           }
         }
       ]

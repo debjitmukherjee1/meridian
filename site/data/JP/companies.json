@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 12:58 UTC",
+  "updated_at": "2026-12-26 12:20 UTC",
   "market": "JP",
   "currency": "\u00a5",
   "companies": [
@@ -13,13 +13,13 @@
       "fcf_per_share": -259.2920054457848,
       "ebitda_per_share": 507.54727848866406,
       "net_debt_per_share": 2469.4089521653827,
-      "sentiment_index": 42.0,
+      "sentiment_index": 49.0,
       "sentiment_breakdown": {
-        "news": 48,
-        "macro": 33
+        "news": 45,
+        "macro": 55
       },
       "base_fair_value": 3540.0,
-      "sentiment_adjusted_fair_value": 3455.04
+      "sentiment_adjusted_fair_value": 3529.38
     },
     {
       "ticker": "6758",
@@ -31,13 +31,13 @@
       "fcf_per_share": 395.7670352402653,
       "ebitda_per_share": 395.3537035923966,
       "net_debt_per_share": 13.322669312707063,
-      "sentiment_index": 39.0,
+      "sentiment_index": 44.8,
       "sentiment_breakdown": {
-        "news": 43,
-        "macro": 33
+        "news": 38,
+        "macro": 55
       },
       "base_fair_value": 4886.11,
-      "sentiment_adjusted_fair_value": 4724.87
+      "sentiment_adjusted_fair_value": 4809.89
     },
     {
       "ticker": "9984",
@@ -49,13 +49,13 @@
       "fcf_per_share": -180.72352184709945,
       "ebitda_per_share": 79.88655771267804,
       "net_debt_per_share": 4612.336070224197,
-      "sentiment_index": 39.0,
+      "sentiment_index": 44.8,
       "sentiment_breakdown": {
-        "news": 43,
-        "macro": 33
+        "news": 38,
+        "macro": 55
       },
       "base_fair_value": 4439.0,
-      "sentiment_adjusted_fair_value": 4292.51
+      "sentiment_adjusted_fair_value": 4369.75
     },
     {
       "ticker": "8306",
@@ -67,13 +67,13 @@
       "fcf_per_share": null,
       "ebitda_per_share": null,
       "net_debt_per_share": -3500.5606506081526,
-      "sentiment_index": 52.2,
+      "sentiment_index": 56.2,
       "sentiment_breakdown": {
-        "news": 65,
-        "macro": 33
+        "news": 57,
+        "macro": 55
       },
       "base_fair_value": 3040.0,
-      "sentiment_adjusted_fair_value": 3060.06
+      "sentiment_adjusted_fair_value": 3096.54
     },
     {
       "ticker": "9432",
@@ -85,13 +85,13 @@
       "fcf_per_share": 104.51727685120665,
       "ebitda_per_share": 42.351839171544626,
       "net_debt_per_share": 205.12579829059783,
-      "sentiment_index": 39.0,
+      "sentiment_index": 44.8,
       "sentiment_breakdown": {
-        "news": 43,
-        "macro": 33
+        "news": 38,
+        "macro": 55
       },
       "base_fair_value": 709.0,
-      "sentiment_adjusted_fair_value": 685.6
+      "sentiment_adjusted_fair_value": 697.94
     },
     {
       "ticker": "4502",
@@ -103,13 +103,13 @@
       "fcf_per_share": 426.5408038527069,
       "ebitda_per_share": 855.3776359432424,
       "net_debt_per_share": 3091.7320727938127,
-      "sentiment_index": 47.4,
+      "sentiment_index": 56.2,
       "sentiment_breakdown": {
         "news": 57,
-        "macro": 33
+        "macro": 55
       },
       "base_fair_value": 6726.22,
-      "sentiment_adjusted_fair_value": 6673.76
+      "sentiment_adjusted_fair_value": 6851.33
     },
     {
       "ticker": "6501",
@@ -121,13 +121,13 @@
       "fcf_per_share": 236.86413376843686,
       "ebitda_per_share": 415.33478186950055,
       "net_debt_per_share": -212.0346954104529,
-      "sentiment_index": 54.0,
+      "sentiment_index": 59.2,
       "sentiment_breakdown": {
-        "news": 68,
-        "macro": 33
+        "news": 62,
+        "macro": 55
       },
       "base_fair_value": 3735.17,
-      "sentiment_adjusted_fair_value": 3779.99
+      "sentiment_adjusted_fair_value": 3838.26
     },
     {
       "ticker": "8058",
@@ -139,13 +139,13 @@
       "fcf_per_share": 168.1639279260117,
       "ebitda_per_share": 269.29740154098766,
       "net_debt_per_share": 1382.8201624423898,
-      "sentiment_index": 33.0,
+      "sentiment_index": 55.0,
       "sentiment_breakdown": {
-        "news": 33,
-        "macro": 33
+        "news": 55,
+        "macro": 55
       },
       "base_fair_value": 2651.82,
-      "sentiment_adjusted_fair_value": 2516.58
+      "sentiment_adjusted_fair_value": 2691.6
     }
   ]
 }
