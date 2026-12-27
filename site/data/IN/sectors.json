@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-26 12:20 UTC",
+  "updated_at": "2026-12-27 12:35 UTC",
   "market": "IN",
   "index": "NIFTY 50",
-  "macro_theme": "Consumer demand signals dominate headlines",
-  "macro_score": 28,
-  "macro_explanation": "Broad-market headlines scored 28/100 by the model (bearish); this is the macro overlay.",
+  "macro_theme": "Rate-policy commentary dominates headlines",
+  "macro_score": 52,
+  "macro_explanation": "Broad-market headlines scored 52/100 by the model (balanced); this is the macro overlay.",
   "sectors": [
     {
       "name": "Consumer Discretionary",
-      "score": 54,
-      "label": "Neutral"
+      "score": 40,
+      "label": "Bearish"
     },
     {
       "name": "Consumer Staples",
-      "score": 41,
+      "score": 51,
       "label": "Neutral"
     },
     {
       "name": "Energy",
-      "score": 35,
-      "label": "Bearish"
+      "score": 51,
+      "label": "Neutral"
     },
     {
       "name": "Financials",
-      "score": 52,
+      "score": 51,
       "label": "Neutral"
     },
     {
       "name": "Healthcare",
-      "score": 48,
-      "label": "Neutral"
+      "score": 68,
+      "label": "Bullish"
     },
     {
       "name": "Technology",
-      "score": 36,
-      "label": "Bearish"
+      "score": 51,
+      "label": "Neutral"
     }
   ]
 }

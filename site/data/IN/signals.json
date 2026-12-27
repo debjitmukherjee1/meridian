@@ -1,42 +1,52 @@
 {
-  "updated_at": "2026-12-26 12:20 UTC",
+  "updated_at": "2026-12-27 12:35 UTC",
   "market": "IN",
-  "macro_theme": "Consumer demand signals dominate headlines",
+  "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
-      "read": "Neutral",
-      "score": 54,
-      "event_type": "demand_shock",
+      "read": "Bearish",
+      "score": 40,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Discretionary sector is experiencing heightened volatility driven by the automotive segment.",
+          "text": "Foreign investors\u2019 large-scale selling of Indian equities is dragging the Consumer Discretionary sector down.",
           "forecast": {
-            "low": 2.7,
-            "high": 5.9,
-            "direction": "+",
-            "text": "+2.7% to +5.9%"
+            "low": 2.4,
+            "high": 5.4,
+            "direction": "-",
+            "text": "-2.4% to -5.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Maruti Suzuki India\u2019s sell\u2011off following a 35,000\u2011unit risk event has pressured auto stocks.",
+          "text": "US Federal Reserve minutes are expected to influence market sentiment and could further weigh on discretionary spending stocks.",
           "forecast": {
-            "low": 2.7,
-            "high": 5.9,
-            "direction": "+",
-            "text": "+2.7% to +5.9%"
+            "low": 2.4,
+            "high": 5.4,
+            "direction": "-",
+            "text": "-2.4% to -5.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "The intensifying SUV battle set for 2027 is increasing competitive pressure and cost uncertainty for automakers.",
+          "text": "Oil price movements are cited as a key trigger for market activity, potentially affecting consumer discretionary companies reliant on fuel costs.",
           "forecast": {
-            "low": 2.7,
-            "high": 5.9,
-            "direction": "+",
-            "text": "+2.7% to +5.9%"
+            "low": 2.4,
+            "high": 5.4,
+            "direction": "-",
+            "text": "-2.4% to -5.4%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Auto sales data, a significant component of the sector, is highlighted as a week\u2011ahead number to monitor, indicating its potential impact on sector performance.",
+          "forecast": {
+            "low": 2.4,
+            "high": 5.4,
+            "direction": "-",
+            "text": "-2.4% to -5.4%"
           }
         }
       ]
@@ -44,65 +54,75 @@
     {
       "sector": "Consumer Staples",
       "read": "Neutral",
-      "score": 41,
-      "event_type": "demand_shock",
+      "score": 51,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Staples sector is bearish due to a broader market sell\u2011off reflected in the Nifty 50 decline.",
+          "text": "Fed rate\u2011hike fears are weighing on FMCG stocks, dragging the Consumer Staples sector down.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.9,
-            "direction": "-",
-            "text": "-1.2% to -2.9%"
+            "low": 1.0,
+            "high": 2.0,
+            "direction": "+",
+            "text": "+1.0% to +2.0%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Foreign investors are pulling out large sums from Indian equities, adding selling pressure to the market.",
+          "forecast": {
+            "low": 1.0,
+            "high": 2.0,
+            "direction": "+",
+            "text": "+1.0% to +2.0%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Oil price movements are cited as a key trigger for market activity, potentially affecting commodity\u2011linked consumer staples.",
+          "forecast": {
+            "low": 1.0,
+            "high": 2.0,
+            "direction": "+",
+            "text": "+1.0% to +2.0%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Bearish",
-      "score": 35,
-      "event_type": "demand_shock",
+      "read": "Neutral",
+      "score": 51,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Energy sector is experiencing a bearish trend primarily due to a demand shock that has reduced overall market confidence.",
+          "text": "Foreign investor outflows are weighing on the Energy sector, contributing to its mixed sentiment.",
           "forecast": {
-            "low": 3.2,
-            "high": 7.8,
-            "direction": "-",
-            "text": "-3.2% to -7.8%"
+            "low": 1.0,
+            "high": 2.5,
+            "direction": "+",
+            "text": "+1.0% to +2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "The broader market downturn, reflected in the Nifty and Sensex declines, has pressured energy stocks as investors pull back from cyclical sectors.",
+          "text": "Oil prices are a key trigger for the sector\u2019s performance.",
           "forecast": {
-            "low": 3.2,
-            "high": 7.8,
-            "direction": "-",
-            "text": "-3.2% to -7.8%"
+            "low": 1.0,
+            "high": 2.5,
+            "direction": "+",
+            "text": "+1.0% to +2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Resistance levels at key index points (e.g., 25,600 for Nifty) suggest limited upside, keeping energy shares under pressure.",
+          "text": "US Fed minutes and IIP data are influencing market expectations and volatility.",
           "forecast": {
-            "low": 3.2,
-            "high": 7.8,
-            "direction": "-",
-            "text": "-3.2% to -7.8%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Recent earnings reports, such as Reliance\u2019s Q2 results, have not provided a bullish catalyst for the sector, further dampening sentiment.",
-          "forecast": {
-            "low": 3.2,
-            "high": 7.8,
-            "direction": "-",
-            "text": "-3.2% to -7.8%"
+            "low": 1.0,
+            "high": 2.5,
+            "direction": "+",
+            "text": "+1.0% to +2.5%"
           }
         }
       ]
@@ -110,103 +130,113 @@
     {
       "sector": "Financials",
       "read": "Neutral",
-      "score": 52,
-      "event_type": "demand_shock",
+      "score": 51,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "RBI\u2019s new bad\u2011loan recovery route is the primary driver of the Financials sector\u2019s mixed sentiment.",
+          "text": "Foreign investor outflows of Rs\u202f1.06\u202flakh crore are weighing on the Financials sector.",
           "forecast": {
-            "low": 1.6,
-            "high": 3.6,
+            "low": 2.0,
+            "high": 5.1,
             "direction": "+",
-            "text": "+1.6% to +3.6%"
+            "text": "+2.0% to +5.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Nifty\u2019s recent downside reflects broader market worry, weighing on financial stocks.",
+          "text": "Oil price movements are cited as a key trigger for market activity this week.",
           "forecast": {
-            "low": 1.6,
-            "high": 3.6,
+            "low": 2.0,
+            "high": 5.1,
             "direction": "+",
-            "text": "+1.6% to +3.6%"
+            "text": "+2.0% to +5.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Mahindra Holidays\u2019 \u20b959.95 crore income\u2011tax demand adds pressure on the banking system\u2019s credit exposure.",
+          "text": "Industrial Production Index (IIP) data is highlighted as a potential driver of market sentiment.",
           "forecast": {
-            "low": 1.6,
-            "high": 3.6,
+            "low": 2.0,
+            "high": 5.1,
             "direction": "+",
-            "text": "+1.6% to +3.6%"
+            "text": "+2.0% to +5.1%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Recent large FII sell\u2011offs, including a Rs\u202f13,805 crore outflow, have already dragged major indices down.",
+          "forecast": {
+            "low": 2.0,
+            "high": 5.1,
+            "direction": "+",
+            "text": "+2.0% to +5.1%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Neutral",
-      "score": 48,
-      "event_type": "demand_shock",
+      "read": "Bullish",
+      "score": 68,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Demand shock event is the primary driver of the mixed sentiment in the Healthcare sector.",
+          "text": "The Healthcare sector is buoyed by a significant rally in Nifty Pharma stocks, which surged up to 163% in 2026.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.6,
-            "direction": "-",
-            "text": "-1.0% to -2.6%"
+            "low": 1.4,
+            "high": 3.4,
+            "direction": "+",
+            "text": "+1.4% to +3.4%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Bearish",
-      "score": 36,
-      "event_type": "demand_shock",
+      "read": "Neutral",
+      "score": 51,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "AI fears eroding the wealth of Indian IT billionaires are driving a demand shock in the Technology sector.",
+          "text": "Foreign investor outflows of Rs\u202f1.06\u202flakh\u202fcrore are weighing on the Technology sector.",
           "forecast": {
-            "low": 2.6,
-            "high": 5.8,
-            "direction": "-",
-            "text": "-2.6% to -5.8%"
+            "low": 2.5,
+            "high": 6.1,
+            "direction": "+",
+            "text": "+2.5% to +6.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "The Nifty index is facing further downside as experts point to a \u2018Wall of Worry\u2019 keeping it below 26,500 for two years.",
+          "text": "Oil price movements are a key trigger for Indian stock markets this week.",
           "forecast": {
-            "low": 2.6,
-            "high": 5.8,
-            "direction": "-",
-            "text": "-2.6% to -5.8%"
+            "low": 2.5,
+            "high": 6.1,
+            "direction": "+",
+            "text": "+2.5% to +6.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Resistance levels around 25,600 and 25,000 are tightening, adding pressure on technology stocks.",
+          "text": "US Federal Reserve minutes are expected to influence market sentiment.",
           "forecast": {
-            "low": 2.6,
-            "high": 5.8,
-            "direction": "-",
-            "text": "-2.6% to -5.8%"
+            "low": 2.5,
+            "high": 6.1,
+            "direction": "+",
+            "text": "+2.5% to +6.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Dividend\u2011stable stocks such as TCS remain attractive, but the broader tech sentiment remains bearish due to the AI\u2011related wealth erosion.",
+          "text": "Industrial Production Index (IIP) data is likely to be a significant driver of market activity.",
           "forecast": {
-            "low": 2.6,
-            "high": 5.8,
-            "direction": "-",
-            "text": "-2.6% to -5.8%"
+            "low": 2.5,
+            "high": 6.1,
+            "direction": "+",
+            "text": "+2.5% to +6.1%"
           }
         }
       ]

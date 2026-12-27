@@ -1,52 +1,52 @@
 {
-  "updated_at": "2026-12-26 12:20 UTC",
+  "updated_at": "2026-12-27 12:35 UTC",
   "market": "UK",
-  "macro_theme": "Rate-policy commentary dominates headlines",
+  "macro_theme": "Consumer demand signals dominate headlines",
   "signals": [
     {
       "sector": "Consumer Staples",
-      "read": "Bullish",
-      "score": 60,
-      "event_type": "rates",
+      "read": "Neutral",
+      "score": 59,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Staples sector is experiencing modest gains driven by stable U.S. inflation and a continued FTSE 100 rally.",
+          "text": "Unilever\u2019s exit from its food segment is expected to shift consumer spending toward other staples, boosting the Consumer Staples sector.",
           "forecast": {
             "low": 1.2,
-            "high": 2.4,
+            "high": 2.9,
             "direction": "+",
-            "text": "+1.2% to +2.4%"
+            "text": "+1.2% to +2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "FTSE 100 extends a six\u2011day rally with banks leading the move",
+          "text": "B&M\u2019s retail performance indicates increased footfall and higher sales volumes for staples.",
           "forecast": {
             "low": 1.2,
-            "high": 2.4,
+            "high": 2.9,
             "direction": "+",
-            "text": "+1.2% to +2.4%"
+            "text": "+1.2% to +2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "FTSE 100 gains 0.28% after steady U.S. inflation, though thin volume tempers breakout potential",
+          "text": "Standard Life\u2019s new dividend growth target signals growing investor confidence in the sector\u2019s long\u2011term earnings.",
           "forecast": {
             "low": 1.2,
-            "high": 2.4,
+            "high": 2.9,
             "direction": "+",
-            "text": "+1.2% to +2.4%"
+            "text": "+1.2% to +2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Tesco shares have shown resilience, with a 1\u2011year return that supports the sector\u2019s positive outlook",
+          "text": "Lloyds\u2019 strong share price and dividend forecast suggest broader market optimism that could lift consumer staples stocks.",
           "forecast": {
             "low": 1.2,
-            "high": 2.4,
+            "high": 2.9,
             "direction": "+",
-            "text": "+1.2% to +2.4%"
+            "text": "+1.2% to +2.9%"
           }
         }
       ]
@@ -54,85 +54,55 @@
     {
       "sector": "Energy",
       "read": "Neutral",
-      "score": 48,
-      "event_type": "rates",
+      "score": 55,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Sector sentiment is mixed due to the upcoming rates event.",
+          "text": "No discernible impact on the Energy sector can be inferred from the provided headlines.",
           "forecast": {
-            "low": 1.0,
-            "high": 2.6,
-            "direction": "-",
-            "text": "-1.0% to -2.6%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Uncertainty around the timing and magnitude of the rates change is weighing on investor confidence",
-          "forecast": {
-            "low": 1.0,
-            "high": 2.6,
-            "direction": "-",
-            "text": "-1.0% to -2.6%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Mixed reactions from investors are reflected in the sector\u2019s 48/100 sentiment score",
-          "forecast": {
-            "low": 1.0,
-            "high": 2.6,
-            "direction": "-",
-            "text": "-1.0% to -2.6%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The lack of clear direction from the rates event has prevented a decisive market move",
-          "forecast": {
-            "low": 1.0,
-            "high": 2.6,
-            "direction": "-",
-            "text": "-1.0% to -2.6%"
+            "low": 2.8,
+            "high": 6.6,
+            "direction": "+",
+            "text": "+2.8% to +6.6%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Bullish",
-      "score": 64,
-      "event_type": "rates",
+      "read": "Neutral",
+      "score": 59,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "The Financials sector is benefiting from a favorable rates environment, driving optimism across banking and related financial services.",
+          "text": "Branch closures by Barclays and Lloyds in January 2027 are expected to reduce operating costs and potentially improve profitability for the Financials sector.",
           "forecast": {
-            "low": 2.6,
-            "high": 6.4,
+            "low": 1.8,
+            "high": 4.1,
             "direction": "+",
-            "text": "+2.6% to +6.4%"
+            "text": "+1.8% to +4.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Banks are leading the FTSE 100 rally, indicating strong earnings prospects for the sector.",
+          "text": "Standard Life\u2019s new dividend growth target signals a focus on shareholder returns, boosting investor sentiment.",
           "forecast": {
-            "low": 2.6,
-            "high": 6.4,
+            "low": 1.8,
+            "high": 4.1,
             "direction": "+",
-            "text": "+2.6% to +6.4%"
+            "text": "+1.8% to +4.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Steady US inflation has helped support the sector\u2019s performance, though thin trading volume tempers breakout momentum.",
+          "text": "Barclays\u2019 low P/E of 7.9 suggests undervaluation, indicating potential upside for the sector.",
           "forecast": {
-            "low": 2.6,
-            "high": 6.4,
+            "low": 1.8,
+            "high": 4.1,
             "direction": "+",
-            "text": "+2.6% to +6.4%"
+            "text": "+1.8% to +4.1%"
           }
         }
       ]
@@ -140,12 +110,12 @@
     {
       "sector": "Healthcare",
       "read": "Neutral",
-      "score": 59,
-      "event_type": "rates",
+      "score": 58,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "The Healthcare sector\u2019s bullish sentiment is primarily driven by a favorable rates event.",
+          "text": "The Healthcare sector is poised for growth driven by significant R&D activity.",
           "forecast": {
             "low": 1.2,
             "high": 2.9,
@@ -155,7 +125,7 @@
         },
         {
           "role": "supporting",
-          "text": "AstraZeneca\u2019s Saphnelo trial success has shifted its investment narrative, boosting confidence in the sector.",
+          "text": "GSK\u2019s initiation of a global Phase III trial for a shingles vaccine with a heart risk study",
           "forecast": {
             "low": 1.2,
             "high": 2.9,
@@ -165,17 +135,7 @@
         },
         {
           "role": "supporting",
-          "text": "The comparison between GSK and AstraZeneca highlights potential upside for both, adding to sector optimism.",
-          "forecast": {
-            "low": 1.2,
-            "high": 2.9,
-            "direction": "+",
-            "text": "+1.2% to +2.9%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "FTSE 100\u2019s modest gains amid steady US inflation suggest a supportive macro backdrop for Healthcare stocks.",
+          "text": "AstraZeneca\u2019s acquisition of a T\u2011cell engager cancer license agreement",
           "forecast": {
             "low": 1.2,
             "high": 2.9,
@@ -188,95 +148,85 @@
     {
       "sector": "Materials",
       "read": "Bullish",
-      "score": 64,
-      "event_type": "rates",
+      "score": 66,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Higher interest rates are supporting the Materials sector.",
+          "text": "Gold prices are regaining upward momentum, boosting the materials sector.",
           "forecast": {
-            "low": 1.9,
-            "high": 4.5,
+            "low": 3.3,
+            "high": 7.3,
             "direction": "+",
-            "text": "+1.9% to +4.5%"
+            "text": "+3.3% to +7.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Steady US inflation data is keeping rates expectations in check, which benefits materials demand.",
+          "text": "Gold stocks are poised to benefit from the rebound, attracting investor interest.",
           "forecast": {
-            "low": 1.9,
-            "high": 4.5,
+            "low": 3.3,
+            "high": 7.3,
             "direction": "+",
-            "text": "+1.9% to +4.5%"
+            "text": "+3.3% to +7.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "The recent FTSE 100 rally led by banks indicates a broader market confidence that can lift materials stocks.",
+          "text": "Catalyst Metals (ASX:CYL) is actively running its gold operations, adding supply-side momentum.",
           "forecast": {
-            "low": 1.9,
-            "high": 4.5,
+            "low": 3.3,
+            "high": 7.3,
             "direction": "+",
-            "text": "+1.9% to +4.5%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The sector\u2019s exposure to infrastructure spending is likely to benefit from a stronger currency environment driven by rate hikes.",
-          "forecast": {
-            "low": 1.9,
-            "high": 4.5,
-            "direction": "+",
-            "text": "+1.9% to +4.5%"
+            "text": "+3.3% to +7.3%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Neutral",
-      "score": 54,
-      "event_type": "rates",
+      "read": "Bullish",
+      "score": 61,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Technology sector remains mixed as expectations of higher interest rates weigh on growth valuations.",
+          "text": "BT\u2019s shift from incumbent to challenger signals a renewed competitive push in the technology sector.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.5,
+            "low": 2.4,
+            "high": 5.5,
             "direction": "+",
-            "text": "+2.7% to +6.5%"
+            "text": "+2.4% to +5.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Rate-sensitive growth stocks face higher discount rates, dampening upside potential.",
+          "text": "BT\u2019s leadership acknowledges a strategic pivot, indicating potential for increased innovation and market share.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.5,
+            "low": 2.4,
+            "high": 5.5,
             "direction": "+",
-            "text": "+2.7% to +6.5%"
+            "text": "+2.4% to +5.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Investor focus on monetary policy shifts has increased volatility in tech equities.",
+          "text": "The announcement suggests a possible surge in demand for telecom and digital infrastructure services.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.5,
+            "low": 2.4,
+            "high": 5.5,
             "direction": "+",
-            "text": "+2.7% to +6.5%"
+            "text": "+2.4% to +5.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Market sentiment remains cautious amid uncertainty over the pace of rate hikes.",
+          "text": "It reflects a broader industry trend toward disruptive competition, reinforcing the bullish sentiment.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.5,
+            "low": 2.4,
+            "high": 5.5,
             "direction": "+",
-            "text": "+2.7% to +6.5%"
+            "text": "+2.4% to +5.5%"
           }
         }
       ]

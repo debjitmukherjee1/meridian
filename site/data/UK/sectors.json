@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-26 12:20 UTC",
+  "updated_at": "2026-12-27 12:35 UTC",
   "market": "UK",
   "index": "FTSE 100",
-  "macro_theme": "Rate-policy commentary dominates headlines",
-  "macro_score": 60,
-  "macro_explanation": "Broad-market headlines scored 60/100 by the model (bullish); this is the macro overlay.",
+  "macro_theme": "Consumer demand signals dominate headlines",
+  "macro_score": 63,
+  "macro_explanation": "Broad-market headlines scored 63/100 by the model (bullish); this is the macro overlay.",
   "sectors": [
     {
       "name": "Consumer Staples",
-      "score": 60,
-      "label": "Bullish"
-    },
-    {
-      "name": "Energy",
-      "score": 48,
-      "label": "Neutral"
-    },
-    {
-      "name": "Financials",
-      "score": 64,
-      "label": "Bullish"
-    },
-    {
-      "name": "Healthcare",
       "score": 59,
       "label": "Neutral"
     },
     {
+      "name": "Energy",
+      "score": 55,
+      "label": "Neutral"
+    },
+    {
+      "name": "Financials",
+      "score": 59,
+      "label": "Neutral"
+    },
+    {
+      "name": "Healthcare",
+      "score": 58,
+      "label": "Neutral"
+    },
+    {
       "name": "Materials",
-      "score": 64,
+      "score": 66,
       "label": "Bullish"
     },
     {
       "name": "Technology",
-      "score": 54,
-      "label": "Neutral"
+      "score": 61,
+      "label": "Bullish"
     }
   ]
 }
