@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 12:35 UTC",
+  "updated_at": "2026-12-28 15:28 UTC",
   "markets": {
     "IN": {
       "cpi": {
@@ -262,8 +262,8 @@
         "frequency": "daily",
         "unit": "INR",
         "source": "Frankfurter (ECB reference rates)",
-        "as_of": "2026-12-24",
-        "latest": 92.89,
+        "as_of": "2026-12-28",
+        "latest": 93.5,
         "series": [
           {
             "date": "2025-12-24",
@@ -1288,10 +1288,14 @@
           {
             "date": "2026-12-24",
             "value": 92.89
+          },
+          {
+            "date": "2026-12-28",
+            "value": 93.5
           }
         ]
       },
-      "narrative": "Inflation remains elevated at 6.09% year\u2011on\u2011year, while the economy is still expanding strongly at 8.08% in Q3 2026. Labor\u2011market slack is moderate with unemployment at 4.7% as of November 2026, and the RBI has tightened policy by raising the repo rate 25 basis points to 5.50% in early October 2026, moving to a calibrated tightening stance. The rupee trades around 92.89 per dollar as of late December 2026, reflecting the impact of these policy moves."
+      "narrative": "Inflation remains above the RBI\u2019s target, running at 6.09% YoY in October 2026, while growth is robust at 8.08% in Q3 2026. The labour market is tight, with unemployment at 4.7% in November 2026, and the RBI has tightened policy, raising the repo rate by 25 basis points to 5.50% in early October 2026, signalling a calibrated tightening stance. The currency is trading at 93.5 INR per USD as of 28 December 2026."
     },
     "US": {
       "cpi": {
@@ -1553,7 +1557,7 @@
         "frequency": "as announced",
         "unit": "%",
         "source": "FRED (DFEDTARL/DFEDTARU, FOMC target range midpoint)",
-        "as_of": "2026-12-26",
+        "as_of": "2026-12-28",
         "latest": 4.125,
         "series": [
           {
@@ -1793,7 +1797,7 @@
             "value": 3.875
           },
           {
-            "date": "2026-12-26",
+            "date": "2026-12-28",
             "value": 4.125
           }
         ],
@@ -1809,7 +1813,7 @@
         "series": [],
         "note": "USD is Meridian's reference currency for this comparison; no vs-USD series applies."
       },
-      "narrative": "Inflation is running at 3.68% in 2026, a modestly high but stable level. Real GDP grew 2.29% in 2026\u2011Q3, indicating solid growth momentum, while the labor market remains tight with unemployment at 4.0% in 2026. The Fed has raised the policy rate to a 4.00%\u20114.25% target range as of 2026\u201112\u201110, signalling a firm stance to keep inflation in check."
+      "narrative": "Inflation is running at 3.68% in 2026, a modestly elevated rate that has not yet returned to the 2% target. Real GDP grew 2.29% in 2026\u2011Q3, indicating solid but not booming growth, while the unemployment rate sits at 4.0% in 2026, showing a tight labor market with little slack. The Federal Reserve has raised the policy rate to a 4.00%\u20114.25% target range as of 2026\u201112\u201110, signalling a firm stance to keep inflation in check."
     },
     "UK": {
       "cpi": {
@@ -2088,8 +2092,8 @@
         "frequency": "daily",
         "unit": "USD",
         "source": "Frankfurter (ECB reference rates)",
-        "as_of": "2026-12-24",
-        "latest": 1.2775,
+        "as_of": "2026-12-28",
+        "latest": 1.2781,
         "series": [
           {
             "date": "2025-12-24",
@@ -3114,10 +3118,14 @@
           {
             "date": "2026-12-24",
             "value": 1.2775
+          },
+          {
+            "date": "2026-12-28",
+            "value": 1.2781
           }
         ]
       },
-      "narrative": "Inflation is running at 3.6% year\u2011on\u2011year, a modest decline from the 4.0% peak seen earlier this year, while real GDP grew 1.94% in Q3 2026, signalling moderate expansion. The labour market remains tight with unemployment at 4.6% as of August 2026, and the Bank of England has just raised the policy rate by 25 basis points to 4.00% at the meeting ending 4 November 2026, indicating a cautious tightening stance. The pound trades at 1.2775 USD per GBP as of 24 December 2026, reflecting the current policy environment."
+      "narrative": "Inflation remains modest at 3.6% in 2026, while real GDP grew 1.94% in 2026\u2011Q3, indicating a modest growth momentum. The labour market is tight with unemployment at 4.6% in 2026\u201108, suggesting limited slack. The Bank of England has raised the policy rate by 25 basis points to 4.0% at the meeting ending 2026\u201111\u201104, signalling a tightening stance as it moves toward a 4.25% target. The pound trades at 1.2781 USD per GBP as of 2026\u201112\u201128."
     },
     "JP": {
       "cpi": {
@@ -3312,7 +3320,7 @@
             "value": 1.25
           }
         ],
-        "note": "Manual, as of 2026-10-30 \u2014 FRED fetch failed (FRED IRSTCB01JPM156N latest observation is 1122d old (2023-12-01) -- treating as stale). Policy rate raised to 1.25% on 2026-09-18; held 8-1 on 2026-10-30. Next meeting 17-18 Dec 2026.",
+        "note": "Manual, as of 2026-10-30 \u2014 FRED fetch failed (FRED IRSTCB01JPM156N latest observation is 1123d old (2023-12-01) -- treating as stale). Policy rate raised to 1.25% on 2026-09-18; held 8-1 on 2026-10-30. Next meeting 17-18 Dec 2026.",
         "last_move": "Policy rate raised to 1.25% on 2026-09-18; held 8-1 on 2026-10-30. Next meeting 17-18 Dec 2026."
       },
       "fx": {
@@ -3320,8 +3328,8 @@
         "frequency": "daily",
         "unit": "JPY",
         "source": "Frankfurter (ECB reference rates)",
-        "as_of": "2026-12-24",
-        "latest": 161.95,
+        "as_of": "2026-12-28",
+        "latest": 162.57,
         "series": [
           {
             "date": "2025-12-24",
@@ -4346,10 +4354,14 @@
           {
             "date": "2026-12-24",
             "value": 161.95
+          },
+          {
+            "date": "2026-12-28",
+            "value": 162.57
           }
         ]
       },
-      "narrative": "Inflation is running at 3.17% in 2025, indicating a moderate upward trend. Real GDP grew 1.11% in 2026\u2011Q3, showing modest growth momentum, while the labor market remains tight with unemployment at 2.4% as of October 2026. The central bank has raised the policy rate to 1.25% on 2026\u201109\u201118 and held it on 2026\u201110\u201130, signalling a cautious stance as the yen trades around 161.95 per dollar."
+      "narrative": "Inflation is running at 3.17% in 2025, indicating a moderate but persistent price rise. Real GDP grew 1.11% in 2026\u2011Q3, showing modest expansion, while the labor market remains tight with unemployment at 2.4% as of October 2026. The central bank has raised the policy rate to 1.25% on 2026\u201109\u201118 and held it at that level on 2026\u201110\u201130, signalling a cautious stance as the yen trades around 162.57 per dollar."
     }
   }
 }

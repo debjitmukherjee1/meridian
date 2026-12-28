@@ -1,52 +1,32 @@
 {
-  "updated_at": "2026-12-27 12:35 UTC",
+  "updated_at": "2026-12-28 15:28 UTC",
   "market": "US",
-  "macro_theme": "Rate-policy commentary dominates headlines",
+  "macro_theme": "Consumer demand signals dominate headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
       "read": "Neutral",
-      "score": 50,
-      "event_type": "rates",
+      "score": 53,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Consumer Discretionary sentiment remains flat as mixed signals from retail growth and infrastructure investment offset each other.",
+          "text": "Retail sales growth in the third quarter of 2026 is boosting the Consumer Discretionary sector.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.5,
+            "low": 2.7,
+            "high": 5.8,
             "direction": "+",
-            "text": "+2.0% to +4.5%"
+            "text": "+2.7% to +5.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "Amazon\u2019s AWS growth targets 40% expansion, boosting tech\u2011enabled retail services",
+          "text": "Kewanee retail sales climb 7.6% in third quarter of 2026",
           "forecast": {
-            "low": 2.0,
-            "high": 4.5,
+            "low": 2.7,
+            "high": 5.8,
             "direction": "+",
-            "text": "+2.0% to +4.5%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Chongqing\u2019s multi\u2011level shopping and leisure spaces signal domestic retail investment",
-          "forecast": {
-            "low": 2.0,
-            "high": 4.5,
-            "direction": "+",
-            "text": "+2.0% to +4.5%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "High S&P\u202f500 Shiller P/E suggests broader market valuation pressure on discretionary stocks",
-          "forecast": {
-            "low": 2.0,
-            "high": 4.5,
-            "direction": "+",
-            "text": "+2.0% to +4.5%"
+            "text": "+2.7% to +5.8%"
           }
         }
       ]
@@ -54,37 +34,37 @@
     {
       "sector": "Consumer Staples",
       "read": "Neutral",
-      "score": 54,
-      "event_type": "rates",
+      "score": 55,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Coca\u2011Cola\u2019s 64\u2011year dividend streak and recent share pullback are driving mixed sentiment in the Consumer Staples sector.",
+          "text": "Geopolitical uncertainty from U.S. strikes on Cuba has spurred a demand shock, boosting consumer staples as households seek stable, essential goods.",
           "forecast": {
             "low": 1.1,
-            "high": 2.2,
+            "high": 2.8,
             "direction": "+",
-            "text": "+1.1% to +2.2%"
+            "text": "+1.1% to +2.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "Coca\u2011Cola shares fell 6% from their peak as the dividend streak reached 64 years.",
+          "text": "Consumer confidence has risen amid market volatility, driving higher spending on staples.",
           "forecast": {
             "low": 1.1,
-            "high": 2.2,
+            "high": 2.8,
             "direction": "+",
-            "text": "+1.1% to +2.2%"
+            "text": "+1.1% to +2.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "Coca\u2011Cola shares had risen about 35% earlier in the year, adding to the sector\u2019s volatility.",
+          "text": "Stable pricing and supply chain resilience in the sector have helped maintain demand despite broader market pullbacks.",
           "forecast": {
             "low": 1.1,
-            "high": 2.2,
+            "high": 2.8,
             "direction": "+",
-            "text": "+1.1% to +2.2%"
+            "text": "+1.1% to +2.8%"
           }
         }
       ]
@@ -92,37 +72,37 @@
     {
       "sector": "Energy",
       "read": "Neutral",
-      "score": 54,
-      "event_type": "rates",
+      "score": 45,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Oil prices are expected to stay elevated over the next three months, weighing on the Energy sector\u2019s outlook amid a rates event.",
+          "text": "Energy sector bearish due to a demand shock triggered by Middle East conflicts that have spurred oil price volatility.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.7,
-            "direction": "+",
-            "text": "+1.1% to +2.7%"
+            "low": 2.8,
+            "high": 6.6,
+            "direction": "-",
+            "text": "-2.8% to -6.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "The upcoming rates event is likely to influence energy demand and pricing dynamics.",
+          "text": "Oil prices have reacted sharply to recent Middle East conflicts, dampening demand expectations for the sector.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.7,
-            "direction": "+",
-            "text": "+1.1% to +2.7%"
+            "low": 2.8,
+            "high": 6.6,
+            "direction": "-",
+            "text": "-2.8% to -6.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Oil price forecasts indicate sustained elevation, adding pressure on sector earnings.",
+          "text": "Kuwaiti Foreign Minister\u2019s meeting with the OPEC Secretary\u2011General signals potential supply\u2011side deliberations that could further constrain the market.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.7,
-            "direction": "+",
-            "text": "+1.1% to +2.7%"
+            "low": 2.8,
+            "high": 6.6,
+            "direction": "-",
+            "text": "-2.8% to -6.6%"
           }
         }
       ]
@@ -130,93 +110,133 @@
     {
       "sector": "Financials",
       "read": "Neutral",
-      "score": 53,
-      "event_type": "rates",
+      "score": 44,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "No clear impact on the Financials sector can be inferred from the provided headlines.",
+          "text": "Demand shock from geopolitical tensions and export curbs is weighing on the Financials sector.",
           "forecast": {
-            "low": 2.1,
-            "high": 5.3,
-            "direction": "+",
-            "text": "+2.1% to +5.3%"
+            "low": 1.7,
+            "high": 3.9,
+            "direction": "-",
+            "text": "-1.7% to -3.9%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "US strikes on Cuba triggered a market selloff, dampening investor confidence.",
+          "forecast": {
+            "low": 1.7,
+            "high": 3.9,
+            "direction": "-",
+            "text": "-1.7% to -3.9%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Chip export curbs are reducing demand for technology products, indirectly affecting financial services tied to tech investments.",
+          "forecast": {
+            "low": 1.7,
+            "high": 3.9,
+            "direction": "-",
+            "text": "-1.7% to -3.9%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Bullish",
-      "score": 61,
-      "event_type": "rates",
+      "read": "Neutral",
+      "score": 57,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Nifty Pharma stocks rallied up to 163% in 2026.",
+          "text": "AI\u2011driven drug discovery is spurring a demand shock that is boosting the healthcare sector",
           "forecast": {
-            "low": 1.2,
-            "high": 3.0,
+            "low": 1.1,
+            "high": 2.9,
             "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "text": "+1.1% to +2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "High\u2011dose rally driven by Laurus Labs, Gland Pharma and six other Nifty Pharma names",
+          "text": "The unsolicited takeover bid for Surgery Partners by UnitedHealth Group signals increased consolidation activity in the sector",
           "forecast": {
-            "low": 1.2,
-            "high": 3.0,
+            "low": 1.1,
+            "high": 2.9,
             "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "text": "+1.1% to +2.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "The rally reflects broader optimism in the Indian pharmaceutical sector amid favorable regulatory and market conditions",
+          "text": "Pharma stocks such as Laurus Labs, Sai Life Sciences and Divi\u2019s Laboratories have rallied, reflecting broader sector gains",
           "forecast": {
-            "low": 1.2,
-            "high": 3.0,
+            "low": 1.1,
+            "high": 2.9,
             "direction": "+",
-            "text": "+1.2% to +3.0%"
+            "text": "+1.1% to +2.9%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The AI drug discovery headline indicates a new market opening that is likely to sustain the bullish sentiment",
+          "forecast": {
+            "low": 1.1,
+            "high": 2.9,
+            "direction": "+",
+            "text": "+1.1% to +2.9%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Neutral",
-      "score": 48,
-      "event_type": "rates",
+      "read": "Bearish",
+      "score": 32,
+      "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "The Technology sector is being weighed down by a rates event, dampening investor enthusiasm.",
+          "text": "U.S. strikes on Cuba and the implementation of AI chip export limits to China have weighed heavily on technology stocks, driving a sector-wide decline.",
           "forecast": {
-            "low": 2.6,
-            "high": 6.2,
+            "low": 2.7,
+            "high": 6.1,
             "direction": "-",
-            "text": "-2.6% to -6.2%"
+            "text": "-2.7% to -6.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Nvidia\u2019s forecast of a first losing year since 2022, projecting $190 per share by 2029, signals potential earnings pressure for the sector.",
+          "text": "Chip export curbs to China, enacted under the Trump administration, have reduced demand for U.S. semiconductor exports.",
           "forecast": {
-            "low": 2.6,
-            "high": 6.2,
+            "low": 2.7,
+            "high": 6.1,
             "direction": "-",
-            "text": "-2.6% to -6.2%"
+            "text": "-2.7% to -6.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "The S&P 500\u2019s Shiller P/E nearing 37, a level only seen six times since 1871, reflects broader market valuation concerns that affect tech stocks.",
+          "text": "The U.S. military strikes on Cuba have heightened geopolitical tensions, prompting a broader pullback in large technology firms.",
           "forecast": {
-            "low": 2.6,
-            "high": 6.2,
+            "low": 2.7,
+            "high": 6.1,
             "direction": "-",
-            "text": "-2.6% to -6.2%"
+            "text": "-2.7% to -6.1%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The combination of export restrictions and geopolitical uncertainty has led to a significant sell\u2011off in chip and big\u2011tech shares.",
+          "forecast": {
+            "low": 2.7,
+            "high": 6.1,
+            "direction": "-",
+            "text": "-2.7% to -6.1%"
           }
         }
       ]

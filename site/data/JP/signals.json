@@ -1,192 +1,242 @@
 {
-  "updated_at": "2026-12-27 12:35 UTC",
+  "updated_at": "2026-12-28 15:28 UTC",
   "market": "JP",
-  "macro_theme": "Rate-policy commentary dominates headlines",
+  "macro_theme": "Regulatory scrutiny dominates today's headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
-      "read": "Bullish",
-      "score": 63,
-      "event_type": "rates",
+      "read": "Neutral",
+      "score": 53,
+      "event_type": "regulatory",
       "drivers": [
         {
           "role": "main",
-          "text": "Japanese automakers\u2019 increased sourcing of overseas-built cars from India is boosting the Consumer Discretionary sector.",
+          "text": "Regulatory concerns over the U.S. AI chip rule are weighing on the Consumer Discretionary sector, particularly impacting automotive and technology-related stocks.",
           "forecast": {
-            "low": 2.5,
-            "high": 5.7,
+            "low": 1.1,
+            "high": 3.2,
             "direction": "+",
-            "text": "+2.5% to +5.7%"
+            "text": "+1.1% to +3.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "SMBC\u2019s planned acquisition of India\u2019s Yes Bank signals strengthening of financial markets, supporting investment in consumer discretionary assets.",
+          "text": "U.S. AI chip rule worries are driving a decline in Japanese and other Asian consumer discretionary shares.",
           "forecast": {
-            "low": 2.5,
-            "high": 5.7,
+            "low": 1.1,
+            "high": 3.2,
             "direction": "+",
-            "text": "+2.5% to +5.7%"
+            "text": "+1.1% to +3.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japan\u2019s automakers rolling out AI\u2011powered driving systems is likely to spur demand for higher\u2011end vehicles and related services.",
+          "text": "The sector\u2019s exposure to chip supply chain disruptions is heightened by the regulatory uncertainty.",
           "forecast": {
-            "low": 2.5,
-            "high": 5.7,
+            "low": 1.1,
+            "high": 3.2,
             "direction": "+",
-            "text": "+2.5% to +5.7%"
+            "text": "+1.1% to +3.2%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The broader market reaction to the regulatory event is reflected in the dip of consumer discretionary indices across Asia.",
+          "forecast": {
+            "low": 1.1,
+            "high": 3.2,
+            "direction": "+",
+            "text": "+1.1% to +3.2%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Neutral",
-      "score": 58,
-      "event_type": "rates",
+      "read": "Bearish",
+      "score": 29,
+      "event_type": "regulatory",
       "drivers": [
         {
           "role": "main",
-          "text": "The Energy sector\u2019s bullish sentiment is primarily driven by the upcoming rates event.",
+          "text": "No direct impact on the Energy sector identified from the provided headlines.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.9,
-            "direction": "+",
-            "text": "+1.2% to +2.9%"
+            "low": 2.1,
+            "high": 5.7,
+            "direction": "-",
+            "text": "-2.1% to -5.7%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Bullish",
-      "score": 62,
-      "event_type": "rates",
+      "read": "Neutral",
+      "score": 49,
+      "event_type": "regulatory",
       "drivers": [
         {
           "role": "main",
-          "text": "The recent reset of interest rates is the primary driver lifting the Financials sector.",
+          "text": "US AI chip regulation concerns are weighing on the Financials sector, particularly through banks\u2019 exposure to foreign chip-related activities.",
           "forecast": {
-            "low": 2.5,
-            "high": 6.2,
-            "direction": "+",
-            "text": "+2.5% to +6.2%"
+            "low": 1.5,
+            "high": 4.6,
+            "direction": "-",
+            "text": "-1.5% to -4.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japanese banks, including SMBC, are attracting attention as they pursue a major acquisition of India\u2019s Yes Bank, signaling cross\u2011border expansion potential.",
+          "text": "SMFG\u2019s consideration to raise its stake in Yes Bank may be impacted by heightened regulatory scrutiny on cross-border banking and technology investments.",
           "forecast": {
-            "low": 2.5,
-            "high": 6.2,
-            "direction": "+",
-            "text": "+2.5% to +6.2%"
+            "low": 1.5,
+            "high": 4.6,
+            "direction": "-",
+            "text": "-1.5% to -4.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Retail investors are closely monitoring Japanese bank stocks in the wake of the rates reset, indicating heightened market interest.",
+          "text": "Yes Bank\u2019s share price movement reflects market reaction to SMFG\u2019s stake\u2011raising plans, indicating sensitivity to regulatory developments.",
           "forecast": {
-            "low": 2.5,
-            "high": 6.2,
-            "direction": "+",
-            "text": "+2.5% to +6.2%"
+            "low": 1.5,
+            "high": 4.6,
+            "direction": "-",
+            "text": "-1.5% to -4.6%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The broader dip in Asian stocks driven by chip worries signals a market environment where regulatory uncertainty is affecting financial institutions\u2019 risk profiles.",
+          "forecast": {
+            "low": 1.5,
+            "high": 4.6,
+            "direction": "-",
+            "text": "-1.5% to -4.6%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Bullish",
-      "score": 62,
-      "event_type": "rates",
+      "read": "Neutral",
+      "score": 48,
+      "event_type": "regulatory",
       "drivers": [
         {
           "role": "main",
-          "text": "No significant impact on the healthcare sector is evident from the provided headlines.",
+          "text": "Japanese drugmakers\u2019 joint effort to address cybersecurity threats in pharma R&D signals heightened focus on data protection within the healthcare sector.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.1,
-            "direction": "+",
-            "text": "+1.2% to +3.1%"
+            "low": 2.1,
+            "high": 5.2,
+            "direction": "-",
+            "text": "-2.1% to -5.2%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The collaboration indicates growing regulatory and industry pressure to safeguard sensitive research data.",
+          "forecast": {
+            "low": 2.1,
+            "high": 5.2,
+            "direction": "-",
+            "text": "-2.1% to -5.2%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "It may lead to increased investment in secure IT infrastructure and compliance measures.",
+          "forecast": {
+            "low": 2.1,
+            "high": 5.2,
+            "direction": "-",
+            "text": "-2.1% to -5.2%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The initiative could delay or reshape R&D timelines as companies integrate new security protocols.",
+          "forecast": {
+            "low": 2.1,
+            "high": 5.2,
+            "direction": "-",
+            "text": "-2.1% to -5.2%"
           }
         }
       ]
     },
     {
       "sector": "Industrials",
-      "read": "Bullish",
-      "score": 69,
-      "event_type": "rates",
+      "read": "Neutral",
+      "score": 46,
+      "event_type": "regulatory",
       "drivers": [
         {
           "role": "main",
-          "text": "The Industrials sector is being buoyed by a surge in defense procurement, driven by Japan\u2019s new \u00a566.3\u202ftrillion five\u2011year defense plan.",
+          "text": "US AI chip regulation concerns are weighing on the Industrials sector, particularly Japanese industrial stocks.",
           "forecast": {
-            "low": 2.1,
-            "high": 4.8,
-            "direction": "+",
-            "text": "+2.1% to +4.8%"
+            "low": 1.1,
+            "high": 3.2,
+            "direction": "-",
+            "text": "-1.1% to -3.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Mitsubishi Heavy Industries and Kawasaki Heavy Industries are securing contracts to build a new shipbuilding facility in Japan, adding to industrial output.",
+          "text": "Chip worries are driving a broader sell\u2011off in Asian industrial shares, including a 3% slump in SK Hynix and Kioxia.",
           "forecast": {
-            "low": 2.1,
-            "high": 4.8,
-            "direction": "+",
-            "text": "+2.1% to +4.8%"
+            "low": 1.1,
+            "high": 3.2,
+            "direction": "-",
+            "text": "-1.1% to -3.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "The adoption of the defense plan has already lifted shares of major defense contractors, signaling continued investment in military infrastructure.",
+          "text": "The strengthening dollar, spurred by the US attack on Cuba, is adding pressure on export\u2011heavy industrial firms.",
           "forecast": {
-            "low": 2.1,
-            "high": 4.8,
-            "direction": "+",
-            "text": "+2.1% to +4.8%"
+            "low": 1.1,
+            "high": 3.2,
+            "direction": "-",
+            "text": "-1.1% to -3.2%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Neutral",
-      "score": 48,
-      "event_type": "rates",
+      "read": "Bearish",
+      "score": 28,
+      "event_type": "regulatory",
       "drivers": [
         {
           "role": "main",
-          "text": "SoftBank\u2019s decision to postpone the SB Energy IPO amid its $500\u202fbillion Ohio investment has dampened sentiment in the technology sector.",
+          "text": "US AI chip regulation concerns are weighing on the Technology sector.",
           "forecast": {
-            "low": 2.6,
-            "high": 6.2,
+            "low": 2.9,
+            "high": 7.2,
             "direction": "-",
-            "text": "-2.6% to -6.2%"
+            "text": "-2.9% to -7.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "SMBC\u2019s planned $8\u202fbillion acquisition of India\u2019s Yes Bank signals cross\u2011border banking activity that could influence tech\u2011related financial services.",
+          "text": "US bill to curb China's chip access is casting a shadow over the sector",
           "forecast": {
-            "low": 2.6,
-            "high": 6.2,
+            "low": 2.9,
+            "high": 7.2,
             "direction": "-",
-            "text": "-2.6% to -6.2%"
+            "text": "-2.9% to -7.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "The mixed outlook reflects the broader impact of a rates event on technology valuations.",
+          "text": "Tokyo Electron faces export risk as US law nears",
           "forecast": {
-            "low": 2.6,
-            "high": 6.2,
+            "low": 2.9,
+            "high": 7.2,
             "direction": "-",
-            "text": "-2.6% to -6.2%"
+            "text": "-2.9% to -7.2%"
           }
         }
       ]
