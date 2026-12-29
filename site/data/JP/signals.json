@@ -1,242 +1,242 @@
 {
-  "updated_at": "2026-12-28 15:28 UTC",
+  "updated_at": "2026-12-29 14:28 UTC",
   "market": "JP",
   "macro_theme": "Regulatory scrutiny dominates today's headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
-      "read": "Neutral",
-      "score": 53,
+      "read": "Bullish",
+      "score": 61,
       "event_type": "regulatory",
       "drivers": [
         {
           "role": "main",
-          "text": "Regulatory concerns over the U.S. AI chip rule are weighing on the Consumer Discretionary sector, particularly impacting automotive and technology-related stocks.",
+          "text": "Buybacks in semiconductor equipment stocks are driving a bullish sentiment in the Consumer Discretionary sector.",
           "forecast": {
-            "low": 1.1,
-            "high": 3.2,
+            "low": 1.2,
+            "high": 3.7,
             "direction": "+",
-            "text": "+1.1% to +3.2%"
+            "text": "+1.2% to +3.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "U.S. AI chip rule worries are driving a decline in Japanese and other Asian consumer discretionary shares.",
+          "text": "Nikkei rebounds after 3 days, up 808 yen, with buybacks in Advantest and Tokyo Electron adding 303 yen each.",
           "forecast": {
-            "low": 1.1,
-            "high": 3.2,
+            "low": 1.2,
+            "high": 3.7,
             "direction": "+",
-            "text": "+1.1% to +3.2%"
+            "text": "+1.2% to +3.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "The sector\u2019s exposure to chip supply chain disruptions is heightened by the regulatory uncertainty.",
+          "text": "Chip stocks in Japan and Taiwan are rebounding, pushing the Nikkei higher and supporting broader consumer discretionary exposure.",
           "forecast": {
-            "low": 1.1,
-            "high": 3.2,
+            "low": 1.2,
+            "high": 3.7,
             "direction": "+",
-            "text": "+1.1% to +3.2%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The broader market reaction to the regulatory event is reflected in the dip of consumer discretionary indices across Asia.",
-          "forecast": {
-            "low": 1.1,
-            "high": 3.2,
-            "direction": "+",
-            "text": "+1.1% to +3.2%"
+            "text": "+1.2% to +3.7%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Bearish",
-      "score": 29,
+      "read": "Bullish",
+      "score": 61,
       "event_type": "regulatory",
       "drivers": [
         {
           "role": "main",
-          "text": "No direct impact on the Energy sector identified from the provided headlines.",
+          "text": "Regulatory changes have spurred significant buybacks in semiconductor equipment stocks, lifting the Energy sector\u2019s outlook.",
           "forecast": {
-            "low": 2.1,
-            "high": 5.7,
-            "direction": "-",
-            "text": "-2.1% to -5.7%"
+            "low": 1.8,
+            "high": 4.9,
+            "direction": "+",
+            "text": "+1.8% to +4.9%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Chip stocks rebounded, driving broader market gains.",
+          "forecast": {
+            "low": 1.8,
+            "high": 4.9,
+            "direction": "+",
+            "text": "+1.8% to +4.9%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Buybacks in key semiconductor equipment firms such as Advantest and Tokyo Electron added to the rally.",
+          "forecast": {
+            "low": 1.8,
+            "high": 4.9,
+            "direction": "+",
+            "text": "+1.8% to +4.9%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The Nikkei\u2019s rebound after three days reflects broader confidence in technology-driven growth.",
+          "forecast": {
+            "low": 1.8,
+            "high": 4.9,
+            "direction": "+",
+            "text": "+1.8% to +4.9%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Neutral",
-      "score": 49,
+      "read": "Bullish",
+      "score": 63,
       "event_type": "regulatory",
       "drivers": [
         {
           "role": "main",
-          "text": "US AI chip regulation concerns are weighing on the Financials sector, particularly through banks\u2019 exposure to foreign chip-related activities.",
+          "text": "Regulatory changes boosting the semiconductor sector are driving the Financials sector bullish.",
           "forecast": {
-            "low": 1.5,
-            "high": 4.6,
-            "direction": "-",
-            "text": "-1.5% to -4.6%"
+            "low": 1.9,
+            "high": 5.7,
+            "direction": "+",
+            "text": "+1.9% to +5.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "SMFG\u2019s consideration to raise its stake in Yes Bank may be impacted by heightened regulatory scrutiny on cross-border banking and technology investments.",
+          "text": "Chip stocks rebound in Japan and Asia, lifting related financial services exposure.",
           "forecast": {
-            "low": 1.5,
-            "high": 4.6,
-            "direction": "-",
-            "text": "-1.5% to -4.6%"
+            "low": 1.9,
+            "high": 5.7,
+            "direction": "+",
+            "text": "+1.9% to +5.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "Yes Bank\u2019s share price movement reflects market reaction to SMFG\u2019s stake\u2011raising plans, indicating sensitivity to regulatory developments.",
+          "text": "Buybacks in semiconductor equipment stocks such as Advantest and Tokyo Electron add to market optimism.",
           "forecast": {
-            "low": 1.5,
-            "high": 4.6,
-            "direction": "-",
-            "text": "-1.5% to -4.6%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The broader dip in Asian stocks driven by chip worries signals a market environment where regulatory uncertainty is affecting financial institutions\u2019 risk profiles.",
-          "forecast": {
-            "low": 1.5,
-            "high": 4.6,
-            "direction": "-",
-            "text": "-1.5% to -4.6%"
+            "low": 1.9,
+            "high": 5.7,
+            "direction": "+",
+            "text": "+1.9% to +5.7%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Neutral",
-      "score": 48,
+      "read": "Bullish",
+      "score": 61,
       "event_type": "regulatory",
       "drivers": [
         {
           "role": "main",
-          "text": "Japanese drugmakers\u2019 joint effort to address cybersecurity threats in pharma R&D signals heightened focus on data protection within the healthcare sector.",
+          "text": "Eight Japanese drugmakers\u2019 collaboration to address cybersecurity threats is the primary driver behind the Healthcare sector\u2019s bullish sentiment.",
           "forecast": {
-            "low": 2.1,
-            "high": 5.2,
-            "direction": "-",
-            "text": "-2.1% to -5.2%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The collaboration indicates growing regulatory and industry pressure to safeguard sensitive research data.",
-          "forecast": {
-            "low": 2.1,
-            "high": 5.2,
-            "direction": "-",
-            "text": "-2.1% to -5.2%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "It may lead to increased investment in secure IT infrastructure and compliance measures.",
-          "forecast": {
-            "low": 2.1,
-            "high": 5.2,
-            "direction": "-",
-            "text": "-2.1% to -5.2%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The initiative could delay or reshape R&D timelines as companies integrate new security protocols.",
-          "forecast": {
-            "low": 2.1,
-            "high": 5.2,
-            "direction": "-",
-            "text": "-2.1% to -5.2%"
+            "low": 2.4,
+            "high": 6.1,
+            "direction": "+",
+            "text": "+2.4% to +6.1%"
           }
         }
       ]
     },
     {
       "sector": "Industrials",
-      "read": "Neutral",
-      "score": 46,
+      "read": "Bullish",
+      "score": 61,
       "event_type": "regulatory",
       "drivers": [
         {
           "role": "main",
-          "text": "US AI chip regulation concerns are weighing on the Industrials sector, particularly Japanese industrial stocks.",
+          "text": "Buybacks in semiconductor equipment stocks are driving a rebound in the Industrials sector.",
           "forecast": {
-            "low": 1.1,
-            "high": 3.2,
-            "direction": "-",
-            "text": "-1.1% to -3.2%"
+            "low": 1.2,
+            "high": 3.7,
+            "direction": "+",
+            "text": "+1.2% to +3.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "Chip worries are driving a broader sell\u2011off in Asian industrial shares, including a 3% slump in SK Hynix and Kioxia.",
+          "text": "Nikkei\u2019s rebound is largely supported by significant buybacks in key semiconductor equipment names such as Advantest and Tokyo Electron.",
           "forecast": {
-            "low": 1.1,
-            "high": 3.2,
-            "direction": "-",
-            "text": "-1.1% to -3.2%"
+            "low": 1.2,
+            "high": 3.7,
+            "direction": "+",
+            "text": "+1.2% to +3.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "The strengthening dollar, spurred by the US attack on Cuba, is adding pressure on export\u2011heavy industrial firms.",
+          "text": "Chip stocks across Asia, including Nikkei and Taiex, have surged, reflecting renewed investor confidence in the sector.",
           "forecast": {
-            "low": 1.1,
-            "high": 3.2,
-            "direction": "-",
-            "text": "-1.1% to -3.2%"
+            "low": 1.2,
+            "high": 3.7,
+            "direction": "+",
+            "text": "+1.2% to +3.7%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The announcement of Mitsubishi Heavy Industries\u2019 new shipbuilding facility signals continued investment in industrial infrastructure, adding to the bullish sentiment.",
+          "forecast": {
+            "low": 1.2,
+            "high": 3.7,
+            "direction": "+",
+            "text": "+1.2% to +3.7%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Bearish",
-      "score": 28,
+      "read": "Neutral",
+      "score": 52,
       "event_type": "regulatory",
       "drivers": [
         {
           "role": "main",
-          "text": "US AI chip regulation concerns are weighing on the Technology sector.",
+          "text": "The Technology sector is buoyed by a rebound in Asian chip stocks, lifting the Nikkei and supporting broader tech shares.",
           "forecast": {
-            "low": 2.9,
-            "high": 7.2,
-            "direction": "-",
-            "text": "-2.9% to -7.2%"
+            "low": 2.1,
+            "high": 5.2,
+            "direction": "+",
+            "text": "+2.1% to +5.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "US bill to curb China's chip access is casting a shadow over the sector",
+          "text": "Buybacks in semiconductor equipment stocks such as Advantest and Tokyo Electron are adding upward pressure.",
           "forecast": {
-            "low": 2.9,
-            "high": 7.2,
-            "direction": "-",
-            "text": "-2.9% to -7.2%"
+            "low": 2.1,
+            "high": 5.2,
+            "direction": "+",
+            "text": "+2.1% to +5.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Tokyo Electron faces export risk as US law nears",
+          "text": "The Nikkei\u2019s rise is partly driven by tech shares following the upward trend of U.S. chip stocks.",
           "forecast": {
-            "low": 2.9,
-            "high": 7.2,
-            "direction": "-",
-            "text": "-2.9% to -7.2%"
+            "low": 2.1,
+            "high": 5.2,
+            "direction": "+",
+            "text": "+2.1% to +5.2%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Asian chip stocks rebounded, with the Taiex and Nikkei both posting gains of 2.4% and 1.4% respectively.",
+          "forecast": {
+            "low": 2.1,
+            "high": 5.2,
+            "direction": "+",
+            "text": "+2.1% to +5.2%"
           }
         }
       ]

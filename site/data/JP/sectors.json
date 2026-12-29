@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-28 15:28 UTC",
+  "updated_at": "2026-12-29 14:28 UTC",
   "market": "JP",
   "index": "Nikkei 225",
   "macro_theme": "Regulatory scrutiny dominates today's headlines",
-  "macro_score": 29,
-  "macro_explanation": "Broad-market headlines scored 29/100 by the model (bearish); this is the macro overlay.",
+  "macro_score": 62,
+  "macro_explanation": "Broad-market headlines scored 62/100 by the model (bullish); this is the macro overlay.",
   "sectors": [
     {
       "name": "Consumer Discretionary",
-      "score": 53,
-      "label": "Neutral"
+      "score": 61,
+      "label": "Bullish"
     },
     {
       "name": "Energy",
-      "score": 29,
-      "label": "Bearish"
+      "score": 61,
+      "label": "Bullish"
     },
     {
       "name": "Financials",
-      "score": 49,
-      "label": "Neutral"
+      "score": 63,
+      "label": "Bullish"
     },
     {
       "name": "Healthcare",
-      "score": 48,
-      "label": "Neutral"
+      "score": 61,
+      "label": "Bullish"
     },
     {
       "name": "Industrials",
-      "score": 46,
-      "label": "Neutral"
+      "score": 61,
+      "label": "Bullish"
     },
     {
       "name": "Technology",
-      "score": 28,
-      "label": "Bearish"
+      "score": 52,
+      "label": "Neutral"
     }
   ]
 }

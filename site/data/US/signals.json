@@ -1,242 +1,262 @@
 {
-  "updated_at": "2026-12-28 15:28 UTC",
+  "updated_at": "2026-12-29 14:28 UTC",
   "market": "US",
   "macro_theme": "Consumer demand signals dominate headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
       "read": "Neutral",
-      "score": 53,
+      "score": 60,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Retail sales growth in the third quarter of 2026 is boosting the Consumer Discretionary sector.",
+          "text": "The Consumer Discretionary sector is benefiting from a significant demand shock, as evidenced by a sharp rise in domestic online retail sales in Azerbaijan.",
           "forecast": {
-            "low": 2.7,
-            "high": 5.8,
+            "low": 3.0,
+            "high": 6.6,
             "direction": "+",
-            "text": "+2.7% to +5.8%"
+            "text": "+3.0% to +6.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Kewanee retail sales climb 7.6% in third quarter of 2026",
+          "text": "Domestic online retail sales in Azerbaijan rise 2.7-fold in three years, indicating a surge in consumer spending power.",
           "forecast": {
-            "low": 2.7,
-            "high": 5.8,
+            "low": 3.0,
+            "high": 6.6,
             "direction": "+",
-            "text": "+2.7% to +5.8%"
+            "text": "+3.0% to +6.6%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Sooth releases 2027 ELI Report on Consumer Spending, suggesting continued strength in discretionary consumption.",
+          "forecast": {
+            "low": 3.0,
+            "high": 6.6,
+            "direction": "+",
+            "text": "+3.0% to +6.6%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The S&P 500\u2019s longest streak since 2007 reflects broader market confidence, supporting the sector\u2019s bullish outlook.",
+          "forecast": {
+            "low": 3.0,
+            "high": 6.6,
+            "direction": "+",
+            "text": "+3.0% to +6.6%"
           }
         }
       ]
     },
     {
       "sector": "Consumer Staples",
-      "read": "Neutral",
-      "score": 55,
+      "read": "Bullish",
+      "score": 70,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Geopolitical uncertainty from U.S. strikes on Cuba has spurred a demand shock, boosting consumer staples as households seek stable, essential goods.",
+          "text": "Coca\u2011Cola\u2019s 19% upside target and buy rating are driving a bullish sentiment in the Consumer Staples sector.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
+            "low": 1.4,
+            "high": 3.5,
             "direction": "+",
-            "text": "+1.1% to +2.8%"
+            "text": "+1.4% to +3.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Consumer confidence has risen amid market volatility, driving higher spending on staples.",
+          "text": "The 19% upside target signals strong earnings expectations for the sector\u2019s flagship brand.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
+            "low": 1.4,
+            "high": 3.5,
             "direction": "+",
-            "text": "+1.1% to +2.8%"
+            "text": "+1.4% to +3.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Stable pricing and supply chain resilience in the sector have helped maintain demand despite broader market pullbacks.",
+          "text": "The buy rating from a major analyst firm reinforces confidence in consumer staples\u2019 resilience to demand shocks.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
+            "low": 1.4,
+            "high": 3.5,
             "direction": "+",
-            "text": "+1.1% to +2.8%"
+            "text": "+1.4% to +3.5%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Neutral",
-      "score": 45,
+      "read": "Bullish",
+      "score": 66,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Energy sector bearish due to a demand shock triggered by Middle East conflicts that have spurred oil price volatility.",
+          "text": "Energy sector gains as oil prices slip",
           "forecast": {
-            "low": 2.8,
-            "high": 6.6,
-            "direction": "-",
-            "text": "-2.8% to -6.6%"
+            "low": 3.3,
+            "high": 7.9,
+            "direction": "+",
+            "text": "+3.3% to +7.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Oil prices have reacted sharply to recent Middle East conflicts, dampening demand expectations for the sector.",
+          "text": "Oil prices decline, lifting energy stock valuations",
           "forecast": {
-            "low": 2.8,
-            "high": 6.6,
-            "direction": "-",
-            "text": "-2.8% to -6.6%"
+            "low": 3.3,
+            "high": 7.9,
+            "direction": "+",
+            "text": "+3.3% to +7.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Kuwaiti Foreign Minister\u2019s meeting with the OPEC Secretary\u2011General signals potential supply\u2011side deliberations that could further constrain the market.",
+          "text": "Canadian dollar depreciation amid falling oil prices supports energy exports",
           "forecast": {
-            "low": 2.8,
-            "high": 6.6,
-            "direction": "-",
-            "text": "-2.8% to -6.6%"
+            "low": 3.3,
+            "high": 7.9,
+            "direction": "+",
+            "text": "+3.3% to +7.9%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Neutral",
-      "score": 44,
+      "read": "Bullish",
+      "score": 61,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "Demand shock from geopolitical tensions and export curbs is weighing on the Financials sector.",
+          "text": "Banking sector gains from increased support in European markets are driving the overall bullish sentiment in the Financials sector.",
           "forecast": {
-            "low": 1.7,
-            "high": 3.9,
-            "direction": "-",
-            "text": "-1.7% to -3.9%"
+            "low": 1.8,
+            "high": 4.3,
+            "direction": "+",
+            "text": "+1.8% to +4.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "US strikes on Cuba triggered a market selloff, dampening investor confidence.",
+          "text": "ATX gains 0.65% to 6,425.32 as banks support Vienna",
           "forecast": {
-            "low": 1.7,
-            "high": 3.9,
-            "direction": "-",
-            "text": "-1.7% to -3.9%"
+            "low": 1.8,
+            "high": 4.3,
+            "direction": "+",
+            "text": "+1.8% to +4.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Chip export curbs are reducing demand for technology products, indirectly affecting financial services tied to tech investments.",
+          "text": "S&P/ASX 200 closes 0.57% higher at 9,078 after holiday break",
           "forecast": {
-            "low": 1.7,
-            "high": 3.9,
-            "direction": "-",
-            "text": "-1.7% to -3.9%"
+            "low": 1.8,
+            "high": 4.3,
+            "direction": "+",
+            "text": "+1.8% to +4.3%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+          "forecast": {
+            "low": 1.8,
+            "high": 4.3,
+            "direction": "+",
+            "text": "+1.8% to +4.3%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Neutral",
-      "score": 57,
+      "read": "Bullish",
+      "score": 68,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "AI\u2011driven drug discovery is spurring a demand shock that is boosting the healthcare sector",
+          "text": "Healthcare stocks are gaining momentum as market sentiment turns positive, reflected in recent gains and heightened investor focus.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.9,
+            "low": 1.4,
+            "high": 3.4,
             "direction": "+",
-            "text": "+1.1% to +2.9%"
+            "text": "+1.4% to +3.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "The unsolicited takeover bid for Surgery Partners by UnitedHealth Group signals increased consolidation activity in the sector",
+          "text": "The TSX\u2019s two\u2011week high was fueled in part by strong performance in technology and healthcare shares, indicating sector strength.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.9,
+            "low": 1.4,
+            "high": 3.4,
             "direction": "+",
-            "text": "+1.1% to +2.9%"
+            "text": "+1.4% to +3.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Pharma stocks such as Laurus Labs, Sai Life Sciences and Divi\u2019s Laboratories have rallied, reflecting broader sector gains",
+          "text": "Healthcare companies such as ME Therapeutics are highlighted as key milestones, suggesting growing investor interest in the sector.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.9,
+            "low": 1.4,
+            "high": 3.4,
             "direction": "+",
-            "text": "+1.1% to +2.9%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The AI drug discovery headline indicates a new market opening that is likely to sustain the bullish sentiment",
-          "forecast": {
-            "low": 1.1,
-            "high": 2.9,
-            "direction": "+",
-            "text": "+1.1% to +2.9%"
+            "text": "+1.4% to +3.4%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Bearish",
-      "score": 32,
+      "read": "Neutral",
+      "score": 46,
       "event_type": "demand_shock",
       "drivers": [
         {
           "role": "main",
-          "text": "U.S. strikes on Cuba and the implementation of AI chip export limits to China have weighed heavily on technology stocks, driving a sector-wide decline.",
+          "text": "Demand shock from a correction in AI\u2011related valuations is weighing on the Technology sector.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.1,
+            "low": 2.2,
+            "high": 4.9,
             "direction": "-",
-            "text": "-2.7% to -6.1%"
+            "text": "-2.2% to -4.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Chip export curbs to China, enacted under the Trump administration, have reduced demand for U.S. semiconductor exports.",
+          "text": "AI stocks are experiencing a slow pullback, dampening overall enthusiasm.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.1,
+            "low": 2.2,
+            "high": 4.9,
             "direction": "-",
-            "text": "-2.7% to -6.1%"
+            "text": "-2.2% to -4.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "The U.S. military strikes on Cuba have heightened geopolitical tensions, prompting a broader pullback in large technology firms.",
+          "text": "The market opening is mixed, reflecting uncertainty about future earnings in tech.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.1,
+            "low": 2.2,
+            "high": 4.9,
             "direction": "-",
-            "text": "-2.7% to -6.1%"
+            "text": "-2.2% to -4.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "The combination of export restrictions and geopolitical uncertainty has led to a significant sell\u2011off in chip and big\u2011tech shares.",
+          "text": "Analysts predict a cautious outlook for tech stocks in 2027, adding to the sector\u2019s volatility.",
           "forecast": {
-            "low": 2.7,
-            "high": 6.1,
+            "low": 2.2,
+            "high": 4.9,
             "direction": "-",
-            "text": "-2.7% to -6.1%"
+            "text": "-2.2% to -4.9%"
           }
         }
       ]
