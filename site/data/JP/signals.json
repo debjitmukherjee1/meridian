@@ -1,42 +1,52 @@
 {
-  "updated_at": "2026-12-29 14:28 UTC",
+  "updated_at": "2026-12-30 13:35 UTC",
   "market": "JP",
-  "macro_theme": "Regulatory scrutiny dominates today's headlines",
+  "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
       "read": "Bullish",
-      "score": 61,
-      "event_type": "regulatory",
+      "score": 72,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Buybacks in semiconductor equipment stocks are driving a bullish sentiment in the Consumer Discretionary sector.",
+          "text": "The Consumer Discretionary sector is buoyed by a strong AI\u2011driven rally in Japan\u2019s Nikkei, which has surged 21% this year.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.7,
+            "low": 2.9,
+            "high": 6.5,
             "direction": "+",
-            "text": "+1.2% to +3.7%"
+            "text": "+2.9% to +6.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Nikkei rebounds after 3 days, up 808 yen, with buybacks in Advantest and Tokyo Electron adding 303 yen each.",
+          "text": "Nikkei\u2019s record year\u2011end close above 61,000 underpins the sector\u2019s positive momentum.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.7,
+            "low": 2.9,
+            "high": 6.5,
             "direction": "+",
-            "text": "+1.2% to +3.7%"
+            "text": "+2.9% to +6.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Chip stocks in Japan and Taiwan are rebounding, pushing the Nikkei higher and supporting broader consumer discretionary exposure.",
+          "text": "Japanese automakers are expected to sell more cars in India than China for the first time, boosting discretionary auto sales.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.7,
+            "low": 2.9,
+            "high": 6.5,
             "direction": "+",
-            "text": "+1.2% to +3.7%"
+            "text": "+2.9% to +6.5%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Nissan shares surged the most in two years following reports of talks with Toyota and Honda, reflecting renewed confidence in the sector.",
+          "forecast": {
+            "low": 2.9,
+            "high": 6.5,
+            "direction": "+",
+            "text": "+2.9% to +6.5%"
           }
         }
       ]
@@ -44,47 +54,47 @@
     {
       "sector": "Energy",
       "read": "Bullish",
-      "score": 61,
-      "event_type": "regulatory",
+      "score": 81,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Regulatory changes have spurred significant buybacks in semiconductor equipment stocks, lifting the Energy sector\u2019s outlook.",
+          "text": "The Energy sector is benefiting from the broader market rally driven by Japan\u2019s Nikkei record highs and the AI boom, which are boosting investor sentiment and liquidity.",
           "forecast": {
-            "low": 1.8,
-            "high": 4.9,
+            "low": 1.6,
+            "high": 4.1,
             "direction": "+",
-            "text": "+1.8% to +4.9%"
+            "text": "+1.6% to +4.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Chip stocks rebounded, driving broader market gains.",
+          "text": "Japan\u2019s Nikkei reached a record high, lifting overall market confidence and supporting energy stocks.",
           "forecast": {
-            "low": 1.8,
-            "high": 4.9,
+            "low": 1.6,
+            "high": 4.1,
             "direction": "+",
-            "text": "+1.8% to +4.9%"
+            "text": "+1.6% to +4.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Buybacks in key semiconductor equipment firms such as Advantest and Tokyo Electron added to the rally.",
+          "text": "The AI boom has driven significant gains in technology and related sectors, increasing demand for energy inputs.",
           "forecast": {
-            "low": 1.8,
-            "high": 4.9,
+            "low": 1.6,
+            "high": 4.1,
             "direction": "+",
-            "text": "+1.8% to +4.9%"
+            "text": "+1.6% to +4.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "The Nikkei\u2019s rebound after three days reflects broader confidence in technology-driven growth.",
+          "text": "Strong equity performance in Japan has improved capital flows and reduced perceived risk for energy investments.",
           "forecast": {
-            "low": 1.8,
-            "high": 4.9,
+            "low": 1.6,
+            "high": 4.1,
             "direction": "+",
-            "text": "+1.8% to +4.9%"
+            "text": "+1.6% to +4.1%"
           }
         }
       ]
@@ -92,37 +102,47 @@
     {
       "sector": "Financials",
       "read": "Bullish",
-      "score": 63,
-      "event_type": "regulatory",
+      "score": 71,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Regulatory changes boosting the semiconductor sector are driving the Financials sector bullish.",
+          "text": "Japan\u2019s Nikkei record\u2011high year\u2011end is driven by a surge in AI\u2011related gains and a major cross\u2011border investment by SMBC in India.",
           "forecast": {
-            "low": 1.9,
-            "high": 5.7,
+            "low": 2.8,
+            "high": 7.1,
             "direction": "+",
-            "text": "+1.9% to +5.7%"
+            "text": "+2.8% to +7.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Chip stocks rebound in Japan and Asia, lifting related financial services exposure.",
+          "text": "AI boom lifts the Nikkei by 21% this year, contributing to the record close.",
           "forecast": {
-            "low": 1.9,
-            "high": 5.7,
+            "low": 2.8,
+            "high": 7.1,
             "direction": "+",
-            "text": "+1.9% to +5.7%"
+            "text": "+2.8% to +7.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Buybacks in semiconductor equipment stocks such as Advantest and Tokyo Electron add to market optimism.",
+          "text": "SMBC\u2019s $5.7\u202fbillion investment in India\u2019s Yes Bank signals strong confidence in emerging markets.",
           "forecast": {
-            "low": 1.9,
-            "high": 5.7,
+            "low": 2.8,
+            "high": 7.1,
             "direction": "+",
-            "text": "+1.9% to +5.7%"
+            "text": "+2.8% to +7.1%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The Nikkei\u2019s third consecutive year of record highs underscores sustained growth momentum.",
+          "forecast": {
+            "low": 2.8,
+            "high": 7.1,
+            "direction": "+",
+            "text": "+2.8% to +7.1%"
           }
         }
       ]
@@ -130,17 +150,47 @@
     {
       "sector": "Healthcare",
       "read": "Bullish",
-      "score": 61,
-      "event_type": "regulatory",
+      "score": 62,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Eight Japanese drugmakers\u2019 collaboration to address cybersecurity threats is the primary driver behind the Healthcare sector\u2019s bullish sentiment.",
+          "text": "Japan\u2019s Nikkei index reached a record year\u2011end high, boosted by a strong AI\u2011driven rally.",
           "forecast": {
-            "low": 2.4,
-            "high": 6.1,
+            "low": 1.2,
+            "high": 3.1,
             "direction": "+",
-            "text": "+2.4% to +6.1%"
+            "text": "+1.2% to +3.1%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "AI boom drives Japan\u2019s Nikkei up 21% and South Korea\u2019s Kospi nearly 30% in 2026",
+          "forecast": {
+            "low": 1.2,
+            "high": 3.1,
+            "direction": "+",
+            "text": "+1.2% to +3.1%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Nikkei logs highest year\u2011end close on record above 61,000",
+          "forecast": {
+            "low": 1.2,
+            "high": 3.1,
+            "direction": "+",
+            "text": "+1.2% to +3.1%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Tokyo Stock Market sees mixed AI hopes and fears, yet Nikkei rises for fourth straight year",
+          "forecast": {
+            "low": 1.2,
+            "high": 3.1,
+            "direction": "+",
+            "text": "+1.2% to +3.1%"
           }
         }
       ]
@@ -148,95 +198,75 @@
     {
       "sector": "Industrials",
       "read": "Bullish",
-      "score": 61,
-      "event_type": "regulatory",
+      "score": 81,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Buybacks in semiconductor equipment stocks are driving a rebound in the Industrials sector.",
+          "text": "The Industrials sector is buoyed by a strong AI-driven rally in Japan\u2019s Nikkei, which has surged 21% this year.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.7,
+            "low": 2.4,
+            "high": 5.7,
             "direction": "+",
-            "text": "+1.2% to +3.7%"
+            "text": "+2.4% to +5.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "Nikkei\u2019s rebound is largely supported by significant buybacks in key semiconductor equipment names such as Advantest and Tokyo Electron.",
+          "text": "Nikkei\u2019s record year\u2011end close above 61,000 underpins the rally.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.7,
+            "low": 2.4,
+            "high": 5.7,
             "direction": "+",
-            "text": "+1.2% to +3.7%"
+            "text": "+2.4% to +5.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "Chip stocks across Asia, including Nikkei and Taiex, have surged, reflecting renewed investor confidence in the sector.",
+          "text": "The index has posted gains for a fourth consecutive year, reinforcing the positive trend.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.7,
+            "low": 2.4,
+            "high": 5.7,
             "direction": "+",
-            "text": "+1.2% to +3.7%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The announcement of Mitsubishi Heavy Industries\u2019 new shipbuilding facility signals continued investment in industrial infrastructure, adding to the bullish sentiment.",
-          "forecast": {
-            "low": 1.2,
-            "high": 3.7,
-            "direction": "+",
-            "text": "+1.2% to +3.7%"
+            "text": "+2.4% to +5.7%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Neutral",
-      "score": 52,
-      "event_type": "regulatory",
+      "read": "Bullish",
+      "score": 60,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Technology sector is buoyed by a rebound in Asian chip stocks, lifting the Nikkei and supporting broader tech shares.",
+          "text": "The Technology sector is being driven bullishly by a sustained AI boom that has propelled Japan\u2019s Nikkei index to record year\u2011end highs and a 21% annual gain.",
           "forecast": {
-            "low": 2.1,
-            "high": 5.2,
+            "low": 3.0,
+            "high": 7.2,
             "direction": "+",
-            "text": "+2.1% to +5.2%"
+            "text": "+3.0% to +7.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Buybacks in semiconductor equipment stocks such as Advantest and Tokyo Electron are adding upward pressure.",
+          "text": "The Nikkei\u2019s record year\u2011end close above 61,000 and its third consecutive year of record highs underscore the sector\u2019s momentum.",
           "forecast": {
-            "low": 2.1,
-            "high": 5.2,
+            "low": 3.0,
+            "high": 7.2,
             "direction": "+",
-            "text": "+2.1% to +5.2%"
+            "text": "+3.0% to +7.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "The Nikkei\u2019s rise is partly driven by tech shares following the upward trend of U.S. chip stocks.",
+          "text": "JGB yields falling as chip stocks drop signals a shift in investor appetite toward technology equities.",
           "forecast": {
-            "low": 2.1,
-            "high": 5.2,
+            "low": 3.0,
+            "high": 7.2,
             "direction": "+",
-            "text": "+2.1% to +5.2%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Asian chip stocks rebounded, with the Taiex and Nikkei both posting gains of 2.4% and 1.4% respectively.",
-          "forecast": {
-            "low": 2.1,
-            "high": 5.2,
-            "direction": "+",
-            "text": "+2.1% to +5.2%"
+            "text": "+3.0% to +7.2%"
           }
         }
       ]

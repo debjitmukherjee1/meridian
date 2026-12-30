@@ -1,148 +1,98 @@
 {
-  "updated_at": "2026-12-29 14:28 UTC",
+  "updated_at": "2026-12-30 13:35 UTC",
   "market": "UK",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Staples",
       "read": "Bullish",
-      "score": 60,
+      "score": 62,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Consumer Staples gains are driven by expectations of lower interest rates, which are easing inflationary pressure on household spending.",
+          "text": "Reckitt\u2019s share price rally is driving the Consumer Staples sector higher.",
           "forecast": {
             "low": 1.2,
-            "high": 2.4,
+            "high": 2.5,
             "direction": "+",
-            "text": "+1.2% to +2.4%"
+            "text": "+1.2% to +2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "The fading oil rally reduces energy costs, helping keep consumer prices stable and supporting staples demand.",
+          "text": "Reckitt shares climbed, lifting the FTSE 100 toward a record high.",
           "forecast": {
             "low": 1.2,
-            "high": 2.4,
+            "high": 2.5,
             "direction": "+",
-            "text": "+1.2% to +2.4%"
+            "text": "+1.2% to +2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "High dividend yields in the sector, such as the 6.4% yield on a FTSE 100 dividend stock, attract income\u2011seeking investors during a rate\u2011cut environment.",
+          "text": "The sector\u2019s bullish sentiment is reflected in the broader market rally, with the FTSE 100 posting its best month since August.",
           "forecast": {
             "low": 1.2,
-            "high": 2.4,
+            "high": 2.5,
             "direction": "+",
-            "text": "+1.2% to +2.4%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Technical support near GBX5,065 for Unilever indicates a stable price base that can absorb rate changes without significant downside risk.",
-          "forecast": {
-            "low": 1.2,
-            "high": 2.4,
-            "direction": "+",
-            "text": "+1.2% to +2.4%"
+            "text": "+1.2% to +2.5%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Bullish",
-      "score": 68,
+      "read": "Neutral",
+      "score": 54,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Energy sector gains driven by Gulf tensions",
+          "text": "Oil price easing has muted the Energy sector, leading to a mixed outlook.",
           "forecast": {
-            "low": 1.4,
-            "high": 3.4,
+            "low": 1.1,
+            "high": 2.7,
             "direction": "+",
-            "text": "+1.4% to +3.4%"
+            "text": "+1.1% to +2.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "Oil and gas shares lead FTSE 100 gains",
+          "text": "European stocks edged higher as oil prices eased, dampening Energy gains.",
           "forecast": {
-            "low": 1.4,
-            "high": 3.4,
+            "low": 1.1,
+            "high": 2.7,
             "direction": "+",
-            "text": "+1.4% to +3.4%"
+            "text": "+1.1% to +2.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "Energy gains offset airline losses",
+          "text": "Emirati stocks extended gains amid falling oil prices, reflecting regional sensitivity.",
           "forecast": {
-            "low": 1.4,
-            "high": 3.4,
+            "low": 1.1,
+            "high": 2.7,
             "direction": "+",
-            "text": "+1.4% to +3.4%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "FTSE 100 rises as energy stocks gain amid Gulf tensions",
-          "forecast": {
-            "low": 1.4,
-            "high": 3.4,
-            "direction": "+",
-            "text": "+1.4% to +3.4%"
+            "text": "+1.1% to +2.7%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Bullish",
-      "score": 60,
+      "read": "Neutral",
+      "score": 59,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The recent rates event has lifted the Financials sector, driving a bullish sentiment.",
+          "text": "The Financials sector is bullish due to expectations of a forthcoming rates event that is likely to lift bank earnings and support the broader market.",
           "forecast": {
             "low": 2.4,
-            "high": 6.0,
+            "high": 5.9,
             "direction": "+",
-            "text": "+2.4% to +6.0%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Oil and gas shares are leading the FTSE 100 gains, boosting the sector\u2019s performance.",
-          "forecast": {
-            "low": 2.4,
-            "high": 6.0,
-            "direction": "+",
-            "text": "+2.4% to +6.0%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Lloyds\u2019 share price has risen 0.53% as the recovery continues over six sessions.",
-          "forecast": {
-            "low": 2.4,
-            "high": 6.0,
-            "direction": "+",
-            "text": "+2.4% to +6.0%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Analysts forecast a rebound for Barclays shares in 2027, adding further upside to the sector.",
-          "forecast": {
-            "low": 2.4,
-            "high": 6.0,
-            "direction": "+",
-            "text": "+2.4% to +6.0%"
+            "text": "+2.4% to +5.9%"
           }
         }
       ]
@@ -150,47 +100,47 @@
     {
       "sector": "Healthcare",
       "read": "Bullish",
-      "score": 67,
+      "score": 60,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Healthcare sector\u2019s bullish sentiment is primarily driven by the recent rates event.",
+          "text": "The Healthcare sector is currently bullish, driven primarily by a favorable rates event.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.4,
+            "low": 1.2,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.3% to +3.4%"
+            "text": "+1.2% to +3.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Oil and gas shares are leading gains, which helps lift the broader market and supports healthcare stocks.",
+          "text": "Reckitt shares climbing, boosting the sector\u2019s performance",
           "forecast": {
-            "low": 1.3,
-            "high": 3.4,
+            "low": 1.2,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.3% to +3.4%"
+            "text": "+1.2% to +3.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "AstraZeneca shares are consolidating near a key resistance level, indicating potential upside if the trend continues.",
+          "text": "Bank gains contributing to a broader market rally that lifts Healthcare stocks",
           "forecast": {
-            "low": 1.3,
-            "high": 3.4,
+            "low": 1.2,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.3% to +3.4%"
+            "text": "+1.2% to +3.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "The approval of Jemperli could strengthen GSK\u2019s outlook, adding further support to the sector.",
+          "text": "AstraZeneca\u2019s consolidation near GBX14,105 resistance indicating potential upside momentum",
           "forecast": {
-            "low": 1.3,
-            "high": 3.4,
+            "low": 1.2,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.3% to +3.4%"
+            "text": "+1.2% to +3.0%"
           }
         }
       ]
@@ -198,85 +148,85 @@
     {
       "sector": "Materials",
       "read": "Bullish",
-      "score": 62,
+      "score": 60,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Materials sector is buoyed by a significant rise in copper prices, reflected in mining stocks paying dividends and selling copper at higher levels than a year ago.",
+          "text": "The Materials sector remains bullish, driven primarily by a favorable rates environment.",
           "forecast": {
-            "low": 1.9,
-            "high": 4.3,
+            "low": 1.8,
+            "high": 4.2,
             "direction": "+",
-            "text": "+1.9% to +4.3%"
+            "text": "+1.8% to +4.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "The addition of a rare earth concentrate to the Kasiya Project by Sovereign Metals signals expanding demand for specialty metals within the sector.",
+          "text": "Australian shares edge lower as miners weigh, indicating sector sensitivity to commodity outlooks.",
           "forecast": {
-            "low": 1.9,
-            "high": 4.3,
+            "low": 1.8,
+            "high": 4.2,
             "direction": "+",
-            "text": "+1.9% to +4.3%"
+            "text": "+1.8% to +4.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "The continued profitability of mining stocks, evidenced by dividend payouts, underscores the sector\u2019s resilience amid broader market volatility.",
+          "text": "FTSE 100 gains on bank stocks suggest broader market momentum that benefits materials equities.",
           "forecast": {
-            "low": 1.9,
-            "high": 4.3,
+            "low": 1.8,
+            "high": 4.2,
             "direction": "+",
-            "text": "+1.9% to +4.3%"
+            "text": "+1.8% to +4.2%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The sector\u2019s bullish sentiment (60/100) reflects expectations of continued rate cuts supporting commodity demand.",
+          "forecast": {
+            "low": 1.8,
+            "high": 4.2,
+            "direction": "+",
+            "text": "+1.8% to +4.2%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Neutral",
-      "score": 59,
+      "read": "Bullish",
+      "score": 63,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Technology sector remains bullish as expectations of a rates event continue to support investor sentiment.",
+          "text": "The Technology sector is bullish, driven primarily by the recent rates event.",
           "forecast": {
-            "low": 2.9,
-            "high": 7.1,
+            "low": 3.1,
+            "high": 7.6,
             "direction": "+",
-            "text": "+2.9% to +7.1%"
+            "text": "+3.1% to +7.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Oil rally fading may reduce pressure on energy\u2011heavy indices, indirectly benefiting tech stocks.",
+          "text": "FTSE 100 is holding above 10,960 as Reckitt shares climb, indicating broader market strength.",
           "forecast": {
-            "low": 2.9,
-            "high": 7.1,
+            "low": 3.1,
+            "high": 7.6,
             "direction": "+",
-            "text": "+2.9% to +7.1%"
+            "text": "+3.1% to +7.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Energy gains offsetting airline losses help keep broader market volatility low, supporting tech valuations.",
+          "text": "Vodafone shares show technical stability with buyer support and oversold Stoch RSI, suggesting resilience in the tech space.",
           "forecast": {
-            "low": 2.9,
-            "high": 7.1,
+            "low": 3.1,
+            "high": 7.6,
             "direction": "+",
-            "text": "+2.9% to +7.1%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Vodafone\u2019s technical stability signals resilience in the telecom sub\u2011sector, a key component of technology exposure.",
-          "forecast": {
-            "low": 2.9,
-            "high": 7.1,
-            "direction": "+",
-            "text": "+2.9% to +7.1%"
+            "text": "+3.1% to +7.6%"
           }
         }
       ]
