@@ -1,272 +1,192 @@
 {
-  "updated_at": "2026-12-30 13:35 UTC",
+  "updated_at": "2026-12-31 13:50 UTC",
   "market": "JP",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
       "read": "Bullish",
-      "score": 72,
+      "score": 60,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Discretionary sector is buoyed by a strong AI\u2011driven rally in Japan\u2019s Nikkei, which has surged 21% this year.",
+          "text": "Consumer Discretionary sector remains bullish as a rates event supports growth expectations.",
           "forecast": {
-            "low": 2.9,
-            "high": 6.5,
+            "low": 2.4,
+            "high": 5.4,
             "direction": "+",
-            "text": "+2.9% to +6.5%"
+            "text": "+2.4% to +5.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Nikkei\u2019s record year\u2011end close above 61,000 underpins the sector\u2019s positive momentum.",
+          "text": "Japanese automakers are expected to sell more cars in India than China in 2026, potentially boosting the auto segment of consumer discretionary.",
           "forecast": {
-            "low": 2.9,
-            "high": 6.5,
+            "low": 2.4,
+            "high": 5.4,
             "direction": "+",
-            "text": "+2.9% to +6.5%"
+            "text": "+2.4% to +5.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Japanese automakers are expected to sell more cars in India than China for the first time, boosting discretionary auto sales.",
+          "text": "Micron\u2019s share decline amid pricing and competition fears may lift demand for alternative tech hardware, benefiting related discretionary tech firms.",
           "forecast": {
-            "low": 2.9,
-            "high": 6.5,
+            "low": 2.4,
+            "high": 5.4,
             "direction": "+",
-            "text": "+2.9% to +6.5%"
+            "text": "+2.4% to +5.4%"
           }
         },
         {
           "role": "supporting",
-          "text": "Nissan shares surged the most in two years following reports of talks with Toyota and Honda, reflecting renewed confidence in the sector.",
+          "text": "Kora Systems\u2019 focus on an AI-native OS for programmers and content creators could stimulate growth in the content creation and software sub\u2011sectors of consumer discretionary.",
           "forecast": {
-            "low": 2.9,
-            "high": 6.5,
+            "low": 2.4,
+            "high": 5.4,
             "direction": "+",
-            "text": "+2.9% to +6.5%"
+            "text": "+2.4% to +5.4%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Bullish",
-      "score": 81,
+      "read": "Neutral",
+      "score": 55,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Energy sector is benefiting from the broader market rally driven by Japan\u2019s Nikkei record highs and the AI boom, which are boosting investor sentiment and liquidity.",
+          "text": "Headlines provide no direct impact on the Energy sector.",
           "forecast": {
-            "low": 1.6,
-            "high": 4.1,
+            "low": 1.1,
+            "high": 2.8,
             "direction": "+",
-            "text": "+1.6% to +4.1%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Japan\u2019s Nikkei reached a record high, lifting overall market confidence and supporting energy stocks.",
-          "forecast": {
-            "low": 1.6,
-            "high": 4.1,
-            "direction": "+",
-            "text": "+1.6% to +4.1%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The AI boom has driven significant gains in technology and related sectors, increasing demand for energy inputs.",
-          "forecast": {
-            "low": 1.6,
-            "high": 4.1,
-            "direction": "+",
-            "text": "+1.6% to +4.1%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Strong equity performance in Japan has improved capital flows and reduced perceived risk for energy investments.",
-          "forecast": {
-            "low": 1.6,
-            "high": 4.1,
-            "direction": "+",
-            "text": "+1.6% to +4.1%"
+            "text": "+1.1% to +2.8%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Bullish",
-      "score": 71,
+      "read": "Neutral",
+      "score": 49,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Japan\u2019s Nikkei record\u2011high year\u2011end is driven by a surge in AI\u2011related gains and a major cross\u2011border investment by SMBC in India.",
+          "text": "The Financials sector remains mixed as the upcoming rates event dominates market sentiment.",
           "forecast": {
-            "low": 2.8,
-            "high": 7.1,
-            "direction": "+",
-            "text": "+2.8% to +7.1%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "AI boom lifts the Nikkei by 21% this year, contributing to the record close.",
-          "forecast": {
-            "low": 2.8,
-            "high": 7.1,
-            "direction": "+",
-            "text": "+2.8% to +7.1%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "SMBC\u2019s $5.7\u202fbillion investment in India\u2019s Yes Bank signals strong confidence in emerging markets.",
-          "forecast": {
-            "low": 2.8,
-            "high": 7.1,
-            "direction": "+",
-            "text": "+2.8% to +7.1%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "The Nikkei\u2019s third consecutive year of record highs underscores sustained growth momentum.",
-          "forecast": {
-            "low": 2.8,
-            "high": 7.1,
-            "direction": "+",
-            "text": "+2.8% to +7.1%"
+            "low": 2.0,
+            "high": 5.1,
+            "direction": "-",
+            "text": "-2.0% to -5.1%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Bullish",
-      "score": 62,
+      "read": "Neutral",
+      "score": 49,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Japan\u2019s Nikkei index reached a record year\u2011end high, boosted by a strong AI\u2011driven rally.",
+          "text": "Mixed sentiment in the Healthcare sector is primarily driven by the upcoming rates event.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.1,
-            "direction": "+",
-            "text": "+1.2% to +3.1%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "AI boom drives Japan\u2019s Nikkei up 21% and South Korea\u2019s Kospi nearly 30% in 2026",
-          "forecast": {
-            "low": 1.2,
-            "high": 3.1,
-            "direction": "+",
-            "text": "+1.2% to +3.1%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Nikkei logs highest year\u2011end close on record above 61,000",
-          "forecast": {
-            "low": 1.2,
-            "high": 3.1,
-            "direction": "+",
-            "text": "+1.2% to +3.1%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Tokyo Stock Market sees mixed AI hopes and fears, yet Nikkei rises for fourth straight year",
-          "forecast": {
-            "low": 1.2,
-            "high": 3.1,
-            "direction": "+",
-            "text": "+1.2% to +3.1%"
+            "low": 1.0,
+            "high": 2.5,
+            "direction": "-",
+            "text": "-1.0% to -2.5%"
           }
         }
       ]
     },
     {
       "sector": "Industrials",
-      "read": "Bullish",
-      "score": 81,
+      "read": "Neutral",
+      "score": 47,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Industrials sector is buoyed by a strong AI-driven rally in Japan\u2019s Nikkei, which has surged 21% this year.",
+          "text": "Mixed sentiment in the Industrials sector is driven by uncertainty surrounding the upcoming U.S. rates event.",
           "forecast": {
-            "low": 2.4,
-            "high": 5.7,
-            "direction": "+",
-            "text": "+2.4% to +5.7%"
+            "low": 1.6,
+            "high": 3.7,
+            "direction": "-",
+            "text": "-1.6% to -3.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "Nikkei\u2019s record year\u2011end close above 61,000 underpins the rally.",
+          "text": "Micron\u2019s 40% share decline amid pricing and competition fears adds pressure on the sector\u2019s technology and manufacturing segments.",
           "forecast": {
-            "low": 2.4,
-            "high": 5.7,
-            "direction": "+",
-            "text": "+2.4% to +5.7%"
+            "low": 1.6,
+            "high": 3.7,
+            "direction": "-",
+            "text": "-1.6% to -3.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "The index has posted gains for a fourth consecutive year, reinforcing the positive trend.",
+          "text": "Wall Street\u2019s continued losses in the final stretch of 2026 contribute to a broader market sell\u2011off affecting industrial stocks.",
           "forecast": {
-            "low": 2.4,
-            "high": 5.7,
-            "direction": "+",
-            "text": "+2.4% to +5.7%"
+            "low": 1.6,
+            "high": 3.7,
+            "direction": "-",
+            "text": "-1.6% to -3.7%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Tokyo\u2019s holiday closure and mixed trading in other Asian markets add to regional uncertainty for industrial exporters.",
+          "forecast": {
+            "low": 1.6,
+            "high": 3.7,
+            "direction": "-",
+            "text": "-1.6% to -3.7%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Bullish",
-      "score": 60,
+      "read": "Neutral",
+      "score": 46,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Technology sector is being driven bullishly by a sustained AI boom that has propelled Japan\u2019s Nikkei index to record year\u2011end highs and a 21% annual gain.",
+          "text": "Chip stocks are under pressure as pricing and competition fears drive a decline in key names.",
           "forecast": {
-            "low": 3.0,
-            "high": 7.2,
-            "direction": "+",
-            "text": "+3.0% to +7.2%"
+            "low": 2.7,
+            "high": 6.5,
+            "direction": "-",
+            "text": "-2.7% to -6.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "The Nikkei\u2019s record year\u2011end close above 61,000 and its third consecutive year of record highs underscore the sector\u2019s momentum.",
+          "text": "Micron shares fell 40% from the June peak amid pricing and competition fears.",
           "forecast": {
-            "low": 3.0,
-            "high": 7.2,
-            "direction": "+",
-            "text": "+3.0% to +7.2%"
+            "low": 2.7,
+            "high": 6.5,
+            "direction": "-",
+            "text": "-2.7% to -6.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "JGB yields falling as chip stocks drop signals a shift in investor appetite toward technology equities.",
+          "text": "JGB yields fell as chip stocks dropped, reflecting broader market sensitivity to semiconductor performance.",
           "forecast": {
-            "low": 3.0,
-            "high": 7.2,
-            "direction": "+",
-            "text": "+3.0% to +7.2%"
+            "low": 2.7,
+            "high": 6.5,
+            "direction": "-",
+            "text": "-2.7% to -6.5%"
           }
         }
       ]

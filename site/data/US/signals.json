@@ -1,90 +1,100 @@
 {
-  "updated_at": "2026-12-30 13:35 UTC",
+  "updated_at": "2026-12-31 13:50 UTC",
   "market": "US",
   "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
-      "read": "Bullish",
-      "score": 65,
+      "read": "Neutral",
+      "score": 49,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Rising consumer spending driven by health, convenience, and value trends is boosting the Consumer Discretionary sector.",
+          "text": "Higher U.S. yields are pressuring Consumer Discretionary valuations, leading to a mixed sector outlook.",
           "forecast": {
-            "low": 2.6,
-            "high": 5.9,
-            "direction": "+",
-            "text": "+2.6% to +5.9%"
+            "low": 2.0,
+            "high": 4.6,
+            "direction": "-",
+            "text": "-2.0% to -4.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Serbia's retail sales rose 1.5% year\u2011over\u2011year in November, indicating broader retail momentum.",
+          "text": "Amazon\u2019s AI\u2011driven AWS growth is boosting its stock, providing a counterweight to broader sector weakness.",
           "forecast": {
-            "low": 2.6,
-            "high": 5.9,
-            "direction": "+",
-            "text": "+2.6% to +5.9%"
+            "low": 2.0,
+            "high": 4.6,
+            "direction": "-",
+            "text": "-2.0% to -4.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Trends that transformed consumer spending in 2026\u2014health, convenience, and value\u2014are reshaping demand for discretionary goods.",
+          "text": "Chinese consumer spending has stalled, dampening global discretionary demand.",
           "forecast": {
-            "low": 2.6,
-            "high": 5.9,
-            "direction": "+",
-            "text": "+2.6% to +5.9%"
+            "low": 2.0,
+            "high": 4.6,
+            "direction": "-",
+            "text": "-2.0% to -4.6%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "U.S. S&P 500 futures are slipping ahead of the final trading day, reflecting broader market sensitivity to rising rates.",
+          "forecast": {
+            "low": 2.0,
+            "high": 4.6,
+            "direction": "-",
+            "text": "-2.0% to -4.6%"
           }
         }
       ]
     },
     {
       "sector": "Consumer Staples",
-      "read": "Neutral",
-      "score": 56,
+      "read": "Bearish",
+      "score": 35,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Consumer staples remain resilient amid broader market weakness driven by declines in tech and travel stocks.",
+          "text": "Higher yields from the recent rates event are weighing on the Consumer Staples sector.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.2,
-            "direction": "+",
-            "text": "+1.1% to +2.2%"
+            "low": 1.3,
+            "high": 2.6,
+            "direction": "-",
+            "text": "-1.3% to -2.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Tech and travel stock declines are weighing on the overall market, providing a relative strength backdrop for staples.",
+          "text": "PepsiCo stock fell 2.16% ahead of earnings, outpacing the broader market decline.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.2,
-            "direction": "+",
-            "text": "+1.1% to +2.2%"
+            "low": 1.3,
+            "high": 2.6,
+            "direction": "-",
+            "text": "-1.3% to -2.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "PepsiCo\u2019s recent downgrade limits upside potential for the sector\u2019s biggest player.",
+          "text": "Coca\u2011Cola\u2019s recent revenue hit is being scrutinized as a potential drag on future growth.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.2,
-            "direction": "+",
-            "text": "+1.1% to +2.2%"
+            "low": 1.3,
+            "high": 2.6,
+            "direction": "-",
+            "text": "-1.3% to -2.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Coca\u2011Cola shares have fallen as the industry faces challenges, underscoring the sector\u2019s mixed outlook.",
+          "text": "U.S. stock futures slipped as higher yields pressured valuations, signaling a broader sell\u2011off for the sector.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.2,
-            "direction": "+",
-            "text": "+1.1% to +2.2%"
+            "low": 1.3,
+            "high": 2.6,
+            "direction": "-",
+            "text": "-1.3% to -2.6%"
           }
         }
       ]
@@ -92,171 +102,151 @@
     {
       "sector": "Energy",
       "read": "Neutral",
-      "score": 44,
+      "score": 53,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Oil prices falling due to rising U.S. inventories is the primary bearish driver for the Energy sector.",
+          "text": "Oil prices have risen amid geopolitical tension in the Middle East, boosting the Energy sector.",
           "forecast": {
             "low": 1.1,
-            "high": 2.8,
-            "direction": "-",
-            "text": "-1.1% to -2.8%"
+            "high": 2.7,
+            "direction": "+",
+            "text": "+1.1% to +2.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "Oil prices have dropped more than 2% as U.S. inventories rise, directly reducing revenue prospects for energy companies.",
+          "text": "Higher U.S. yields are pressuring valuations across the market, adding pressure to Energy stocks.",
           "forecast": {
             "low": 1.1,
-            "high": 2.8,
-            "direction": "-",
-            "text": "-1.1% to -2.8%"
+            "high": 2.7,
+            "direction": "+",
+            "text": "+1.1% to +2.7%"
           }
         },
         {
           "role": "supporting",
-          "text": "Bitcoin approaching $50,000 as oil prices fall signals a shift in investor focus away from energy assets.",
+          "text": "Geopolitical tensions in Iran are prompting speculation of new U.S. strikes, supporting oil price gains.",
           "forecast": {
             "low": 1.1,
-            "high": 2.8,
-            "direction": "-",
-            "text": "-1.1% to -2.8%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Tech fears easing, coupled with declining oil prices, further weakens demand for energy-related equities.",
-          "forecast": {
-            "low": 1.1,
-            "high": 2.8,
-            "direction": "-",
-            "text": "-1.1% to -2.8%"
+            "high": 2.7,
+            "direction": "+",
+            "text": "+1.1% to +2.7%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Bullish",
-      "score": 62,
+      "read": "Bearish",
+      "score": 38,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Financials sector is buoyed by expectations of a favorable rates event, lifting overall sentiment.",
+          "text": "Higher U.S. yields are weighing on financial sector valuations.",
           "forecast": {
             "low": 2.5,
             "high": 6.2,
-            "direction": "+",
-            "text": "+2.5% to +6.2%"
+            "direction": "-",
+            "text": "-2.5% to -6.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Mendon Capital\u2019s Anton Schutz sees opportunity in underperforming bank stocks",
+          "text": "U.S. Stock Market Today: S&P 500 Futures Slip As Higher Yields Pressure Valuations",
           "forecast": {
             "low": 2.5,
             "high": 6.2,
-            "direction": "+",
-            "text": "+2.5% to +6.2%"
+            "direction": "-",
+            "text": "-2.5% to -6.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Financial stocks slide in Sensex as markets surrender early gains, indicating potential for rebound",
+          "text": "U.S. Stock Futures Point To Negative Open On Final Trading Day",
           "forecast": {
             "low": 2.5,
             "high": 6.2,
-            "direction": "+",
-            "text": "+2.5% to +6.2%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Dow Jones futures rise, suggesting broader market support for financials",
-          "forecast": {
-            "low": 2.5,
-            "high": 6.2,
-            "direction": "+",
-            "text": "+2.5% to +6.2%"
+            "direction": "-",
+            "text": "-2.5% to -6.2%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Bullish",
-      "score": 65,
+      "read": "Neutral",
+      "score": 44,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Healthcare sector is benefiting from a historic rotation of capital away from declining big\u2011tech and travel stocks.",
+          "text": "Higher U.S. yields are tightening valuations across the healthcare sector.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.2,
-            "direction": "+",
-            "text": "+1.3% to +3.2%"
+            "low": 1.1,
+            "high": 2.8,
+            "direction": "-",
+            "text": "-1.1% to -2.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "Wall Street losing ground as declines in big tech and travel stocks weigh on the market",
+          "text": "U.S. stock futures indicate a negative open as higher yields pressure valuations",
           "forecast": {
-            "low": 1.3,
-            "high": 3.2,
-            "direction": "+",
-            "text": "+1.3% to +3.2%"
+            "low": 1.1,
+            "high": 2.8,
+            "direction": "-",
+            "text": "-1.1% to -2.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "Sensex plunges 636 points, Nifty slips below 25,100 as metal, pharma stocks drag",
+          "text": "Several pharma stocks are trading above their 50\u2011 and 200\u2011day moving averages, suggesting short\u2011term resilience",
           "forecast": {
-            "low": 1.3,
-            "high": 3.2,
-            "direction": "+",
-            "text": "+1.3% to +3.2%"
+            "low": 1.1,
+            "high": 2.8,
+            "direction": "-",
+            "text": "-1.1% to -2.8%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Neutral",
-      "score": 55,
+      "read": "Bearish",
+      "score": 40,
       "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Technology sector\u2019s bullish stance is primarily driven by the recovery of chip stocks and the focus on Fed minutes, which signal a supportive monetary environment.",
+          "text": "Higher yields are pressuring technology valuations, leading to a bearish stance on the sector.",
           "forecast": {
-            "low": 2.8,
-            "high": 6.6,
-            "direction": "+",
-            "text": "+2.8% to +6.6%"
+            "low": 3.0,
+            "high": 7.2,
+            "direction": "-",
+            "text": "-3.0% to -7.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Volatile AI stocks are prompting investors to reassess exposure, adding complexity to the sector\u2019s outlook.",
+          "text": "U.S. Stock Market Today: S&P 500 Futures Slip As Higher Yields Pressure Valuations",
           "forecast": {
-            "low": 2.8,
-            "high": 6.6,
-            "direction": "+",
-            "text": "+2.8% to +6.6%"
+            "low": 3.0,
+            "high": 7.2,
+            "direction": "-",
+            "text": "-3.0% to -7.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Recent declines in big tech and travel stocks weigh on the market, creating a nuanced backdrop for technology equities.",
+          "text": "Why Is Nvidia's Stock Down Today? Down 1% Before the Bell",
           "forecast": {
-            "low": 2.8,
-            "high": 6.6,
-            "direction": "+",
-            "text": "+2.8% to +6.6%"
+            "low": 3.0,
+            "high": 7.2,
+            "direction": "-",
+            "text": "-3.0% to -7.2%"
           }
         }
       ]
