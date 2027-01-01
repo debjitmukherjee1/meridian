@@ -1,52 +1,52 @@
 {
-  "updated_at": "2026-12-31 13:50 UTC",
+  "updated_at": "2027-01-01 14:26 UTC",
   "market": "IN",
-  "macro_theme": "Consumer demand signals dominate headlines",
+  "macro_theme": "Rate-policy commentary dominates headlines",
   "signals": [
     {
       "sector": "Consumer Discretionary",
       "read": "Neutral",
-      "score": 46,
-      "event_type": "demand_shock",
+      "score": 56,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Consumer Discretionary sentiment is dampened by an uncertain demand shock, particularly in the auto and PV segments.",
+          "text": "The removal of additional disclosure rules and lifting of purchase restrictions for foreign investors is the primary driver behind the bullish sentiment in the Consumer Discretionary sector.",
           "forecast": {
-            "low": 2.7,
-            "high": 5.9,
-            "direction": "-",
-            "text": "-2.7% to -5.9%"
+            "low": 2.2,
+            "high": 5.0,
+            "direction": "+",
+            "text": "+2.2% to +5.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Auto sales forecasts for December remain unclear, with multiple queries about car, truck, and two\u2011wheeler volumes.",
+          "text": "Tata Motors\u2019 domestic sales increased 17% in December, indicating stronger demand for consumer vehicles.",
           "forecast": {
-            "low": 2.7,
-            "high": 5.9,
-            "direction": "-",
-            "text": "-2.7% to -5.9%"
+            "low": 2.2,
+            "high": 5.0,
+            "direction": "+",
+            "text": "+2.2% to +5.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "PV (photovoltaic) sales projections for December are also uncertain, adding to overall demand volatility.",
+          "text": "The easing of foreign investor restrictions is expected to attract more capital into Indian equities, benefiting discretionary companies.",
           "forecast": {
-            "low": 2.7,
-            "high": 5.9,
-            "direction": "-",
-            "text": "-2.7% to -5.9%"
+            "low": 2.2,
+            "high": 5.0,
+            "direction": "+",
+            "text": "+2.2% to +5.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "The mixed outlook is reflected in broader market indices, which ended 2026 with a first annual loss since 2015, signaling broader economic headwinds.",
+          "text": "Oil price volatility has pressured the broader market, but the sector\u2019s fundamentals remain resilient, sustaining the bullish outlook.",
           "forecast": {
-            "low": 2.7,
-            "high": 5.9,
-            "direction": "-",
-            "text": "-2.7% to -5.9%"
+            "low": 2.2,
+            "high": 5.0,
+            "direction": "+",
+            "text": "+2.2% to +5.0%"
           }
         }
       ]
@@ -54,35 +54,85 @@
     {
       "sector": "Consumer Staples",
       "read": "Neutral",
-      "score": 41,
-      "event_type": "demand_shock",
+      "score": 47,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Staples sector is bearish due to a demand shock event.",
+          "text": "The Consumer Staples sector is being weighed down by a rates event, with Fed rate\u2011hike fears dampening investor sentiment.",
           "forecast": {
-            "low": 1.2,
-            "high": 2.9,
+            "low": 1.1,
+            "high": 2.1,
             "direction": "-",
-            "text": "-1.2% to -2.9%"
+            "text": "-1.1% to -2.1%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Oil price rally has pressured the broader market, indirectly affecting FMCG stocks.",
+          "forecast": {
+            "low": 1.1,
+            "high": 2.1,
+            "direction": "-",
+            "text": "-1.1% to -2.1%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Sebi\u2019s removal of additional disclosure rules for foreign investors may alter capital flows, adding uncertainty to the sector.",
+          "forecast": {
+            "low": 1.1,
+            "high": 2.1,
+            "direction": "-",
+            "text": "-1.1% to -2.1%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Bearish",
-      "score": 35,
-      "event_type": "demand_shock",
+      "read": "Neutral",
+      "score": 53,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "The Energy sector remains bearish due to a demand shock event.",
+          "text": "Oil price rally has pressured energy sector stocks, leading to declines in OMC shares and a broader sell\u2011off in the market.",
           "forecast": {
-            "low": 3.2,
-            "high": 7.8,
-            "direction": "-",
-            "text": "-3.2% to -7.8%"
+            "low": 1.1,
+            "high": 2.7,
+            "direction": "+",
+            "text": "+1.1% to +2.7%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "IOCL to BPCL: OMC stocks fall up to 3% as crude prices climb back above $90",
+          "forecast": {
+            "low": 1.1,
+            "high": 2.7,
+            "direction": "+",
+            "text": "+1.1% to +2.7%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "BSE Sensex Falls 95 Points as Oil Pressure Hits Nifty",
+          "forecast": {
+            "low": 1.1,
+            "high": 2.7,
+            "direction": "+",
+            "text": "+1.1% to +2.7%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Stock markets end first trading session of 2027 on bearish note amid sharp rally in oil prices",
+          "forecast": {
+            "low": 1.1,
+            "high": 2.7,
+            "direction": "+",
+            "text": "+1.1% to +2.7%"
           }
         }
       ]
@@ -90,93 +140,123 @@
     {
       "sector": "Financials",
       "read": "Neutral",
-      "score": 40,
-      "event_type": "demand_shock",
+      "score": 42,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "Financials sector is bearish due to significant bank losses amid a broader market downturn.",
+          "text": "The Financials sector is under pressure primarily due to a rates event.",
           "forecast": {
-            "low": 1.8,
-            "high": 4.2,
+            "low": 2.3,
+            "high": 5.8,
             "direction": "-",
-            "text": "-1.8% to -4.2%"
+            "text": "-2.3% to -5.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "HDFC Bank shares logged a first annual loss since 2013, falling over 14% in 2026.",
+          "text": "Sebi\u2019s removal of additional disclosure rules for foreign investors and lifting purchase restrictions may alter foreign capital flows, adding uncertainty to the sector.",
           "forecast": {
-            "low": 1.8,
-            "high": 4.2,
+            "low": 2.3,
+            "high": 5.8,
             "direction": "-",
-            "text": "-1.8% to -4.2%"
+            "text": "-2.3% to -5.8%"
           }
         },
         {
           "role": "supporting",
-          "text": "The Nifty 50 and Sensex ended 2026 in red, marking the first annual loss in 11 years, reflecting a wider demand shock across the market.",
+          "text": "A sharp rally in oil prices has pressured the BSE Sensex, indirectly affecting financial stocks.",
           "forecast": {
-            "low": 1.8,
-            "high": 4.2,
+            "low": 2.3,
+            "high": 5.8,
             "direction": "-",
-            "text": "-1.8% to -4.2%"
+            "text": "-2.3% to -5.8%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Bank Nifty\u2019s recent decline signals weakening sentiment in the banking sub\u2011segment of Financials.",
+          "forecast": {
+            "low": 2.3,
+            "high": 5.8,
+            "direction": "-",
+            "text": "-2.3% to -5.8%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Bearish",
-      "score": 40,
-      "event_type": "demand_shock",
+      "read": "Neutral",
+      "score": 50,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "No clear impact on the Healthcare sector can be inferred from the provided headlines.",
+          "text": "Oil price pressure has weighed on the Healthcare sector, contributing to its mixed sentiment.",
           "forecast": {
-            "low": 1.2,
-            "high": 3.0,
-            "direction": "-",
-            "text": "-1.2% to -3.0%"
+            "low": 1.0,
+            "high": 2.5,
+            "direction": "+",
+            "text": "+1.0% to +2.5%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The rise in oil prices has increased input costs for pharmaceutical companies, leading to a slight decline in the Nifty Pharma index.",
+          "forecast": {
+            "low": 1.0,
+            "high": 2.5,
+            "direction": "+",
+            "text": "+1.0% to +2.5%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The sector\u2019s performance has been further dampened by a broader market sell\u2011off, as reflected in the Sensex and Nifty falling on the first trading session of 2027.",
+          "forecast": {
+            "low": 1.0,
+            "high": 2.5,
+            "direction": "+",
+            "text": "+1.0% to +2.5%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Bearish",
-      "score": 31,
-      "event_type": "demand_shock",
+      "read": "Neutral",
+      "score": 48,
+      "event_type": "rates",
       "drivers": [
         {
           "role": "main",
-          "text": "AI disruption has broken the traditional business model of Indian IT firms, driving a demand shock that has turned the Technology sector bearish.",
+          "text": "Sebi\u2019s removal of additional disclosure rules and lifting of purchase restrictions for foreign investors is the primary driver for the Technology sector\u2019s mixed sentiment.",
           "forecast": {
-            "low": 2.8,
+            "low": 2.6,
             "high": 6.2,
             "direction": "-",
-            "text": "-2.8% to -6.2%"
+            "text": "-2.6% to -6.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "The sector experienced its first annual loss since 2015, reflecting a sharp decline in earnings expectations.",
+          "text": "Oil price rally has pressured the broader market, contributing to a bearish backdrop for tech stocks.",
           "forecast": {
-            "low": 2.8,
+            "low": 2.6,
             "high": 6.2,
             "direction": "-",
-            "text": "-2.8% to -6.2%"
+            "text": "-2.6% to -6.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Nifty 50 and Sensex ended 2026 in red, indicating broader market weakness that has pressured technology stocks.",
+          "text": "Several large tech names, including Infosys and HCLTech, experienced modest declines despite overall market gains, indicating sector-specific volatility.",
           "forecast": {
-            "low": 2.8,
+            "low": 2.6,
             "high": 6.2,
             "direction": "-",
-            "text": "-2.8% to -6.2%"
+            "text": "-2.6% to -6.2%"
           }
         }
       ]

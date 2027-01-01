@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-31 13:50 UTC",
+  "updated_at": "2027-01-01 14:26 UTC",
   "market": "US",
   "index": "S&P 500",
-  "macro_theme": "Rate-policy commentary dominates headlines",
-  "macro_score": 34,
-  "macro_explanation": "Broad-market headlines scored 34/100 by the model (bearish); this is the macro overlay.",
+  "macro_theme": "Geopolitical conflict raises energy-sector risk",
+  "macro_score": 63,
+  "macro_explanation": "Broad-market headlines scored 63/100 by the model (bullish); this is the macro overlay.",
   "sectors": [
     {
       "name": "Consumer Discretionary",
-      "score": 49,
+      "score": 51,
       "label": "Neutral"
     },
     {
       "name": "Consumer Staples",
-      "score": 35,
-      "label": "Bearish"
+      "score": 63,
+      "label": "Bullish"
     },
     {
       "name": "Energy",
-      "score": 53,
-      "label": "Neutral"
+      "score": 66,
+      "label": "Bullish"
     },
     {
       "name": "Financials",
-      "score": 38,
-      "label": "Bearish"
+      "score": 67,
+      "label": "Bullish"
     },
     {
       "name": "Healthcare",
-      "score": 44,
-      "label": "Neutral"
+      "score": 62,
+      "label": "Bullish"
     },
     {
       "name": "Technology",
-      "score": 40,
-      "label": "Bearish"
+      "score": 59,
+      "label": "Neutral"
     }
   ]
 }

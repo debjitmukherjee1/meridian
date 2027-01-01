@@ -1,252 +1,262 @@
 {
-  "updated_at": "2026-12-31 13:50 UTC",
+  "updated_at": "2027-01-01 14:26 UTC",
   "market": "US",
-  "macro_theme": "Rate-policy commentary dominates headlines",
+  "macro_theme": "Geopolitical conflict raises energy-sector risk",
   "signals": [
     {
       "sector": "Consumer Discretionary",
       "read": "Neutral",
-      "score": 49,
-      "event_type": "rates",
+      "score": 51,
+      "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "Higher U.S. yields are pressuring Consumer Discretionary valuations, leading to a mixed sector outlook.",
+          "text": "AI regulation and rising compliance costs are weighing on Amazon\u2019s consumer discretionary exposure, dampening sector momentum.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.6,
-            "direction": "-",
-            "text": "-2.0% to -4.6%"
+            "low": 1.5,
+            "high": 3.6,
+            "direction": "+",
+            "text": "+1.5% to +3.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Amazon\u2019s AI\u2011driven AWS growth is boosting its stock, providing a counterweight to broader sector weakness.",
+          "text": "Amazon\u2019s stock is flagged on AI regulation screens, indicating potential cost pressures for its retail and cloud businesses.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.6,
-            "direction": "-",
-            "text": "-2.0% to -4.6%"
+            "low": 1.5,
+            "high": 3.6,
+            "direction": "+",
+            "text": "+1.5% to +3.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Chinese consumer spending has stalled, dampening global discretionary demand.",
+          "text": "Amazon\u2019s 19% 2026 gains are tied to a $578\u202fbillion AWS backlog, suggesting that any slowdown in cloud demand could offset retail upside.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.6,
-            "direction": "-",
-            "text": "-2.0% to -4.6%"
+            "low": 1.5,
+            "high": 3.6,
+            "direction": "+",
+            "text": "+1.5% to +3.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "U.S. S&P 500 futures are slipping ahead of the final trading day, reflecting broader market sensitivity to rising rates.",
+          "text": "The sector\u2019s mixed sentiment reflects broader uncertainty as geopolitical supply disruptions could further constrain discretionary spending.",
           "forecast": {
-            "low": 2.0,
-            "high": 4.6,
-            "direction": "-",
-            "text": "-2.0% to -4.6%"
+            "low": 1.5,
+            "high": 3.6,
+            "direction": "+",
+            "text": "+1.5% to +3.6%"
           }
         }
       ]
     },
     {
       "sector": "Consumer Staples",
-      "read": "Bearish",
-      "score": 35,
-      "event_type": "rates",
+      "read": "Bullish",
+      "score": 63,
+      "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "Higher yields from the recent rates event are weighing on the Consumer Staples sector.",
+          "text": "The Consumer Staples sector is experiencing mixed performance, with Coca\u2011Cola outperforming while PepsiCo lags, reflecting uneven consumer demand within the industry.",
           "forecast": {
             "low": 1.3,
-            "high": 2.6,
-            "direction": "-",
-            "text": "-1.3% to -2.6%"
+            "high": 3.1,
+            "direction": "+",
+            "text": "+1.3% to +3.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "PepsiCo stock fell 2.16% ahead of earnings, outpacing the broader market decline.",
+          "text": "Coca\u2011Cola\u2019s 33.4% gain in 2026 signals robust demand for its beverage portfolio.",
           "forecast": {
             "low": 1.3,
-            "high": 2.6,
-            "direction": "-",
-            "text": "-1.3% to -2.6%"
+            "high": 3.1,
+            "direction": "+",
+            "text": "+1.3% to +3.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "Coca\u2011Cola\u2019s recent revenue hit is being scrutinized as a potential drag on future growth.",
+          "text": "PepsiCo\u2019s 3.0% decline indicates weaker sales or pricing pressure in its product lines.",
           "forecast": {
             "low": 1.3,
-            "high": 2.6,
-            "direction": "-",
-            "text": "-1.3% to -2.6%"
+            "high": 3.1,
+            "direction": "+",
+            "text": "+1.3% to +3.1%"
           }
         },
         {
           "role": "supporting",
-          "text": "U.S. stock futures slipped as higher yields pressured valuations, signaling a broader sell\u2011off for the sector.",
+          "text": "Cal\u2011Maine Foods\u2019 listing on Euronext (GEM) introduces a new player that could influence market dynamics for poultry products.",
           "forecast": {
             "low": 1.3,
-            "high": 2.6,
-            "direction": "-",
-            "text": "-1.3% to -2.6%"
+            "high": 3.1,
+            "direction": "+",
+            "text": "+1.3% to +3.1%"
           }
         }
       ]
     },
     {
       "sector": "Energy",
-      "read": "Neutral",
-      "score": 53,
-      "event_type": "rates",
+      "read": "Bullish",
+      "score": 66,
+      "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "Oil prices have risen amid geopolitical tension in the Middle East, boosting the Energy sector.",
+          "text": "Rising global oil prices are driving a short\u2011term boost in the Energy sector.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.7,
+            "low": 5.3,
+            "high": 11.9,
             "direction": "+",
-            "text": "+1.1% to +2.7%"
+            "text": "+5.3% to +11.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Higher U.S. yields are pressuring valuations across the market, adding pressure to Energy stocks.",
+          "text": "Azeri Light climbed above $96 as global oil prices rise",
           "forecast": {
-            "low": 1.1,
-            "high": 2.7,
+            "low": 5.3,
+            "high": 11.9,
             "direction": "+",
-            "text": "+1.1% to +2.7%"
+            "text": "+5.3% to +11.9%"
           }
         },
         {
           "role": "supporting",
-          "text": "Geopolitical tensions in Iran are prompting speculation of new U.S. strikes, supporting oil price gains.",
+          "text": "Oil spikes lifted Exxon shares for a day, reflecting the price surge",
           "forecast": {
-            "low": 1.1,
-            "high": 2.7,
+            "low": 5.3,
+            "high": 11.9,
             "direction": "+",
-            "text": "+1.1% to +2.7%"
+            "text": "+5.3% to +11.9%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Bearish",
-      "score": 38,
-      "event_type": "rates",
+      "read": "Bullish",
+      "score": 67,
+      "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "Higher U.S. yields are weighing on financial sector valuations.",
+          "text": "Higher interest rates are sustaining strong profitability for Korean bank stocks, driving the overall bullish sentiment in the Financials sector.",
           "forecast": {
-            "low": 2.5,
-            "high": 6.2,
-            "direction": "-",
-            "text": "-2.5% to -6.2%"
+            "low": 1.3,
+            "high": 4.0,
+            "direction": "+",
+            "text": "+1.3% to +4.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "U.S. Stock Market Today: S&P 500 Futures Slip As Higher Yields Pressure Valuations",
+          "text": "Korean bank stocks are offering high dividends as rates remain elevated for longer.",
           "forecast": {
-            "low": 2.5,
-            "high": 6.2,
-            "direction": "-",
-            "text": "-2.5% to -6.2%"
+            "low": 1.3,
+            "high": 4.0,
+            "direction": "+",
+            "text": "+1.3% to +4.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "U.S. Stock Futures Point To Negative Open On Final Trading Day",
+          "text": "The sustained rate environment supports higher net interest margins for banks.",
           "forecast": {
-            "low": 2.5,
-            "high": 6.2,
-            "direction": "-",
-            "text": "-2.5% to -6.2%"
+            "low": 1.3,
+            "high": 4.0,
+            "direction": "+",
+            "text": "+1.3% to +4.0%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Neutral",
-      "score": 44,
-      "event_type": "rates",
+      "read": "Bullish",
+      "score": 62,
+      "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "Higher U.S. yields are tightening valuations across the healthcare sector.",
+          "text": "Geopolitical supply disruptions are driving a bullish outlook for the Healthcare sector.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
-            "direction": "-",
-            "text": "-1.1% to -2.8%"
+            "low": 0.6,
+            "high": 2.5,
+            "direction": "+",
+            "text": "+0.6% to +2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "U.S. stock futures indicate a negative open as higher yields pressure valuations",
+          "text": "Increased demand for medical supplies and pharmaceuticals as supply chains adjust to geopolitical tensions.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
-            "direction": "-",
-            "text": "-1.1% to -2.8%"
+            "low": 0.6,
+            "high": 2.5,
+            "direction": "+",
+            "text": "+0.6% to +2.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Several pharma stocks are trading above their 50\u2011 and 200\u2011day moving averages, suggesting short\u2011term resilience",
+          "text": "Higher pricing power for companies with secure supply lines, boosting profitability.",
           "forecast": {
-            "low": 1.1,
-            "high": 2.8,
-            "direction": "-",
-            "text": "-1.1% to -2.8%"
+            "low": 0.6,
+            "high": 2.5,
+            "direction": "+",
+            "text": "+0.6% to +2.5%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "Potential for accelerated regulatory approvals for alternative supply sources to mitigate shortages.",
+          "forecast": {
+            "low": 0.6,
+            "high": 2.5,
+            "direction": "+",
+            "text": "+0.6% to +2.5%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Bearish",
-      "score": 40,
-      "event_type": "rates",
+      "read": "Neutral",
+      "score": 59,
+      "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "Higher yields are pressuring technology valuations, leading to a bearish stance on the sector.",
+          "text": "Amazon\u2019s strong performance as the sole hyperscaler to beat the Nasdaq\u2011100 in 2026 has lifted the Technology sector.",
           "forecast": {
-            "low": 3.0,
-            "high": 7.2,
-            "direction": "-",
-            "text": "-3.0% to -7.2%"
+            "low": 1.2,
+            "high": 3.5,
+            "direction": "+",
+            "text": "+1.2% to +3.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "U.S. Stock Market Today: S&P 500 Futures Slip As Higher Yields Pressure Valuations",
+          "text": "The Nasdaq\u2011100\u2019s recent rotation out of CoreWeave and into profitable AI software signals a shift toward higher\u2011margin tech plays.",
           "forecast": {
-            "low": 3.0,
-            "high": 7.2,
-            "direction": "-",
-            "text": "-3.0% to -7.2%"
+            "low": 1.2,
+            "high": 3.5,
+            "direction": "+",
+            "text": "+1.2% to +3.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Why Is Nvidia's Stock Down Today? Down 1% Before the Bell",
+          "text": "AMD\u2019s 2027 bull case, with a top target well above its current valuation, adds upside potential for the sector.",
           "forecast": {
-            "low": 3.0,
-            "high": 7.2,
-            "direction": "-",
-            "text": "-3.0% to -7.2%"
+            "low": 1.2,
+            "high": 3.5,
+            "direction": "+",
+            "text": "+1.2% to +3.5%"
           }
         }
       ]
