@@ -1,52 +1,52 @@
 {
-  "updated_at": "2027-01-01 14:26 UTC",
+  "updated_at": "2027-01-02 12:56 UTC",
   "market": "US",
   "macro_theme": "Geopolitical conflict raises energy-sector risk",
   "signals": [
     {
       "sector": "Consumer Discretionary",
-      "read": "Neutral",
-      "score": 51,
+      "read": "Bullish",
+      "score": 61,
       "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "AI regulation and rising compliance costs are weighing on Amazon\u2019s consumer discretionary exposure, dampening sector momentum.",
+          "text": "Geopolitical tensions in the Middle East are tightening supply chains for consumer discretionary companies.",
           "forecast": {
-            "low": 1.5,
-            "high": 3.6,
+            "low": 1.8,
+            "high": 4.3,
             "direction": "+",
-            "text": "+1.5% to +3.6%"
+            "text": "+1.8% to +4.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Amazon\u2019s stock is flagged on AI regulation screens, indicating potential cost pressures for its retail and cloud businesses.",
+          "text": "Potential oil price spikes could raise operating costs for automotive and retail firms.",
           "forecast": {
-            "low": 1.5,
-            "high": 3.6,
+            "low": 1.8,
+            "high": 4.3,
             "direction": "+",
-            "text": "+1.5% to +3.6%"
+            "text": "+1.8% to +4.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "Amazon\u2019s 19% 2026 gains are tied to a $578\u202fbillion AWS backlog, suggesting that any slowdown in cloud demand could offset retail upside.",
+          "text": "Disruption of global shipping routes may delay product deliveries to key markets.",
           "forecast": {
-            "low": 1.5,
-            "high": 3.6,
+            "low": 1.8,
+            "high": 4.3,
             "direction": "+",
-            "text": "+1.5% to +3.6%"
+            "text": "+1.8% to +4.3%"
           }
         },
         {
           "role": "supporting",
-          "text": "The sector\u2019s mixed sentiment reflects broader uncertainty as geopolitical supply disruptions could further constrain discretionary spending.",
+          "text": "Increased geopolitical risk may dampen consumer confidence and spending.",
           "forecast": {
-            "low": 1.5,
-            "high": 3.6,
+            "low": 1.8,
+            "high": 4.3,
             "direction": "+",
-            "text": "+1.5% to +3.6%"
+            "text": "+1.8% to +4.3%"
           }
         }
       ]
@@ -54,47 +54,37 @@
     {
       "sector": "Consumer Staples",
       "read": "Bullish",
-      "score": 63,
+      "score": 61,
       "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "The Consumer Staples sector is experiencing mixed performance, with Coca\u2011Cola outperforming while PepsiCo lags, reflecting uneven consumer demand within the industry.",
+          "text": "Geopolitical tensions from U.S.-Israeli strikes on Iran are disrupting regional supply chains, boosting consumer staples demand.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.1,
+            "low": 1.2,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.3% to +3.1%"
+            "text": "+1.2% to +3.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "Coca\u2011Cola\u2019s 33.4% gain in 2026 signals robust demand for its beverage portfolio.",
+          "text": "The strikes have heightened uncertainty in Middle Eastern commodity markets, increasing reliance on domestic staples.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.1,
+            "low": 1.2,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.3% to +3.1%"
+            "text": "+1.2% to +3.0%"
           }
         },
         {
           "role": "supporting",
-          "text": "PepsiCo\u2019s 3.0% decline indicates weaker sales or pricing pressure in its product lines.",
+          "text": "PepsiCo\u2019s recent share rebound reflects investor confidence in the sector\u2019s resilience amid supply disruptions.",
           "forecast": {
-            "low": 1.3,
-            "high": 3.1,
+            "low": 1.2,
+            "high": 3.0,
             "direction": "+",
-            "text": "+1.3% to +3.1%"
-          }
-        },
-        {
-          "role": "supporting",
-          "text": "Cal\u2011Maine Foods\u2019 listing on Euronext (GEM) introduces a new player that could influence market dynamics for poultry products.",
-          "forecast": {
-            "low": 1.3,
-            "high": 3.1,
-            "direction": "+",
-            "text": "+1.3% to +3.1%"
+            "text": "+1.2% to +3.0%"
           }
         }
       ]
@@ -102,161 +92,171 @@
     {
       "sector": "Energy",
       "read": "Bullish",
-      "score": 66,
+      "score": 64,
       "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "Rising global oil prices are driving a short\u2011term boost in the Energy sector.",
+          "text": "Oil prices may surge due to U.S.-Israeli strikes on Iran rattling Gulf supply",
           "forecast": {
-            "low": 5.3,
-            "high": 11.9,
+            "low": 5.1,
+            "high": 11.5,
             "direction": "+",
-            "text": "+5.3% to +11.9%"
+            "text": "+5.1% to +11.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Azeri Light climbed above $96 as global oil prices rise",
+          "text": "U.S.-Israeli strikes trigger Mideast-wide retaliation, increasing geopolitical risk",
           "forecast": {
-            "low": 5.3,
-            "high": 11.9,
+            "low": 5.1,
+            "high": 11.5,
             "direction": "+",
-            "text": "+5.3% to +11.9%"
+            "text": "+5.1% to +11.5%"
           }
         },
         {
           "role": "supporting",
-          "text": "Oil spikes lifted Exxon shares for a day, reflecting the price surge",
+          "text": "Conflicts involving Iran, Houthis, and Russia add uncertainty to oil, gas, and fuel markets",
           "forecast": {
-            "low": 5.3,
-            "high": 11.9,
+            "low": 5.1,
+            "high": 11.5,
             "direction": "+",
-            "text": "+5.3% to +11.9%"
+            "text": "+5.1% to +11.5%"
           }
         }
       ]
     },
     {
       "sector": "Financials",
-      "read": "Bullish",
-      "score": 67,
+      "read": "Neutral",
+      "score": 60,
       "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "Higher interest rates are sustaining strong profitability for Korean bank stocks, driving the overall bullish sentiment in the Financials sector.",
+          "text": "U.S.-Israeli strikes on Iran have triggered a Middle East\u2011wide retaliation that is tightening supply chains and increasing geopolitical risk for the Financials sector.",
           "forecast": {
-            "low": 1.3,
-            "high": 4.0,
+            "low": 1.2,
+            "high": 3.6,
             "direction": "+",
-            "text": "+1.3% to +4.0%"
+            "text": "+1.2% to +3.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "Korean bank stocks are offering high dividends as rates remain elevated for longer.",
+          "text": "The heightened risk premium is likely to push up borrowing costs for banks and other financial institutions.",
           "forecast": {
-            "low": 1.3,
-            "high": 4.0,
+            "low": 1.2,
+            "high": 3.6,
             "direction": "+",
-            "text": "+1.3% to +4.0%"
+            "text": "+1.2% to +3.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "The sustained rate environment supports higher net interest margins for banks.",
+          "text": "Geopolitical uncertainty is expected to amplify market volatility, potentially benefiting defensive financial assets.",
           "forecast": {
-            "low": 1.3,
-            "high": 4.0,
+            "low": 1.2,
+            "high": 3.6,
             "direction": "+",
-            "text": "+1.3% to +4.0%"
+            "text": "+1.2% to +3.6%"
+          }
+        },
+        {
+          "role": "supporting",
+          "text": "The event may lead to tighter regulatory scrutiny and capital requirements for banks operating in the region.",
+          "forecast": {
+            "low": 1.2,
+            "high": 3.6,
+            "direction": "+",
+            "text": "+1.2% to +3.6%"
           }
         }
       ]
     },
     {
       "sector": "Healthcare",
-      "read": "Bullish",
-      "score": 62,
+      "read": "Neutral",
+      "score": 55,
       "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "Geopolitical supply disruptions are driving a bullish outlook for the Healthcare sector.",
+          "text": "Geopolitical tensions from U.S.-Israeli strikes on Iran are disrupting Middle Eastern medical supply chains, creating a bullish environment for the Healthcare sector.",
           "forecast": {
             "low": 0.6,
-            "high": 2.5,
+            "high": 2.2,
             "direction": "+",
-            "text": "+0.6% to +2.5%"
+            "text": "+0.6% to +2.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Increased demand for medical supplies and pharmaceuticals as supply chains adjust to geopolitical tensions.",
+          "text": "Increased demand for alternative medical supplies and logistics solutions as traditional routes become uncertain.",
           "forecast": {
             "low": 0.6,
-            "high": 2.5,
+            "high": 2.2,
             "direction": "+",
-            "text": "+0.6% to +2.5%"
+            "text": "+0.6% to +2.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Higher pricing power for companies with secure supply lines, boosting profitability.",
+          "text": "Potential price inflation in critical medical commodities driving higher revenue for manufacturers.",
           "forecast": {
             "low": 0.6,
-            "high": 2.5,
+            "high": 2.2,
             "direction": "+",
-            "text": "+0.6% to +2.5%"
+            "text": "+0.6% to +2.2%"
           }
         },
         {
           "role": "supporting",
-          "text": "Potential for accelerated regulatory approvals for alternative supply sources to mitigate shortages.",
+          "text": "Strategic stockpiling and procurement initiatives by governments and insurers to mitigate supply risks.",
           "forecast": {
             "low": 0.6,
-            "high": 2.5,
+            "high": 2.2,
             "direction": "+",
-            "text": "+0.6% to +2.5%"
+            "text": "+0.6% to +2.2%"
           }
         }
       ]
     },
     {
       "sector": "Technology",
-      "read": "Neutral",
-      "score": 59,
+      "read": "Bullish",
+      "score": 60,
       "event_type": "geopolitical_supply",
       "drivers": [
         {
           "role": "main",
-          "text": "Amazon\u2019s strong performance as the sole hyperscaler to beat the Nasdaq\u2011100 in 2026 has lifted the Technology sector.",
+          "text": "U.S.-Israeli strikes on Iran trigger retaliation that threatens to disrupt the global semiconductor supply chain, weighing on the Technology sector.",
           "forecast": {
             "low": 1.2,
-            "high": 3.5,
+            "high": 3.6,
             "direction": "+",
-            "text": "+1.2% to +3.5%"
+            "text": "+1.2% to +3.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "The Nasdaq\u2011100\u2019s recent rotation out of CoreWeave and into profitable AI software signals a shift toward higher\u2011margin tech plays.",
+          "text": "The conflict could lead to sanctions or export restrictions on Iranian chip production, a key component of the global supply chain.",
           "forecast": {
             "low": 1.2,
-            "high": 3.5,
+            "high": 3.6,
             "direction": "+",
-            "text": "+1.2% to +3.5%"
+            "text": "+1.2% to +3.6%"
           }
         },
         {
           "role": "supporting",
-          "text": "AMD\u2019s 2027 bull case, with a top target well above its current valuation, adds upside potential for the sector.",
+          "text": "Retaliatory actions may target critical infrastructure in the Middle East, increasing geopolitical risk for technology firms reliant on regional manufacturing hubs.",
           "forecast": {
             "low": 1.2,
-            "high": 3.5,
+            "high": 3.6,
             "direction": "+",
-            "text": "+1.2% to +3.5%"
+            "text": "+1.2% to +3.6%"
           }
         }
       ]

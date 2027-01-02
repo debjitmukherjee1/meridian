@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 14:26 UTC",
+  "updated_at": "2027-01-02 12:56 UTC",
   "markets": {
     "IN": {
       "cpi": {
@@ -229,10 +229,6 @@
         "as_of": "2026-12-31",
         "latest": 93.53,
         "series": [
-          {
-            "date": "2025-12-31",
-            "value": 89.87
-          },
           {
             "date": "2026-01-02",
             "value": 90.2
@@ -1259,7 +1255,7 @@
           }
         ]
       },
-      "narrative": "Inflation is running at 6.09% YoY as of October 2026, still above the RBI\u2019s 4% target, while real GDP grew 8.08% in Q3 2026, signalling strong growth momentum. Unemployment sits at 4.7% as of November 2026, indicating a tight labour market. The RBI raised the repo rate by 25 basis points to 5.50% in early October 2026, signalling a calibrated tightening stance, and the rupee trades at 93.53 per dollar as of December 2026."
+      "narrative": "Inflation remains above the RBI\u2019s 4% target at 6.09% in October 2026, while the economy is still expanding strongly at 8.08% in Q3 2026. Labor\u2011market slack is modest with unemployment at 4.7% in November 2026, and the RBI has tightened policy, raising the repo rate by 25 basis points to 5.50% in early October 2026. The rupee trades around 93.53 per dollar as of the end of 2026, reflecting a relatively stable currency amid this calibrated tightening stance."
     },
     "US": {
       "cpi": {
@@ -1521,7 +1517,7 @@
         "frequency": "as announced",
         "unit": "%",
         "source": "FRED (DFEDTARL/DFEDTARU, FOMC target range midpoint)",
-        "as_of": "2027-01-01",
+        "as_of": "2027-01-02",
         "latest": 4.125,
         "series": [
           {
@@ -1761,7 +1757,7 @@
             "value": 4.125
           },
           {
-            "date": "2027-01-01",
+            "date": "2027-01-02",
             "value": 4.125
           }
         ],
@@ -1777,7 +1773,7 @@
         "series": [],
         "note": "USD is Meridian's reference currency for this comparison; no vs-USD series applies."
       },
-      "narrative": "Inflation is running at 3.68% in 2026, a modestly high level that has not yet fallen below the Fed\u2019s 2% target. Real GDP grew 2.28% in 2026\u2011Q3, indicating solid but not explosive growth, while the unemployment rate sits at 4.0% in 2026, suggesting a tight but not overheated labor market. The Fed\u2019s most recent policy action was a raise of the target range to 4.00%\u20114.25% in December 2026, and the policy rate is currently 4.125% as of January 2027, reflecting a relatively hawkish stance aimed at tempering inflation without stalling growth."
+      "narrative": "Inflation is running at 3.68% year\u2011on\u2011year as of November 2026, indicating a modestly elevated price level. Real GDP grew 2.28% in Q3 2026, showing solid but not explosive growth, while the unemployment rate sits at 4.0% as of November 2026, suggesting a tight labor market. The Federal Reserve has raised the policy rate to a target range of 4.00%\u20114.25% effective December 10, 2026, and has left it unchanged since, signalling a relatively restrictive stance to curb inflation."
     },
     "UK": {
       "cpi": {
@@ -2059,10 +2055,6 @@
         "as_of": "2026-12-31",
         "latest": 1.2707,
         "series": [
-          {
-            "date": "2025-12-31",
-            "value": 1.3466
-          },
           {
             "date": "2026-01-02",
             "value": 1.3443
@@ -3089,7 +3081,7 @@
           }
         ]
       },
-      "narrative": "Inflation remains modest at 3.6% in 2026, while real GDP grew 1.83% in 2026\u2011Q3, indicating a moderate expansion. The labour market is tight with unemployment at 4.7% in 2026\u201109, and the Bank of England has raised the policy rate by 25 basis points to 4.0% at the meeting ending 2026\u201111\u201104, signalling a tightening stance as the currency trades around 1.2707 USD per GBP."
+      "narrative": "Inflation remains modest at 3.6% in 2026, while real GDP grew 1.83% in 2026\u2011Q3, indicating a modest growth momentum. The labour market is tight with unemployment at 4.7% in 2026\u201109, suggesting limited slack. The Bank of England has raised the policy rate by 25\u202fbp to 4.0% at the meeting ending 2026\u201111\u201104, signalling a tightening stance as it moves toward the next announcement on 17\u202fDec\u202f2026."
     },
     "JP": {
       "cpi": {
@@ -3284,7 +3276,7 @@
             "value": 1.25
           }
         ],
-        "note": "Manual, as of 2026-10-30 \u2014 FRED fetch failed (FRED IRSTCB01JPM156N latest observation is 1127d old (2023-12-01) -- treating as stale). Policy rate raised to 1.25% on 2026-09-18; held 8-1 on 2026-10-30. Next meeting 17-18 Dec 2026.",
+        "note": "Manual, as of 2026-10-30 \u2014 FRED fetch failed (FRED IRSTCB01JPM156N latest observation is 1128d old (2023-12-01) -- treating as stale). Policy rate raised to 1.25% on 2026-09-18; held 8-1 on 2026-10-30. Next meeting 17-18 Dec 2026.",
         "last_move": "Policy rate raised to 1.25% on 2026-09-18; held 8-1 on 2026-10-30. Next meeting 17-18 Dec 2026."
       },
       "fx": {
@@ -3295,10 +3287,6 @@
         "as_of": "2026-12-31",
         "latest": 162.6,
         "series": [
-          {
-            "date": "2025-12-31",
-            "value": 156.67
-          },
           {
             "date": "2026-01-02",
             "value": 156.93
@@ -4325,7 +4313,7 @@
           }
         ]
       },
-      "narrative": "Inflation is running at 3.17% in 2025, indicating a moderate upward trend. Real GDP grew 1.11% in 2026\u2011Q3, showing modest growth momentum, while the unemployment rate is low at 2.4% as of October 2026, suggesting a tight labor market. The central bank raised the policy rate to 1.25% on 2026\u201109\u201118 and has held it since, signalling a cautious stance as it prepares for the next meeting in December 2026. The yen trades at 162.6 per dollar as of 2026\u201112\u201131."
+      "narrative": "Inflation is running at 3.17% in 2025, indicating a moderate upward trend. Real GDP grew 1.11% in 2026\u2011Q3, showing modest growth momentum, while the labor market remains tight with unemployment at 2.4% as of October 2026. The central bank has raised the policy rate to 1.25% on 2026\u201109\u201118 and held it at that level on 2026\u201110\u201130, signalling a cautious stance as the yen trades around 162.6 per dollar at the end of 2026."
     }
   }
 }

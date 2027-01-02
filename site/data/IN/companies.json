@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 14:26 UTC",
+  "updated_at": "2027-01-02 12:56 UTC",
   "market": "IN",
   "currency": "\u20b9",
   "companies": [
@@ -8,18 +8,18 @@
       "name": "Reliance Industries",
       "sector": "Energy",
       "price": 1230.7,
-      "eps": 60.68,
-      "pe": 20.281805,
+      "eps": 60.58,
+      "pe": 20.315285,
       "fcf_per_share": 8.76858758801045,
       "ebitda_per_share": 138.10342754753952,
       "net_debt_per_share": 178.63242054989186,
-      "sentiment_index": 53.4,
+      "sentiment_index": 33.2,
       "sentiment_breakdown": {
-        "news": 55,
-        "macro": 51
+        "news": 30,
+        "macro": 38
       },
       "base_fair_value": 138.27,
-      "sentiment_adjusted_fair_value": 139.68
+      "sentiment_adjusted_fair_value": 131.3
     },
     {
       "ticker": "TCS",
@@ -28,16 +28,16 @@
       "price": 2506.0,
       "eps": 142.66,
       "pe": 17.56624,
-      "fcf_per_share": null,
-      "ebitda_per_share": null,
-      "net_debt_per_share": null,
-      "sentiment_index": 48.0,
+      "fcf_per_share": 109.06245272312398,
+      "ebitda_per_share": 201.3522251343175,
+      "net_debt_per_share": -108.38875513569045,
+      "sentiment_index": 46.4,
       "sentiment_breakdown": {
-        "news": 46,
-        "macro": 51
+        "news": 52,
+        "macro": 38
       },
-      "base_fair_value": 2273.09,
-      "sentiment_adjusted_fair_value": 2259.45
+      "base_fair_value": 31552.43,
+      "sentiment_adjusted_fair_value": 31211.66
     },
     {
       "ticker": "INFY",
@@ -49,13 +49,13 @@
       "fcf_per_share": 0.8148363149414488,
       "ebitda_per_share": 1.2091856215230365,
       "net_debt_per_share": -0.7620980060845812,
-      "sentiment_index": 48.0,
+      "sentiment_index": 46.4,
       "sentiment_breakdown": {
-        "news": 46,
-        "macro": 51
+        "news": 52,
+        "macro": 38
       },
-      "base_fair_value": 604.73,
-      "sentiment_adjusted_fair_value": 601.1
+      "base_fair_value": 584.68,
+      "sentiment_adjusted_fair_value": 578.37
     },
     {
       "ticker": "HDFCBANK",
@@ -67,13 +67,13 @@
       "fcf_per_share": null,
       "ebitda_per_share": null,
       "net_debt_per_share": 214.0023360089106,
-      "sentiment_index": 42.0,
+      "sentiment_index": 47.0,
       "sentiment_breakdown": {
-        "news": 36,
-        "macro": 51
+        "news": 53,
+        "macro": 38
       },
       "base_fair_value": 878.41,
-      "sentiment_adjusted_fair_value": 857.33
+      "sentiment_adjusted_fair_value": 870.5
     },
     {
       "ticker": "ICICIBANK",
@@ -85,13 +85,13 @@
       "fcf_per_share": null,
       "ebitda_per_share": null,
       "net_debt_per_share": 28.240576634548848,
-      "sentiment_index": 42.0,
+      "sentiment_index": 47.0,
       "sentiment_breakdown": {
-        "news": 36,
-        "macro": 51
+        "news": 53,
+        "macro": 38
       },
       "base_fair_value": 1563.48,
-      "sentiment_adjusted_fair_value": 1525.96
+      "sentiment_adjusted_fair_value": 1549.41
     },
     {
       "ticker": "HINDUNILVR",
@@ -103,13 +103,13 @@
       "fcf_per_share": 39.41430055931149,
       "ebitda_per_share": 64.20691454546277,
       "net_debt_per_share": -34.61878778471555,
-      "sentiment_index": 46.8,
+      "sentiment_index": 47.6,
       "sentiment_breakdown": {
-        "news": 44,
-        "macro": 51
+        "news": 54,
+        "macro": 38
       },
       "base_fair_value": 621.53,
-      "sentiment_adjusted_fair_value": 615.56
+      "sentiment_adjusted_fair_value": 617.05
     },
     {
       "ticker": "TMPV",
@@ -121,31 +121,31 @@
       "fcf_per_share": -39.652991446239795,
       "ebitda_per_share": 47.05346013957417,
       "net_debt_per_share": 138.13841671723236,
-      "sentiment_index": 56.4,
+      "sentiment_index": 53.0,
       "sentiment_breakdown": {
-        "news": 60,
-        "macro": 51
+        "news": 63,
+        "macro": 38
       },
       "base_fair_value": 247.75,
-      "sentiment_adjusted_fair_value": 252.51
+      "sentiment_adjusted_fair_value": 249.98
     },
     {
       "ticker": "SUNPHARMA",
       "name": "Sun Pharma",
       "sector": "Healthcare",
       "price": 2139.0,
-      "eps": 45.7,
-      "pe": 46.805252,
+      "eps": 44.25,
+      "pe": 48.33898,
       "fcf_per_share": 31.43764350669219,
       "ebitda_per_share": 71.29225740080803,
       "net_debt_per_share": -126.40515711568193,
-      "sentiment_index": 50.4,
+      "sentiment_index": 45.2,
       "sentiment_breakdown": {
         "news": 50,
-        "macro": 51
+        "macro": 38
       },
       "base_fair_value": 495.75,
-      "sentiment_adjusted_fair_value": 496.34
+      "sentiment_adjusted_fair_value": 488.61
     }
   ]
 }
